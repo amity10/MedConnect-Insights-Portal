@@ -1,0 +1,268 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 79,
+    "fields": {
+      "name": "Temple Hospital",
+      "registration_number": "345a131b-fe1f-4eaf-8426-113a553033a9",
+      "address": "H.No. 13 Mount Road, OMR, Chennai - 600100",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600100,
+      "phone": "05428562058",
+      "email": "maniveer@shenoy.biz",
+      "latitude": 13.102174,
+      "longitude": 80.264634,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.747386",
+      "updated_at": "2025-12-01T21:47:14.747386"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 80,
+    "fields": {
+      "name": "Marina Health Center",
+      "registration_number": "abc848f2-da6c-4511-8d8e-0906d6e08c56",
+      "address": "966 ECR, OMR, Chennai - 600032",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600032,
+      "phone": "+918463960281",
+      "email": "gtiwari@jaggi-bobal.com",
+      "latitude": 13.136549,
+      "longitude": 80.234885,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.747386",
+      "updated_at": "2025-12-01T21:47:14.747386"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 81,
+    "fields": {
+      "name": "Temple Institute",
+      "registration_number": "21280a5b-5106-47dd-aa92-8f75e9a6618b",
+      "address": "30/64 OMR, OMR, Chennai - 600042",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600042,
+      "phone": "9991840591",
+      "email": "kotharirachit@madan.org",
+      "latitude": 13.009415,
+      "longitude": 80.265592,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.748385",
+      "updated_at": "2025-12-01T21:47:14.748385"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 82,
+    "fields": {
+      "name": "Dravid Hospital",
+      "registration_number": "58e77ced-fd89-4ea6-920a-f29c96f0b430",
+      "address": "859 Mount Road, OMR, Chennai - 600042",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600042,
+      "phone": "06250357255",
+      "email": "annehemal@roy.net",
+      "latitude": 13.066531,
+      "longitude": 80.230272,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.749381",
+      "updated_at": "2025-12-01T21:47:14.749381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 83,
+    "fields": {
+      "name": "Dravid Health Center",
+      "registration_number": "6e4884a4-30aa-451d-ac63-f987b93510e1",
+      "address": "H.No. 264 OMR, Adyar, Chennai - 600100",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600100,
+      "phone": "04884267641",
+      "email": "wgarg@raju.com",
+      "latitude": 13.134609,
+      "longitude": 80.237472,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.750380",
+      "updated_at": "2025-12-01T21:47:14.750380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 84,
+    "fields": {
+      "name": "Dravid Hospital",
+      "registration_number": "241c5fe5-8b70-4b2b-8663-e63ace079983",
+      "address": "H.No. 64 ECR, Velachery, Chennai - 600100",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600100,
+      "phone": "1630724527",
+      "email": "onikar@kashyap.com",
+      "latitude": 13.03484,
+      "longitude": 80.249329,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.751382",
+      "updated_at": "2025-12-01T21:47:14.751382"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 85,
+    "fields": {
+      "name": "Cauvery Health Center",
+      "registration_number": "5cf8986d-e856-416e-8d57-33bdedd8a1d6",
+      "address": "H.No. 405 OMR, Guindy, Chennai - 600032",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600032,
+      "phone": "04959984094",
+      "email": "chauhannidhi@maharaj.com",
+      "latitude": 13.072826,
+      "longitude": 80.221895,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.751382",
+      "updated_at": "2025-12-01T21:47:14.751382"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 86,
+    "fields": {
+      "name": "Temple Hospital",
+      "registration_number": "ffadade9-5b1b-49e3-9600-fd353ddecdcf",
+      "address": "54 ECR, T Nagar, Chennai - 600017",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600017,
+      "phone": "+918358446531",
+      "email": "nsule@hari.biz",
+      "latitude": 13.002211,
+      "longitude": 80.283025,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.752380",
+      "updated_at": "2025-12-01T21:47:14.752380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 87,
+    "fields": {
+      "name": "Marina Hospital",
+      "registration_number": "fd6834be-5f8f-45ce-9b58-271edae0c656",
+      "address": "36 OMR, Adyar, Chennai - 600100",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600100,
+      "phone": "05143084630",
+      "email": "ojasvi06@bhasin.org",
+      "latitude": 13.04353,
+      "longitude": 80.268502,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.752380",
+      "updated_at": "2025-12-01T21:47:14.752380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 88,
+    "fields": {
+      "name": "Dravid Hospital",
+      "registration_number": "ef6eca75-cd30-4ee6-a028-26578753d2c0",
+      "address": "H.No. 15 Anna Salai, OMR, Chennai - 600017",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600017,
+      "phone": "7693004983",
+      "email": "vdeep@sarkar.info",
+      "latitude": 13.091938,
+      "longitude": 80.271331,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.753380",
+      "updated_at": "2025-12-01T21:47:14.753380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 89,
+    "fields": {
+      "name": "Dravid Hospital",
+      "registration_number": "b75fe53a-fd61-495a-a5c4-0d081042d70c",
+      "address": "33/79 Velachery Road, Guindy, Chennai - 600042",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600042,
+      "phone": "00109416371",
+      "email": "etagoel@deshpande-barad.com",
+      "latitude": 13.026567,
+      "longitude": 80.229493,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.753380",
+      "updated_at": "2025-12-01T21:47:14.753380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 90,
+    "fields": {
+      "name": "Marina Health Center",
+      "registration_number": "2fd6a4fe-8963-497b-8d1a-432da82dafb8",
+      "address": "50 Mount Road, Guindy, Chennai - 600100",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600100,
+      "phone": "05846498716",
+      "email": "kabir27@mangal.com",
+      "latitude": 13.100266,
+      "longitude": 80.283135,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.754380",
+      "updated_at": "2025-12-01T21:47:14.754380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 91,
+    "fields": {
+      "name": "Cauvery Institute",
+      "registration_number": "b33112c8-500f-4a29-ac3a-a2faeadb789f",
+      "address": "177 OMR, Adyar, Chennai - 600032",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600032,
+      "phone": "03797322356",
+      "email": "yamini83@pal.org",
+      "latitude": 13.121069,
+      "longitude": 80.290821,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.754380",
+      "updated_at": "2025-12-01T21:47:14.754380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 92,
+    "fields": {
+      "name": "Dravid Hospital",
+      "registration_number": "a8f1de34-d008-4592-aceb-30098aee6060",
+      "address": "48 Anna Salai, Velachery, Chennai - 600042",
+      "city": "Chennai",
+      "state": "Tamil Nadu",
+      "pincode": 600042,
+      "phone": "8556304898",
+      "email": "dewanabhimanyu@gulati.com",
+      "latitude": 13.129734,
+      "longitude": 80.276687,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.755380",
+      "updated_at": "2025-12-01T21:47:14.755380"
+    }
+  }
+]

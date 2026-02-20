@@ -1,0 +1,111 @@
+{% extends "hospital_admin/base.html" %}
+{% block title %}Beds & ICU{% endblock %}
+{% block page_title %}Beds & ICU Management{% endblock %}
+
+{% block content %}
+
+<div class="row g-4">
+
+    <!-- 🛏️ Beds -->
+    <div class="col-md-6">
+        <div class="card-ui">
+            <h6 class="mb-3">Bed Availability</h6>
+
+            {% if beds %}
+                <p class="text-muted mb-1">
+                    Total Beds:
+                    <strong id="bedsTotal">{{ beds.total_beds }}</strong>
+                </p>
+
+                <input type="number"
+                       id="bedsInput"
+                       class="form-control mb-3"
+                       value="{{ beds.available_beds }}">
+
+                <button class="btn btn-primary"
+                        onclick="updateBeds()">
+                    Update Beds
+                </button>
+            {% else %}
+                <p class="text-muted">No bed data available</p>
+            {% endif %}
+        </div>
+    </div>
+
+    <!-- 🏥 ICU -->
+    <div class="col-md-6">
+        <div class="card-ui">
+            <h6 class="mb-3">ICU Availability</h6>
+
+            {% if icu %}
+                <p class="text-muted mb-1">
+                    Total ICU Beds:
+                    <strong id="icuTotal">{{ icu.total_icu_beds }}</strong>
+                </p>
+
+                <input type="number"
+                       id="icuInput"
+                       class="form-control mb-3"
+                       value="{{ icu.available_icu_beds }}">
+
+                <button class="btn btn-danger"
+                        onclick="updateICU()">
+                    Update ICU
+                </button>
+            {% else %}
+                <p class="text-muted">No ICU data available</p>
+            {% endif %}
+        </div>
+    </div>
+
+</div>
+
+<script>
+async function updateBeds() {
+    const bedsAvailable = document.getElementById("bedsInput").value;
+    const bedsTotal = document.getElementById("bedsTotal").innerText;
+
+    const resp = await fetch("/hospital-panel/api/update-beds-icu/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            beds_available: bedsAvailable,
+            beds_total: bedsTotal
+        })
+    });
+
+    const data = await resp.json();
+
+    if (!resp.ok) {
+        alert(data.error || "Failed to update beds");
+        return;
+    }
+
+    alert("Beds updated successfully");
+}
+
+async function updateICU() {
+    const icuAvailable = document.getElementById("icuInput").value;
+    const icuTotal = document.getElementById("icuTotal").innerText;
+
+    const resp = await fetch("/hospital-panel/api/update-beds-icu/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+            icu_available: icuAvailable,
+            icu_total: icuTotal
+        })
+    });
+
+    const data = await resp.json();
+
+    if (!resp.ok) {
+        alert(data.error || "Failed to update ICU");
+        return;
+    }
+
+    alert("ICU updated successfully");
+}
+</script>
+
+{% endblock %}

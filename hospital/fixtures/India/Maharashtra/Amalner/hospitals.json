@@ -1,0 +1,21 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 134,
+    "fields": {
+      "name": "Horizon Health Institute",
+      "registration_number": "33efef2d-b5a1-417a-9322-c8f3a959bc7b",
+      "address": "58/62 Main Road, Main Road, Amalner - 425401",
+      "city": "Amalner",
+      "state": "Maharashtra",
+      "pincode": 425401,
+      "phone": "9636030131",
+      "email": "unnatichar@rama.com",
+      "latitude": 21.182244,
+      "longitude": 74.361786,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.575630",
+      "updated_at": "2025-12-01T21:26:55.575630"
+    }
+  }
+]

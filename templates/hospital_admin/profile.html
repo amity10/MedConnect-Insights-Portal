@@ -1,0 +1,71 @@
+{% extends "hospital_admin/base.html" %}
+
+{% block title %}Hospital Profile{% endblock %}
+{% block page_title %}Hospital Profile{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+    <div class="col-md-8">
+
+        <div class="card-ui">
+            <h5 class="mb-4">Hospital Information</h5>
+
+            <form method="post">
+                {% csrf_token %}
+
+                <div class="mb-3">
+                    <label class="form-label">Hospital Name</label>
+                    <input class="form-control" name="name"
+                           value="{{ hospital.name }}" required>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Phone Number</label>
+                    <input class="form-control" name="phone"
+                           value="{{ hospital.phone|default:'' }}">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" name="email"
+                           value="{{ hospital.email|default:'' }}">
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Address</label>
+                    <textarea class="form-control" name="address"
+                              rows="3">{{ hospital.address|default:'' }}</textarea>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">City</label>
+                        <input class="form-control" name="city"
+                               value="{{ hospital.city|default:'' }}">
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">State</label>
+                        <input class="form-control" name="state"
+                               value="{{ hospital.state|default:'' }}">
+                    </div>
+
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">Pincode</label>
+                        <input class="form-control" name="pincode"
+                               value="{{ hospital.pincode|default:'' }}">
+                    </div>
+                </div>
+
+                <button class="btn btn-primary">
+                    Save Changes
+                </button>
+            </form>
+
+        </div>
+
+    </div>
+</div>
+
+{% endblock %}

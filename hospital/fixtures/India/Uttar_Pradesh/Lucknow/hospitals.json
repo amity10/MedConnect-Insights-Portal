@@ -1,0 +1,211 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 120,
+    "fields": {
+      "name": "Awadh Medical Centre",
+      "registration_number": "dbe825b0-1e8b-4c60-8ada-8ec96fc4f04e",
+      "address": "H.No. 306 Hazratganj Road, Hazratganj, Lucknow - 226005",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226005,
+      "phone": "2037133091",
+      "email": "kulkarniharita@lanka.biz",
+      "latitude": 26.805725,
+      "longitude": 80.963085,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.815389",
+      "updated_at": "2025-12-01T21:47:14.815389"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 121,
+    "fields": {
+      "name": "Kosala Medical Centre",
+      "registration_number": "099cb88a-644e-47c0-969d-e6fd16c1c03c",
+      "address": "69/53 Hazratganj Road, Indira Nagar, Lucknow - 226005",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226005,
+      "phone": "7203988453",
+      "email": "raagini08@kapadia.com",
+      "latitude": 26.853004,
+      "longitude": 80.940518,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.815389",
+      "updated_at": "2025-12-01T21:47:14.815389"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 122,
+    "fields": {
+      "name": "Ganga Hospital",
+      "registration_number": "c28b69b0-331e-44ef-885c-375bf4b07e6f",
+      "address": "H.No. 169 B D Marg, Alambagh, Lucknow - 226016",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226016,
+      "phone": "+916194189435",
+      "email": "harita26@choudhury.com",
+      "latitude": 26.873078,
+      "longitude": 80.936837,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.815389",
+      "updated_at": "2025-12-01T21:47:14.815389"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 123,
+    "fields": {
+      "name": "Kosala Medical Centre",
+      "registration_number": "ab085fcc-335d-472f-96c5-9c60eee28233",
+      "address": "50/90 B D Marg, Hazratganj, Lucknow - 226001",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226001,
+      "phone": "8078214507",
+      "email": "urishilla65@bajwa.biz",
+      "latitude": 26.869111,
+      "longitude": 80.901805,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.816384",
+      "updated_at": "2025-12-01T21:47:14.816384"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 124,
+    "fields": {
+      "name": "Awadh Hospital",
+      "registration_number": "23087f79-8d51-49b8-b862-c1f09a0a2e3d",
+      "address": "59/588 B D Marg, Hazratganj, Lucknow - 226001",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226001,
+      "phone": "+918985375516",
+      "email": "kalamitali@ravel-buch.biz",
+      "latitude": 26.872602,
+      "longitude": 80.976297,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.817381",
+      "updated_at": "2025-12-01T21:47:14.817381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 125,
+    "fields": {
+      "name": "Kosala Medical Centre",
+      "registration_number": "4af145e1-aaf5-454f-8ecc-7541a58e2128",
+      "address": "93/627 Aminabad Road, Hazratganj, Lucknow - 226001",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226001,
+      "phone": "+915443628954",
+      "email": "tamanna30@issac-pillay.com",
+      "latitude": 26.899493,
+      "longitude": 80.923651,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.817381",
+      "updated_at": "2025-12-01T21:47:14.817381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 126,
+    "fields": {
+      "name": "Awadh Hospital",
+      "registration_number": "24c05678-09a5-4883-9bfb-b3f82b2352b3",
+      "address": "H.No. 86 B D Marg, Alambagh, Lucknow - 226005",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226005,
+      "phone": "6255006429",
+      "email": "jananidara@chada.com",
+      "latitude": 26.869528,
+      "longitude": 80.944141,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.818381",
+      "updated_at": "2025-12-01T21:47:14.818381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 127,
+    "fields": {
+      "name": "Awadh Hospital",
+      "registration_number": "a9910a7f-9ffa-41e2-87da-d5c6313913ef",
+      "address": "H.No. 774 Aminabad Road, Indira Nagar, Lucknow - 226016",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226016,
+      "phone": "0816537324",
+      "email": "bhasingabriel@mangat-tak.info",
+      "latitude": 26.886629,
+      "longitude": 80.919457,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.818381",
+      "updated_at": "2025-12-01T21:47:14.818381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 128,
+    "fields": {
+      "name": "Awadh Medical Centre",
+      "registration_number": "abbc66e2-bbf5-4d7e-87a6-80f9b68a7b07",
+      "address": "H.No. 04 B D Marg, Indira Nagar, Lucknow - 226016",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226016,
+      "phone": "5553863296",
+      "email": "harinakshi88@prakash.info",
+      "latitude": 26.858643,
+      "longitude": 80.99951,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.819381",
+      "updated_at": "2025-12-01T21:47:14.819381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 129,
+    "fields": {
+      "name": "Ganga Hospital",
+      "registration_number": "5876d576-4115-4496-aa5b-28474aaa62c0",
+      "address": "H.No. 759 Aminabad Road, Hazratganj, Lucknow - 226005",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226005,
+      "phone": "9807289884",
+      "email": "enatt@ratti-nayar.com",
+      "latitude": 26.817327,
+      "longitude": 80.988337,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.819381",
+      "updated_at": "2025-12-01T21:47:14.819381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 130,
+    "fields": {
+      "name": "Ganga Hospital",
+      "registration_number": "be4df75b-2fa4-491f-bda7-df63866e11f1",
+      "address": "69 Aminabad Road, Hazratganj, Lucknow - 226005",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh",
+      "pincode": 226005,
+      "phone": "09952213462",
+      "email": "qjohal@kanda.com",
+      "latitude": 26.883677,
+      "longitude": 80.92511,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.820381",
+      "updated_at": "2025-12-01T21:47:14.820381"
+    }
+  }
+]

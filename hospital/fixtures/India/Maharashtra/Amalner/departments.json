@@ -1,0 +1,62 @@
+[
+  {
+    "model": "hospital.department",
+    "pk": 994,
+    "fields": {
+      "hospital": 134,
+      "name": "Psychiatry",
+      "floor": "Floor 1",
+      "services": "Comprehensive Psychiatry services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 995,
+    "fields": {
+      "hospital": 134,
+      "name": "Urology",
+      "floor": "Floor 4",
+      "services": "Comprehensive Urology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 996,
+    "fields": {
+      "hospital": 134,
+      "name": "Neurology",
+      "floor": "Floor 3",
+      "services": "Comprehensive Neurology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 997,
+    "fields": {
+      "hospital": 134,
+      "name": "Radiology",
+      "floor": "Floor 6",
+      "services": "Comprehensive Radiology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 998,
+    "fields": {
+      "hospital": 134,
+      "name": "Oncology",
+      "floor": "Floor 3",
+      "services": "Comprehensive Oncology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 999,
+    "fields": {
+      "hospital": 134,
+      "name": "Pediatrics",
+      "floor": "Floor 5",
+      "services": "Comprehensive Pediatrics services"
+    }
+  }
+]

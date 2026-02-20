@@ -1,0 +1,78 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 161,
+    "fields": {
+      "name": "Kerala Hospital",
+      "registration_number": "af71f871-361a-4879-9903-3a3eff296c13",
+      "address": "H.No. 46 Main Road, Vazhuthacaud, Thiruvananthapuram - 695004",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "pincode": 695004,
+      "phone": "5534761180",
+      "email": "njayaraman@varma.biz",
+      "latitude": 8.462509,
+      "longitude": 76.979292,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.889382",
+      "updated_at": "2025-12-01T21:47:14.889382"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 162,
+    "fields": {
+      "name": "Malabar Hospital",
+      "registration_number": "aa997ba2-0671-47b1-9ea1-6ec697d7bea4",
+      "address": "186 Station Road, Vazhuthacaud, Thiruvananthapuram - 695004",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "pincode": 695004,
+      "phone": "6183380307",
+      "email": "falgunibhardwaj@kibe.net",
+      "latitude": 8.497167,
+      "longitude": 76.986763,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.890446",
+      "updated_at": "2025-12-01T21:47:14.890446"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 163,
+    "fields": {
+      "name": "Backwater Hospital",
+      "registration_number": "4e27e069-b8ba-48bd-a453-e164028e0d63",
+      "address": "625 Temple Road, Kowdiar, Thiruvananthapuram - 695004",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "pincode": 695004,
+      "phone": "8476488018",
+      "email": "anarayanan@chakraborty-shere.info",
+      "latitude": 8.482185,
+      "longitude": 76.984148,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.890446",
+      "updated_at": "2025-12-01T21:47:14.890446"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 164,
+    "fields": {
+      "name": "Malabar Hospital",
+      "registration_number": "461e6f58-9b74-4298-89e0-0318632adb67",
+      "address": "942 Market Road, Thampanoor, Thiruvananthapuram - 695004",
+      "city": "Thiruvananthapuram",
+      "state": "Kerala",
+      "pincode": 695004,
+      "phone": "09223465068",
+      "email": "garabina@sharma.com",
+      "latitude": 8.498115,
+      "longitude": 76.98336,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.892434",
+      "updated_at": "2025-12-01T21:47:14.892434"
+    }
+  }
+]

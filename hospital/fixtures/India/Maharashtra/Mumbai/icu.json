@@ -1,0 +1,200 @@
+[
+  {
+    "model": "hospital.icustatus",
+    "pk": 1,
+    "fields": {
+      "hospital": 1,
+      "total_icu_beds": 3,
+      "available_icu_beds": 3,
+      "ventilators_available": 3,
+      "last_updated": "2025-12-01T21:26:55.307203"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 2,
+    "fields": {
+      "hospital": 2,
+      "total_icu_beds": 7,
+      "available_icu_beds": 3,
+      "ventilators_available": 4,
+      "last_updated": "2025-12-01T21:26:55.308203"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 3,
+    "fields": {
+      "hospital": 3,
+      "total_icu_beds": 13,
+      "available_icu_beds": 5,
+      "ventilators_available": 4,
+      "last_updated": "2025-12-01T21:26:55.308203"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 4,
+    "fields": {
+      "hospital": 4,
+      "total_icu_beds": 20,
+      "available_icu_beds": 19,
+      "ventilators_available": 6,
+      "last_updated": "2025-12-01T21:26:55.309200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 5,
+    "fields": {
+      "hospital": 5,
+      "total_icu_beds": 3,
+      "available_icu_beds": 2,
+      "ventilators_available": 3,
+      "last_updated": "2025-12-01T21:26:55.309200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 6,
+    "fields": {
+      "hospital": 6,
+      "total_icu_beds": 6,
+      "available_icu_beds": 4,
+      "ventilators_available": 3,
+      "last_updated": "2025-12-01T21:26:55.310200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 7,
+    "fields": {
+      "hospital": 7,
+      "total_icu_beds": 11,
+      "available_icu_beds": 5,
+      "ventilators_available": 5,
+      "last_updated": "2025-12-01T21:26:55.311200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 8,
+    "fields": {
+      "hospital": 8,
+      "total_icu_beds": 10,
+      "available_icu_beds": 1,
+      "ventilators_available": 6,
+      "last_updated": "2025-12-01T21:26:55.311200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 9,
+    "fields": {
+      "hospital": 9,
+      "total_icu_beds": 19,
+      "available_icu_beds": 5,
+      "ventilators_available": 6,
+      "last_updated": "2025-12-01T21:26:55.312200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 10,
+    "fields": {
+      "hospital": 10,
+      "total_icu_beds": 9,
+      "available_icu_beds": 8,
+      "ventilators_available": 4,
+      "last_updated": "2025-12-01T21:26:55.312200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 11,
+    "fields": {
+      "hospital": 11,
+      "total_icu_beds": 12,
+      "available_icu_beds": 2,
+      "ventilators_available": 5,
+      "last_updated": "2025-12-01T21:26:55.313200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 12,
+    "fields": {
+      "hospital": 12,
+      "total_icu_beds": 20,
+      "available_icu_beds": 17,
+      "ventilators_available": 6,
+      "last_updated": "2025-12-01T21:26:55.314200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 13,
+    "fields": {
+      "hospital": 13,
+      "total_icu_beds": 2,
+      "available_icu_beds": 0,
+      "ventilators_available": 2,
+      "last_updated": "2025-12-01T21:26:55.315200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 14,
+    "fields": {
+      "hospital": 14,
+      "total_icu_beds": 3,
+      "available_icu_beds": 2,
+      "ventilators_available": 0,
+      "last_updated": "2025-12-01T21:26:55.315200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 15,
+    "fields": {
+      "hospital": 15,
+      "total_icu_beds": 20,
+      "available_icu_beds": 12,
+      "ventilators_available": 7,
+      "last_updated": "2025-12-01T21:26:55.316200"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 16,
+    "fields": {
+      "hospital": 16,
+      "total_icu_beds": 15,
+      "available_icu_beds": 13,
+      "ventilators_available": 1,
+      "last_updated": "2025-12-01T21:26:55.317201"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 17,
+    "fields": {
+      "hospital": 17,
+      "total_icu_beds": 10,
+      "available_icu_beds": 2,
+      "ventilators_available": 7,
+      "last_updated": "2025-12-01T21:26:55.318202"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 18,
+    "fields": {
+      "hospital": 18,
+      "total_icu_beds": 13,
+      "available_icu_beds": 8,
+      "ventilators_available": 0,
+      "last_updated": "2025-12-01T21:26:55.318202"
+    }
+  }
+]

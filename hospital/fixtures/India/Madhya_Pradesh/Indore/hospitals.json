@@ -1,0 +1,40 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 192,
+        "fields": {
+            "name": "Sunrise Health Institute",
+            "registration_number": "f393ea37-3b9b-4e49-9354-962db6678958",
+            "address": "38/76 Main Road, Town, Indore - 269420",
+            "city": "Indore",
+            "state": "Madhya Pradesh",
+            "pincode": 269420,
+            "phone": "01509411110",
+            "email": "ykakar@nadkarni.biz",
+            "latitude": 20.459377,
+            "longitude": 75.792006,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.945937",
+            "updated_at": "2025-12-01T21:47:14.945937"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 193,
+        "fields": {
+            "name": "Sunrise Medical Center",
+            "registration_number": "cebd1ff9-bdd0-4df6-9e45-b598afd2c3d7",
+            "address": "H.No. 061 Market Road, Town, Indore - 269420",
+            "city": "Indore",
+            "state": "Madhya Pradesh",
+            "pincode": 269420,
+            "phone": "8132524317",
+            "email": "arinmani@goyal-pathak.com",
+            "latitude": 20.967182,
+            "longitude": 77.662074,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.946945",
+            "updated_at": "2025-12-01T21:47:14.946945"
+        }
+    }
+]

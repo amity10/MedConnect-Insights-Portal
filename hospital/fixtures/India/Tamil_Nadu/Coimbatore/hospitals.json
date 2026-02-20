@@ -1,0 +1,97 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 93,
+    "fields": {
+      "name": "Marina Health Center",
+      "registration_number": "0bb8f9ac-7abb-4c1d-b86c-0ef9958e159e",
+      "address": "H.No. 467 Hospital Road, Gandhipuram, Coimbatore - 641001",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "pincode": 641001,
+      "phone": "+913219287648",
+      "email": "meghanachaudhry@tailor.org",
+      "latitude": 11.064385,
+      "longitude": 76.958714,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.768383",
+      "updated_at": "2025-12-01T21:47:14.768383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 94,
+    "fields": {
+      "name": "Dravid Hospital",
+      "registration_number": "e1f6185c-6780-4d60-9c53-4e68b4e55c8e",
+      "address": "84/576 Market Road, Ramanathapuram, Coimbatore - 641001",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "pincode": 641001,
+      "phone": "9409135507",
+      "email": "smallick@kota.net",
+      "latitude": 11.032185,
+      "longitude": 76.979092,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.769384",
+      "updated_at": "2025-12-01T21:47:14.769384"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 95,
+    "fields": {
+      "name": "Temple Hospital",
+      "registration_number": "e6075eda-a5af-4409-b126-fc81b0322426",
+      "address": "H.No. 886 Station Road, Gandhipuram, Coimbatore - 641045",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "pincode": 641045,
+      "phone": "2898505291",
+      "email": "chaayababu@shanker.com",
+      "latitude": 11.083416,
+      "longitude": 76.937511,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.770382",
+      "updated_at": "2025-12-01T21:47:14.770382"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 96,
+    "fields": {
+      "name": "Marina Hospital",
+      "registration_number": "ce91a98f-e56d-4c10-b490-0e53c542c271",
+      "address": "19/285 Station Road, Ramanathapuram, Coimbatore - 641045",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "pincode": 641045,
+      "phone": "2110687118",
+      "email": "memonzehaan@dutt.com",
+      "latitude": 11.022555,
+      "longitude": 76.908219,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.770382",
+      "updated_at": "2025-12-01T21:47:14.770382"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 97,
+    "fields": {
+      "name": "Marina Hospital",
+      "registration_number": "e36484ac-adcb-45ad-8ba3-ab8067bd6538",
+      "address": "H.No. 850 College Road, Ramanathapuram, Coimbatore - 641045",
+      "city": "Coimbatore",
+      "state": "Tamil Nadu",
+      "pincode": 641045,
+      "phone": "5392266882",
+      "email": "lnagi@sheth-sandal.com",
+      "latitude": 11.048093,
+      "longitude": 76.916025,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.771382",
+      "updated_at": "2025-12-01T21:47:14.771382"
+    }
+  }
+]

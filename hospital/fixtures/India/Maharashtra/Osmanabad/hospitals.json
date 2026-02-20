@@ -1,0 +1,40 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 117,
+    "fields": {
+      "name": "Galaxy Health Institute",
+      "registration_number": "5b26c766-3655-48a4-b7ed-9aab86cd7efd",
+      "address": "195 Station Road, Tuljapur Road, Osmanabad - 413503",
+      "city": "Osmanabad",
+      "state": "Maharashtra",
+      "pincode": 413503,
+      "phone": "09787540496",
+      "email": "vincent05@pingle.com",
+      "latitude": 18.433706,
+      "longitude": 76.149275,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.530565",
+      "updated_at": "2025-12-01T21:26:55.530565"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 118,
+    "fields": {
+      "name": "Horizon Clinic",
+      "registration_number": "f761eaa5-924f-4834-b68a-e4a8c39942fd",
+      "address": "H.No. 07 Temple Road, Bazaar, Osmanabad - 413503",
+      "city": "Osmanabad",
+      "state": "Maharashtra",
+      "pincode": 413503,
+      "phone": "5179266223",
+      "email": "waliaadhya@jani-choudhary.com",
+      "latitude": 18.440257,
+      "longitude": 76.405,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.531562",
+      "updated_at": "2025-12-01T21:26:55.531562"
+    }
+  }
+]

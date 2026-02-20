@@ -1,0 +1,13 @@
+[
+  {
+    "model": "hospital.bedavailability",
+    "pk": 285,
+    "fields": {
+      "hospital": 115,
+      "ward_name": "Maternity",
+      "total_beds": 114,
+      "available_beds": 113,
+      "last_updated": "2025-12-01T21:26:55.521563"
+    }
+  }
+]

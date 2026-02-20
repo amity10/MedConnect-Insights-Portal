@@ -1,0 +1,35 @@
+[
+  {
+    "model": "hospital.bedavailability",
+    "pk": 301,
+    "fields": {
+      "hospital": 121,
+      "ward_name": "General",
+      "total_beds": 49,
+      "available_beds": 44,
+      "last_updated": "2025-12-01T21:26:55.540561"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 302,
+    "fields": {
+      "hospital": 121,
+      "ward_name": "Pediatric",
+      "total_beds": 102,
+      "available_beds": 13,
+      "last_updated": "2025-12-01T21:26:55.540561"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 303,
+    "fields": {
+      "hospital": 121,
+      "ward_name": "Pediatric",
+      "total_beds": 109,
+      "available_beds": 12,
+      "last_updated": "2025-12-01T21:26:55.540561"
+    }
+  }
+]

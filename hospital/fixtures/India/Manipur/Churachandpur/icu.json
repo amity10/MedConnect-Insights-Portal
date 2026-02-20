@@ -1,0 +1,35 @@
+[
+  {
+    "model": "hospital.icustatus",
+    "pk": 227,
+    "fields": {
+      "hospital": 227,
+      "total_icu_beds": 4,
+      "available_icu_beds": 4,
+      "ventilators_available": 1,
+      "last_updated": "2025-12-01T21:47:15.036539"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 228,
+    "fields": {
+      "hospital": 228,
+      "total_icu_beds": 0,
+      "available_icu_beds": 0,
+      "ventilators_available": 0,
+      "last_updated": "2025-12-01T21:47:15.037560"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 229,
+    "fields": {
+      "hospital": 229,
+      "total_icu_beds": 18,
+      "available_icu_beds": 0,
+      "ventilators_available": 3,
+      "last_updated": "2025-12-01T21:47:15.037560"
+    }
+  }
+]

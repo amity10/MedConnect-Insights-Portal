@@ -1,0 +1,122 @@
+[
+  {
+    "model": "hospital.department",
+    "pk": 1643,
+    "fields": {
+      "hospital": 221,
+      "name": "Cardiology",
+      "floor": "Floor 1",
+      "services": "Comprehensive Cardiology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1644,
+    "fields": {
+      "hospital": 221,
+      "name": "Gastroenterology",
+      "floor": "Floor 4",
+      "services": "Comprehensive Gastroenterology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1645,
+    "fields": {
+      "hospital": 221,
+      "name": "Pulmonology",
+      "floor": "Floor 6",
+      "services": "Comprehensive Pulmonology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1646,
+    "fields": {
+      "hospital": 221,
+      "name": "Ophthalmology",
+      "floor": "Floor 3",
+      "services": "Comprehensive Ophthalmology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1647,
+    "fields": {
+      "hospital": 221,
+      "name": "Psychiatry",
+      "floor": "Floor 4",
+      "services": "Comprehensive Psychiatry services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1648,
+    "fields": {
+      "hospital": 221,
+      "name": "Nephrology",
+      "floor": "Floor 2",
+      "services": "Comprehensive Nephrology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1649,
+    "fields": {
+      "hospital": 221,
+      "name": "ENT",
+      "floor": "Floor 4",
+      "services": "Comprehensive ENT services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1650,
+    "fields": {
+      "hospital": 221,
+      "name": "Urology",
+      "floor": "Floor 4",
+      "services": "Comprehensive Urology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1651,
+    "fields": {
+      "hospital": 221,
+      "name": "General Medicine",
+      "floor": "Floor 2",
+      "services": "Comprehensive General Medicine services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1652,
+    "fields": {
+      "hospital": 222,
+      "name": "Orthopedics",
+      "floor": "Floor 3",
+      "services": "Comprehensive Orthopedics services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1653,
+    "fields": {
+      "hospital": 222,
+      "name": "Pediatrics",
+      "floor": "Floor 1",
+      "services": "Comprehensive Pediatrics services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1654,
+    "fields": {
+      "hospital": 222,
+      "name": "Oncology",
+      "floor": "Floor 2",
+      "services": "Comprehensive Oncology services"
+    }
+  }
+]

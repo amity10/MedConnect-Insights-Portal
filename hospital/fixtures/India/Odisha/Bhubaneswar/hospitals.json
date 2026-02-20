@@ -1,0 +1,97 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 180,
+    "fields": {
+      "name": "Prime Medical Center",
+      "registration_number": "e02e4d3e-d2ae-46ad-ba71-78cea607abe1",
+      "address": "20/491 Janpath, Unit 1, Bhubaneswar - 751013",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "pincode": 751013,
+      "phone": "4228817553",
+      "email": "hchakrabarti@mutti.net",
+      "latitude": 20.243642,
+      "longitude": 85.868973,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.920188",
+      "updated_at": "2025-12-01T21:47:14.920188"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 181,
+    "fields": {
+      "name": "Sunrise Hospital",
+      "registration_number": "056fe418-b9b6-4484-901b-30076d490855",
+      "address": "H.No. 015 Janpath, Jaydev Vihar, Bhubaneswar - 751013",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "pincode": 751013,
+      "phone": "07072539928",
+      "email": "edhithamander@sant.org",
+      "latitude": 20.215695,
+      "longitude": 85.854805,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.921541",
+      "updated_at": "2025-12-01T21:47:14.921541"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 182,
+    "fields": {
+      "name": "Sunrise Hospital",
+      "registration_number": "72cd21f0-b6f9-4668-bc1a-6f334d0efb04",
+      "address": "H.No. 482 Jaydev Vihar, Unit 1, Bhubaneswar - 751013",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "pincode": 751013,
+      "phone": "09510298660",
+      "email": "atharv62@dhaliwal-chakrabarti.com",
+      "latitude": 20.251269,
+      "longitude": 85.841121,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.921541",
+      "updated_at": "2025-12-01T21:47:14.921541"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 183,
+    "fields": {
+      "name": "Global Hospital",
+      "registration_number": "cfe3dae1-2e75-47aa-ae71-b9b4e9efab2f",
+      "address": "06 Janpath, Unit 1, Bhubaneswar - 751013",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "pincode": 751013,
+      "phone": "+910173276661",
+      "email": "clad@das.info",
+      "latitude": 20.246874,
+      "longitude": 85.850065,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.922575",
+      "updated_at": "2025-12-01T21:47:14.922575"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 184,
+    "fields": {
+      "name": "Unity Hospital",
+      "registration_number": "c0723ee1-3d14-4507-ac62-17824c966439",
+      "address": "H.No. 55 Nayapalli, Unit 1, Bhubaneswar - 751013",
+      "city": "Bhubaneswar",
+      "state": "Odisha",
+      "pincode": 751013,
+      "phone": "09138372120",
+      "email": "usant@badal.net",
+      "latitude": 20.211452,
+      "longitude": 85.86316,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.923564",
+      "updated_at": "2025-12-01T21:47:14.923564"
+    }
+  }
+]

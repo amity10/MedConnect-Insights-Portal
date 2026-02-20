@@ -1,0 +1,97 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 213,
+        "fields": {
+            "name": "CityCare Health Institute",
+            "registration_number": "53284a31-bed8-43e9-9a73-3bd92b109bfb",
+            "address": "H.No. 17 Market Road, Central, Bilaspur - 770185",
+            "city": "Bilaspur",
+            "state": "Chhattisgarh",
+            "pincode": 770185,
+            "phone": "+916283758568",
+            "email": "pgoel@vig-narain.com",
+            "latitude": 20.218811,
+            "longitude": 77.841396,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.997513",
+            "updated_at": "2025-12-01T21:47:14.997513"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 214,
+        "fields": {
+            "name": "Unity Hospital",
+            "registration_number": "6d1a2dd3-4d65-41f6-b614-e28603ed6a56",
+            "address": "H.No. 137 Market Road, Town, Bilaspur - 770185",
+            "city": "Bilaspur",
+            "state": "Chhattisgarh",
+            "pincode": 770185,
+            "phone": "06956313452",
+            "email": "yashodharadugal@anand.biz",
+            "latitude": 20.342609,
+            "longitude": 75.888947,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.998573",
+            "updated_at": "2025-12-01T21:47:14.998573"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 215,
+        "fields": {
+            "name": "Unity Health Institute",
+            "registration_number": "a2197cee-ad5b-4def-8510-eef858d7db81",
+            "address": "441 College Road, Town, Bilaspur - 770185",
+            "city": "Bilaspur",
+            "state": "Chhattisgarh",
+            "pincode": 770185,
+            "phone": "0325298967",
+            "email": "mohanreva@ratta.com",
+            "latitude": 20.174106,
+            "longitude": 77.098805,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.999577",
+            "updated_at": "2025-12-01T21:47:14.999577"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 216,
+        "fields": {
+            "name": "Apex Hospital",
+            "registration_number": "4eb1da8e-8eba-4ca3-a7da-3eac9a620929",
+            "address": "672 Temple Road, Central, Bilaspur - 770185",
+            "city": "Bilaspur",
+            "state": "Chhattisgarh",
+            "pincode": 770185,
+            "phone": "07732999969",
+            "email": "valavarenya@munshi.com",
+            "latitude": 20.609226,
+            "longitude": 72.122599,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.999577",
+            "updated_at": "2025-12-01T21:47:14.999577"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 217,
+        "fields": {
+            "name": "Global Medical Center",
+            "registration_number": "982f49d0-5198-4f5d-9148-a263fe1fa6cc",
+            "address": "913 Market Road, Central, Bilaspur - 770185",
+            "city": "Bilaspur",
+            "state": "Chhattisgarh",
+            "pincode": 770185,
+            "phone": "1888997764",
+            "email": "anamikavohra@oak-mall.org",
+            "latitude": 20.099966,
+            "longitude": 77.573682,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.000574",
+            "updated_at": "2025-12-01T21:47:15.000574"
+        }
+    }
+]

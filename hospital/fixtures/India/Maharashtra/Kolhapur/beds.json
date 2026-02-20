@@ -1,0 +1,145 @@
+[
+  {
+    "model": "hospital.bedavailability",
+    "pk": 178,
+    "fields": {
+      "hospital": 71,
+      "ward_name": "Surgical",
+      "total_beds": 148,
+      "available_beds": 54,
+      "last_updated": "2025-12-01T21:26:55.420647"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 179,
+    "fields": {
+      "hospital": 71,
+      "ward_name": "Surgical",
+      "total_beds": 14,
+      "available_beds": 12,
+      "last_updated": "2025-12-01T21:26:55.420647"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 180,
+    "fields": {
+      "hospital": 71,
+      "ward_name": "Maternity",
+      "total_beds": 45,
+      "available_beds": 10,
+      "last_updated": "2025-12-01T21:26:55.420647"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 181,
+    "fields": {
+      "hospital": 71,
+      "ward_name": "General",
+      "total_beds": 22,
+      "available_beds": 15,
+      "last_updated": "2025-12-01T21:26:55.420647"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 182,
+    "fields": {
+      "hospital": 72,
+      "ward_name": "General",
+      "total_beds": 134,
+      "available_beds": 41,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 183,
+    "fields": {
+      "hospital": 72,
+      "ward_name": "Surgical",
+      "total_beds": 82,
+      "available_beds": 61,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 184,
+    "fields": {
+      "hospital": 72,
+      "ward_name": "Pediatric",
+      "total_beds": 67,
+      "available_beds": 16,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 185,
+    "fields": {
+      "hospital": 72,
+      "ward_name": "Pediatric",
+      "total_beds": 29,
+      "available_beds": 15,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 186,
+    "fields": {
+      "hospital": 73,
+      "ward_name": "Pediatric",
+      "total_beds": 45,
+      "available_beds": 31,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 187,
+    "fields": {
+      "hospital": 73,
+      "ward_name": "Maternity",
+      "total_beds": 114,
+      "available_beds": 44,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 188,
+    "fields": {
+      "hospital": 73,
+      "ward_name": "General",
+      "total_beds": 12,
+      "available_beds": 6,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 189,
+    "fields": {
+      "hospital": 73,
+      "ward_name": "Maternity",
+      "total_beds": 52,
+      "available_beds": 50,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 190,
+    "fields": {
+      "hospital": 74,
+      "ward_name": "Pediatric",
+      "total_beds": 107,
+      "available_beds": 101,
+      "last_updated": "2025-12-01T21:26:55.421644"
+    }
+  }
+]

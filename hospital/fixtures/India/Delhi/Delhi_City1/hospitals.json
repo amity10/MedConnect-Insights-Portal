@@ -1,0 +1,97 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 278,
+    "fields": {
+      "name": "Global Medical Center",
+      "registration_number": "eb577d64-c59e-41e8-8b58-d345fbf6520f",
+      "address": "19/737 Market Road, Central, UnionTerritory_Delhi_City1 - 504869",
+      "city": "UnionTerritory_Delhi_City1",
+      "state": "UnionTerritory_Delhi",
+      "pincode": 504869,
+      "phone": "7617705870",
+      "email": "madhav07@ghose-chad.com",
+      "latitude": 20.889494,
+      "longitude": 76.523469,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:15.164539",
+      "updated_at": "2025-12-01T21:47:15.164539"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 279,
+    "fields": {
+      "name": "Sunrise Hospital",
+      "registration_number": "780285b9-44ea-4ff5-a298-44b11c38ad84",
+      "address": "456 Station Road, Central, UnionTerritory_Delhi_City1 - 504869",
+      "city": "UnionTerritory_Delhi_City1",
+      "state": "UnionTerritory_Delhi",
+      "pincode": 504869,
+      "phone": "0015484874",
+      "email": "tpall@hegde-kuruvilla.com",
+      "latitude": 20.614792,
+      "longitude": 73.793198,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:15.165048",
+      "updated_at": "2025-12-01T21:47:15.165048"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 280,
+    "fields": {
+      "name": "Prime Medical Center",
+      "registration_number": "3ba6dc1c-2cc4-48c0-a453-6e18b1601cc3",
+      "address": "H.No. 24 College Road, Town, UnionTerritory_Delhi_City1 - 504869",
+      "city": "UnionTerritory_Delhi_City1",
+      "state": "UnionTerritory_Delhi",
+      "pincode": 504869,
+      "phone": "+911791128614",
+      "email": "fbobal@chokshi-issac.biz",
+      "latitude": 20.902119,
+      "longitude": 75.506829,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:15.166057",
+      "updated_at": "2025-12-01T21:47:15.166057"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 281,
+    "fields": {
+      "name": "CityCare Hospital",
+      "registration_number": "0995c93f-c30b-4652-97c9-f8be88c09da3",
+      "address": "971 Temple Road, Central, UnionTerritory_Delhi_City1 - 504869",
+      "city": "UnionTerritory_Delhi_City1",
+      "state": "UnionTerritory_Delhi",
+      "pincode": 504869,
+      "phone": "+915334420831",
+      "email": "urishillabora@chahal.com",
+      "latitude": 20.972292,
+      "longitude": 74.493614,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:15.166057",
+      "updated_at": "2025-12-01T21:47:15.166057"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 282,
+    "fields": {
+      "name": "Unity Medical Center",
+      "registration_number": "014dccec-696c-4fa3-afd5-e78b084b11a6",
+      "address": "H.No. 440 Market Road, Town, UnionTerritory_Delhi_City1 - 504869",
+      "city": "UnionTerritory_Delhi_City1",
+      "state": "UnionTerritory_Delhi",
+      "pincode": 504869,
+      "phone": "02621959888",
+      "email": "jason08@kapur-vora.com",
+      "latitude": 20.618477,
+      "longitude": 76.57716,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:15.167055",
+      "updated_at": "2025-12-01T21:47:15.167055"
+    }
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "model": "hospital.department",
+    "pk": 870,
+    "fields": {
+      "hospital": 117,
+      "name": "Urology",
+      "floor": "Floor 6",
+      "services": "Comprehensive Urology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 871,
+    "fields": {
+      "hospital": 117,
+      "name": "Dermatology",
+      "floor": "Floor 2",
+      "services": "Comprehensive Dermatology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 872,
+    "fields": {
+      "hospital": 117,
+      "name": "Psychiatry",
+      "floor": "Floor 2",
+      "services": "Comprehensive Psychiatry services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 873,
+    "fields": {
+      "hospital": 117,
+      "name": "Cardiology",
+      "floor": "Floor 2",
+      "services": "Comprehensive Cardiology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 874,
+    "fields": {
+      "hospital": 117,
+      "name": "Orthopedics",
+      "floor": "Floor 1",
+      "services": "Comprehensive Orthopedics services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 875,
+    "fields": {
+      "hospital": 117,
+      "name": "Neurology",
+      "floor": "Floor 1",
+      "services": "Comprehensive Neurology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 876,
+    "fields": {
+      "hospital": 118,
+      "name": "Nephrology",
+      "floor": "Floor 6",
+      "services": "Comprehensive Nephrology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 877,
+    "fields": {
+      "hospital": 118,
+      "name": "Pulmonology",
+      "floor": "Floor 5",
+      "services": "Comprehensive Pulmonology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 878,
+    "fields": {
+      "hospital": 118,
+      "name": "Oncology",
+      "floor": "Floor 3",
+      "services": "Comprehensive Oncology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 879,
+    "fields": {
+      "hospital": 118,
+      "name": "Psychiatry",
+      "floor": "Floor 4",
+      "services": "Comprehensive Psychiatry services"
+    }
+  }
+]

@@ -1,0 +1,40 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 276,
+        "fields": {
+            "name": "CityCare Hospital",
+            "registration_number": "15344701-3636-4d14-97f9-d8e664ba60d0",
+            "address": "37 Hospital Road, Central, Namchi - 211593",
+            "city": "Namchi",
+            "state": "Sikkim",
+            "pincode": 211593,
+            "phone": "+914937587607",
+            "email": "samar59@doctor.com",
+            "latitude": 20.039492,
+            "longitude": 72.261588,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.154091",
+            "updated_at": "2025-12-01T21:47:15.154091"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 277,
+        "fields": {
+            "name": "Sunrise Medical Center",
+            "registration_number": "b6cd66f3-9757-4056-9789-58eb2dd3ddee",
+            "address": "023 Temple Road, Central, Namchi - 211593",
+            "city": "Namchi",
+            "state": "Sikkim",
+            "pincode": 211593,
+            "phone": "0342114730",
+            "email": "ekbalkunda@vig.info",
+            "latitude": 20.743955,
+            "longitude": 72.920677,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.154091",
+            "updated_at": "2025-12-01T21:47:15.154091"
+        }
+    }
+]

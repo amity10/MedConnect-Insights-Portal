@@ -1,0 +1,59 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 85,
+    "fields": {
+      "name": "Galaxy Medical Center",
+      "registration_number": "e55f0926-c707-4bd3-b113-0fe16536f37d",
+      "address": "32/528 Hospital Road, Bhonsala, Jalgaon - 425002",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "pincode": 425002,
+      "phone": "7225560908",
+      "email": "jackson47@yohannan-aggarwal.com",
+      "latitude": 21.096384,
+      "longitude": 75.449603,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.445645",
+      "updated_at": "2025-12-01T21:26:55.445645"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 86,
+    "fields": {
+      "name": "Royal Clinic",
+      "registration_number": "45cf4a81-9357-47e3-b49d-9306caef2257",
+      "address": "H.No. 32 Market Road, Viladghat, Jalgaon - 425001",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "pincode": 425001,
+      "phone": "00219172414",
+      "email": "iyengaralexander@chakrabarti-sampath.com",
+      "latitude": 21.027529,
+      "longitude": 75.594234,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.446648",
+      "updated_at": "2025-12-01T21:26:55.446648"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 87,
+    "fields": {
+      "name": "Angel Health Institute",
+      "registration_number": "a258ff14-29cd-4f8a-89ad-10640185069e",
+      "address": "H.No. 36 Market Road, Bhonsala, Jalgaon - 425002",
+      "city": "Jalgaon",
+      "state": "Maharashtra",
+      "pincode": 425002,
+      "phone": "3381916956",
+      "email": "ekantikadugal@nayar.com",
+      "latitude": 21.014939,
+      "longitude": 75.476217,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.447648",
+      "updated_at": "2025-12-01T21:26:55.447648"
+    }
+  }
+]

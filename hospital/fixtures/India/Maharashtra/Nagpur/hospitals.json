@@ -1,0 +1,211 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 28,
+    "fields": {
+      "name": "Bloom Hospital",
+      "registration_number": "837209e0-5b1c-4043-b371-f5433d9685c2",
+      "address": "H.No. 19 Sitabuldi Road, Civil Lines, Nagpur - 440012",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440012,
+      "phone": "+919099677631",
+      "email": "daveyagnesh@morar-kalita.com",
+      "latitude": 21.621899,
+      "longitude": 79.266298,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.338643",
+      "updated_at": "2025-12-01T21:26:55.338643"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 29,
+    "fields": {
+      "name": "Galaxy Super Specialty Hospital",
+      "registration_number": "ef38454c-d39f-4f51-a243-292b2290e17c",
+      "address": "69/29 Ramdaspeth Road, Ramdaspeth, Nagpur - 440012",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440012,
+      "phone": "+918594736646",
+      "email": "veda36@yogi.com",
+      "latitude": 21.861966,
+      "longitude": 79.183473,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.340645",
+      "updated_at": "2025-12-01T21:26:55.340645"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 30,
+    "fields": {
+      "name": "Fortune Multispeciality Hospital",
+      "registration_number": "dea79c6f-d30d-4bdc-b9e4-1595cf81de74",
+      "address": "H.No. 36 NH 53, Dharampeth, Nagpur - 440015",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440015,
+      "phone": "01569003995",
+      "email": "ramachakradev@khalsa.com",
+      "latitude": 21.841196,
+      "longitude": 79.17567,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.340645",
+      "updated_at": "2025-12-01T21:26:55.340645"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 31,
+    "fields": {
+      "name": "Silver Oak Multispeciality Hospital",
+      "registration_number": "c5451fe8-9ad0-45f8-91b4-f2195b03ebf0",
+      "address": "51/55 Wardha Road, Civil Lines, Nagpur - 440015",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440015,
+      "phone": "+911451159242",
+      "email": "nathanielmurthy@vyas-karpe.com",
+      "latitude": 21.774048,
+      "longitude": 79.236736,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.340645",
+      "updated_at": "2025-12-01T21:26:55.340645"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 32,
+    "fields": {
+      "name": "Angel Care Hospital",
+      "registration_number": "ce579979-d2e7-4cd0-b8c7-b95875cda561",
+      "address": "96 Sitabuldi Road, Dharampeth, Nagpur - 440018",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440018,
+      "phone": "02476431060",
+      "email": "matthew70@pathak.net",
+      "latitude": 21.716748,
+      "longitude": 79.150421,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.341644",
+      "updated_at": "2025-12-01T21:26:55.341644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 33,
+    "fields": {
+      "name": "Bloom Medical Center",
+      "registration_number": "a3dc6916-59e6-4dfe-b0b5-e1672132c531",
+      "address": "14 Wardha Road, Ramdaspeth, Nagpur - 440012",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440012,
+      "phone": "+913548877914",
+      "email": "grama@lanka.com",
+      "latitude": 21.607525,
+      "longitude": 79.028806,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.344646",
+      "updated_at": "2025-12-01T21:26:55.344646"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 34,
+    "fields": {
+      "name": "Guardian Multispeciality Hospital",
+      "registration_number": "0b20a032-4410-44f0-8dd3-bbd6bf4e89cc",
+      "address": "H.No. 719 Gandhibagh Road, Civil Lines, Nagpur - 440001",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440001,
+      "phone": "2553056613",
+      "email": "jbora@krish.com",
+      "latitude": 21.685371,
+      "longitude": 79.264414,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.346644",
+      "updated_at": "2025-12-01T21:26:55.346644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 35,
+    "fields": {
+      "name": "Lifeline Super Specialty Hospital",
+      "registration_number": "a9e51051-1147-4099-a213-4f9f996e44ca",
+      "address": "13/264 Ramdaspeth Road, Mankapur, Nagpur - 440018",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440018,
+      "phone": "+910776590841",
+      "email": "darpan18@narula-wason.com",
+      "latitude": 21.62825,
+      "longitude": 79.226738,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.346644",
+      "updated_at": "2025-12-01T21:26:55.346644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 36,
+    "fields": {
+      "name": "Sunrise Clinic",
+      "registration_number": "e5faa86d-bcc8-492d-82bb-a6e6e32fa0a0",
+      "address": "86/489 Amravati Road, Mankapur, Nagpur - 440015",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440015,
+      "phone": "4535991452",
+      "email": "majumdaryagnesh@srinivasan.com",
+      "latitude": 21.758826,
+      "longitude": 79.228073,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.347642",
+      "updated_at": "2025-12-01T21:26:55.347642"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 37,
+    "fields": {
+      "name": "Galaxy Multispeciality Hospital",
+      "registration_number": "4d89cdc1-c38d-49ea-b559-4d8356aa9b9c",
+      "address": "41 Amravati Road, Dharampeth, Nagpur - 440012",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440012,
+      "phone": "+918849449039",
+      "email": "ysen@padmanabhan.com",
+      "latitude": 21.858988,
+      "longitude": 79.179073,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.348744",
+      "updated_at": "2025-12-01T21:26:55.348744"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 38,
+    "fields": {
+      "name": "Royal Care Hospital",
+      "registration_number": "b93b0567-9f9d-4212-8d9e-c7c26cb2f57e",
+      "address": "85/76 NH 53, Sitabuldi, Nagpur - 440010",
+      "city": "Nagpur",
+      "state": "Maharashtra",
+      "pincode": 440010,
+      "phone": "01053445098",
+      "email": "dpathak@wagle-agate.com",
+      "latitude": 21.819424,
+      "longitude": 79.094645,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.349740",
+      "updated_at": "2025-12-01T21:26:55.349740"
+    }
+  }
+]

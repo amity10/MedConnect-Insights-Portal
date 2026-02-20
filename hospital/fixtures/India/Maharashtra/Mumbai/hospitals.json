@@ -1,0 +1,344 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 1,
+    "fields": {
+      "name": "CityCare Multispeciality Hospital",
+      "registration_number": "2c30ab12-f567-42f8-bd03-b8eb2d1fda3c",
+      "address": "344 Hill Road, Bandra East, Mumbai - 400077",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400077,
+      "phone": "9413101535",
+      "email": "aahana88@agate.com",
+      "latitude": 18.97943,
+      "longitude": 72.87887,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.307203",
+      "updated_at": "2025-12-01T21:26:55.307203"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 2,
+    "fields": {
+      "name": "Noble Clinic",
+      "registration_number": "2ef6f102-3ce2-4dda-a873-8f3bee05b690",
+      "address": "74/72 Link Road, Bandra East, Mumbai - 400050",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400050,
+      "phone": "02059262747",
+      "email": "mananmammen@khalsa-basu.com",
+      "latitude": 19.294299,
+      "longitude": 72.948206,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.307203",
+      "updated_at": "2025-12-01T21:26:55.307203"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 3,
+    "fields": {
+      "name": "Noble Medical Center",
+      "registration_number": "10c4a40d-5d73-4af5-9ea0-cbbe76dc9965",
+      "address": "71/096 Marine Drive, Kandivali, Mumbai - 400077",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400077,
+      "phone": "04191139811",
+      "email": "dkant@suresh.net",
+      "latitude": 19.140006,
+      "longitude": 72.934767,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.308203",
+      "updated_at": "2025-12-01T21:26:55.308203"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 4,
+    "fields": {
+      "name": "Guardian Super Specialty Hospital",
+      "registration_number": "0d6c1232-9f41-4252-adf8-c2358d548e3a",
+      "address": "15 Link Road, Andheri West, Mumbai - 400014",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400014,
+      "phone": "+913355648022",
+      "email": "unni77@wali.net",
+      "latitude": 19.040759,
+      "longitude": 72.858912,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.308203",
+      "updated_at": "2025-12-01T21:26:55.308203"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 5,
+    "fields": {
+      "name": "Unity Super Specialty Hospital",
+      "registration_number": "d787fee3-e779-4f9f-94bc-53c5c5e19333",
+      "address": "73/044 SV Road, Andheri West, Mumbai - 400068",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400068,
+      "phone": "1815393648",
+      "email": "kashishmurty@nadig.com",
+      "latitude": 18.976194,
+      "longitude": 72.922644,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.309200",
+      "updated_at": "2025-12-01T21:26:55.309200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 6,
+    "fields": {
+      "name": "Fortune Hospital",
+      "registration_number": "571efe4e-687d-4774-b2ee-9599891790f9",
+      "address": "099 Marine Drive, Kandivali, Mumbai - 400064",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400064,
+      "phone": "+916385363423",
+      "email": "fitanbhatnagar@gokhale-kara.com",
+      "latitude": 18.942244,
+      "longitude": 72.858496,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.309200",
+      "updated_at": "2025-12-01T21:26:55.309200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 7,
+    "fields": {
+      "name": "Faith Multispeciality Hospital",
+      "registration_number": "8d3db299-d9eb-4bbb-842e-29a7e8eac6e2",
+      "address": "H.No. 549 Sion Trombay Road, Powai, Mumbai - 400076",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400076,
+      "phone": "00882582220",
+      "email": "upalla@sachar.info",
+      "latitude": 19.278181,
+      "longitude": 72.75403,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.310200",
+      "updated_at": "2025-12-01T21:26:55.310200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 8,
+    "fields": {
+      "name": "Lotus Medical Center",
+      "registration_number": "1440c84f-5dcb-4933-9ab4-96278d736847",
+      "address": "H.No. 85 Link Road, Bandra East, Mumbai - 400050",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400050,
+      "phone": "+918815733588",
+      "email": "raghavanedhitha@sunder.com",
+      "latitude": 19.157239,
+      "longitude": 72.93519,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.311200",
+      "updated_at": "2025-12-01T21:26:55.311200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 9,
+    "fields": {
+      "name": "Horizon Medical Center",
+      "registration_number": "f2cb1ad7-f4fe-4dee-8614-63b6a06a664a",
+      "address": "82/32 Dr Annie Besant Road, Bandra West, Mumbai - 400014",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400014,
+      "phone": "1838669611",
+      "email": "isaac56@mandal.info",
+      "latitude": 19.265313,
+      "longitude": 72.804185,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.311200",
+      "updated_at": "2025-12-01T21:26:55.311200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 10,
+    "fields": {
+      "name": "Heritage Multispeciality Hospital",
+      "registration_number": "daa3d02e-fe58-4eb3-a166-de3cd79a2f08",
+      "address": "19/51 Dr Annie Besant Road, Dadar, Mumbai - 400071",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400071,
+      "phone": "3602129302",
+      "email": "tailorfrado@cheema.com",
+      "latitude": 19.172223,
+      "longitude": 72.844583,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.312200",
+      "updated_at": "2025-12-01T21:26:55.312200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 11,
+    "fields": {
+      "name": "Lotus Super Specialty Hospital",
+      "registration_number": "aba025da-9cf1-4caf-a79a-3b96f2157a46",
+      "address": "95/85 Sion Trombay Road, Dadar, Mumbai - 400068",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400068,
+      "phone": "+913042830217",
+      "email": "raghavsubramanian@batra-hayer.net",
+      "latitude": 18.992705,
+      "longitude": 72.850863,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.313200",
+      "updated_at": "2025-12-01T21:26:55.313200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 12,
+    "fields": {
+      "name": "Global Multispeciality Hospital",
+      "registration_number": "8eea5e66-38a8-4a6e-a7fb-ccb15c4d8974",
+      "address": "534 Nepean Sea Road, Chembur, Mumbai - 400058",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400058,
+      "phone": "04203843858",
+      "email": "zansi98@naik.com",
+      "latitude": 19.103675,
+      "longitude": 72.955417,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.313200",
+      "updated_at": "2025-12-01T21:26:55.313200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 13,
+    "fields": {
+      "name": "Trinity Clinic",
+      "registration_number": "5882cf31-743f-48d8-aab1-228c4a98d261",
+      "address": "51/85 Marine Drive, Andheri East, Mumbai - 400014",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400014,
+      "phone": "+913578871182",
+      "email": "dashimaran@venkataraman.biz",
+      "latitude": 19.056954,
+      "longitude": 72.888306,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.314200",
+      "updated_at": "2025-12-01T21:26:55.314200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 14,
+    "fields": {
+      "name": "Lifeline Clinic",
+      "registration_number": "608f691f-184e-47b2-87b9-f401e9f1d287",
+      "address": "41/64 Dr Annie Besant Road, Bandra East, Mumbai - 400068",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400068,
+      "phone": "+912626789894",
+      "email": "narasimhansimon@mukhopadhyay.com",
+      "latitude": 19.052431,
+      "longitude": 72.979907,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.315200",
+      "updated_at": "2025-12-01T21:26:55.315200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 15,
+    "fields": {
+      "name": "Trinity Hospital",
+      "registration_number": "19bb4991-a09f-46b0-927d-38e0b847b798",
+      "address": "64/98 Marine Drive, Kandivali, Mumbai - 400068",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400068,
+      "phone": "06141006391",
+      "email": "ayaansangha@rao.net",
+      "latitude": 18.956915,
+      "longitude": 72.841998,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.315200",
+      "updated_at": "2025-12-01T21:26:55.315200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 16,
+    "fields": {
+      "name": "Pulse Health Institute",
+      "registration_number": "5cd9bdf7-2cd1-4117-9bd6-94cbc0e9f488",
+      "address": "32/599 Andheri Kurla Road, Bandra West, Mumbai - 400068",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400068,
+      "phone": "3323938563",
+      "email": "ikbal71@barad.com",
+      "latitude": 19.105235,
+      "longitude": 72.928012,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.316200",
+      "updated_at": "2025-12-01T21:26:55.316200"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 17,
+    "fields": {
+      "name": "Metro Care Hospital",
+      "registration_number": "2ece74f1-700c-46f3-a86e-2d092b708a90",
+      "address": "66/53 Carter Road, Kandivali, Mumbai - 400005",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400005,
+      "phone": "8199017730",
+      "email": "erattan@dasgupta.info",
+      "latitude": 19.278615,
+      "longitude": 72.819131,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.318202",
+      "updated_at": "2025-12-01T21:26:55.318202"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 18,
+    "fields": {
+      "name": "Unity Super Specialty Hospital",
+      "registration_number": "3f4a8f67-faa7-40a3-8929-8a88d505d8aa",
+      "address": "59/82 Link Road, Andheri East, Mumbai - 400058",
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400058,
+      "phone": "03020502052",
+      "email": "ekbal16@ray.com",
+      "latitude": 19.159091,
+      "longitude": 72.886934,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.318202",
+      "updated_at": "2025-12-01T21:26:55.318202"
+    }
+  }
+]

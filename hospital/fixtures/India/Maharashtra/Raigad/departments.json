@@ -1,0 +1,102 @@
+[
+  {
+    "model": "hospital.department",
+    "pk": 860,
+    "fields": {
+      "hospital": 116,
+      "name": "Urology",
+      "floor": "Floor 5",
+      "services": "Comprehensive Urology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 861,
+    "fields": {
+      "hospital": 116,
+      "name": "Pediatrics",
+      "floor": "Floor 1",
+      "services": "Comprehensive Pediatrics services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 862,
+    "fields": {
+      "hospital": 116,
+      "name": "Ophthalmology",
+      "floor": "Floor 1",
+      "services": "Comprehensive Ophthalmology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 863,
+    "fields": {
+      "hospital": 116,
+      "name": "Psychiatry",
+      "floor": "Floor 2",
+      "services": "Comprehensive Psychiatry services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 864,
+    "fields": {
+      "hospital": 116,
+      "name": "Pulmonology",
+      "floor": "Floor 2",
+      "services": "Comprehensive Pulmonology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 865,
+    "fields": {
+      "hospital": 116,
+      "name": "Neurology",
+      "floor": "Floor 3",
+      "services": "Comprehensive Neurology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 866,
+    "fields": {
+      "hospital": 116,
+      "name": "Cardiology",
+      "floor": "Floor 6",
+      "services": "Comprehensive Cardiology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 867,
+    "fields": {
+      "hospital": 116,
+      "name": "Gastroenterology",
+      "floor": "Floor 1",
+      "services": "Comprehensive Gastroenterology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 868,
+    "fields": {
+      "hospital": 116,
+      "name": "Nephrology",
+      "floor": "Floor 3",
+      "services": "Comprehensive Nephrology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 869,
+    "fields": {
+      "hospital": 116,
+      "name": "Dermatology",
+      "floor": "Floor 4",
+      "services": "Comprehensive Dermatology services"
+    }
+  }
+]

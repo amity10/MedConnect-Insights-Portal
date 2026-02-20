@@ -1,0 +1,97 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 252,
+        "fields": {
+            "name": "Prime Health Institute",
+            "registration_number": "4caaf24c-1f52-4cc2-b072-cfd95619e9f1",
+            "address": "H.No. 54 College Road, Town, Dimapur - 936297",
+            "city": "Dimapur",
+            "state": "Nagaland",
+            "pincode": 936297,
+            "phone": "0572425022",
+            "email": "ayush01@lad-loke.info",
+            "latitude": 20.858503,
+            "longitude": 73.53503,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.094011",
+            "updated_at": "2025-12-01T21:47:15.094011"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 253,
+        "fields": {
+            "name": "CityCare Hospital",
+            "registration_number": "47cd63b3-5388-44e8-92f3-1c6703958b20",
+            "address": "H.No. 22 Hospital Road, Town, Dimapur - 936297",
+            "city": "Dimapur",
+            "state": "Nagaland",
+            "pincode": 936297,
+            "phone": "+911222242914",
+            "email": "krishnamurthyelijah@mangat-chand.com",
+            "latitude": 20.77443,
+            "longitude": 77.975259,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.095018",
+            "updated_at": "2025-12-01T21:47:15.095018"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 254,
+        "fields": {
+            "name": "Prime Hospital",
+            "registration_number": "58ef354b-520a-4e94-af79-ef322bd234fd",
+            "address": "60/23 Main Road, Central, Dimapur - 936297",
+            "city": "Dimapur",
+            "state": "Nagaland",
+            "pincode": 936297,
+            "phone": "+910094109870",
+            "email": "natarajanindira@anne.com",
+            "latitude": 20.458598,
+            "longitude": 72.332175,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.096006",
+            "updated_at": "2025-12-01T21:47:15.096006"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 255,
+        "fields": {
+            "name": "Apex Hospital",
+            "registration_number": "8cea3b65-3ae5-41fd-b8da-85fe3b19d046",
+            "address": "H.No. 403 Temple Road, Town, Dimapur - 936297",
+            "city": "Dimapur",
+            "state": "Nagaland",
+            "pincode": 936297,
+            "phone": "7890961695",
+            "email": "echakrabarti@mander.biz",
+            "latitude": 20.909227,
+            "longitude": 73.490763,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.096006",
+            "updated_at": "2025-12-01T21:47:15.096006"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 256,
+        "fields": {
+            "name": "CityCare Medical Center",
+            "registration_number": "f3fac5b7-d237-4385-a09d-30a8d9c10812",
+            "address": "66 Station Road, Central, Dimapur - 936297",
+            "city": "Dimapur",
+            "state": "Nagaland",
+            "pincode": 936297,
+            "phone": "4476206547",
+            "email": "xmittal@choudhary-shetty.org",
+            "latitude": 20.646521,
+            "longitude": 76.113367,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.097014",
+            "updated_at": "2025-12-01T21:47:15.097014"
+        }
+    }
+]

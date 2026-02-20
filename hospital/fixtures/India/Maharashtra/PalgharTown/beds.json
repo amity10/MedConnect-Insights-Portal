@@ -1,0 +1,57 @@
+[
+  {
+    "model": "hospital.bedavailability",
+    "pk": 332,
+    "fields": {
+      "hospital": 135,
+      "ward_name": "General",
+      "total_beds": 145,
+      "available_beds": 114,
+      "last_updated": "2025-12-01T21:26:55.582639"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 333,
+    "fields": {
+      "hospital": 135,
+      "ward_name": "Private",
+      "total_beds": 43,
+      "available_beds": 10,
+      "last_updated": "2025-12-01T21:26:55.582639"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 334,
+    "fields": {
+      "hospital": 136,
+      "ward_name": "Private",
+      "total_beds": 57,
+      "available_beds": 16,
+      "last_updated": "2025-12-01T21:26:55.583633"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 335,
+    "fields": {
+      "hospital": 136,
+      "ward_name": "Surgical",
+      "total_beds": 73,
+      "available_beds": 69,
+      "last_updated": "2025-12-01T21:26:55.583633"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 336,
+    "fields": {
+      "hospital": 136,
+      "ward_name": "General",
+      "total_beds": 16,
+      "available_beds": 4,
+      "last_updated": "2025-12-01T21:26:55.583633"
+    }
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "model": "hospital.icustatus",
+    "pk": 48,
+    "fields": {
+      "hospital": 48,
+      "total_icu_beds": 10,
+      "available_icu_beds": 1,
+      "ventilators_available": 8,
+      "last_updated": "2025-12-01T21:26:55.380667"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 49,
+    "fields": {
+      "hospital": 49,
+      "total_icu_beds": 8,
+      "available_icu_beds": 8,
+      "ventilators_available": 4,
+      "last_updated": "2025-12-01T21:26:55.381754"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 50,
+    "fields": {
+      "hospital": 50,
+      "total_icu_beds": 13,
+      "available_icu_beds": 7,
+      "ventilators_available": 1,
+      "last_updated": "2025-12-01T21:26:55.381754"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 51,
+    "fields": {
+      "hospital": 51,
+      "total_icu_beds": 18,
+      "available_icu_beds": 11,
+      "ventilators_available": 1,
+      "last_updated": "2025-12-01T21:26:55.382748"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 52,
+    "fields": {
+      "hospital": 52,
+      "total_icu_beds": 15,
+      "available_icu_beds": 8,
+      "ventilators_available": 5,
+      "last_updated": "2025-12-01T21:26:55.383748"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 53,
+    "fields": {
+      "hospital": 53,
+      "total_icu_beds": 5,
+      "available_icu_beds": 5,
+      "ventilators_available": 1,
+      "last_updated": "2025-12-01T21:26:55.384747"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 54,
+    "fields": {
+      "hospital": 54,
+      "total_icu_beds": 18,
+      "available_icu_beds": 3,
+      "ventilators_available": 3,
+      "last_updated": "2025-12-01T21:26:55.384747"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 55,
+    "fields": {
+      "hospital": 55,
+      "total_icu_beds": 12,
+      "available_icu_beds": 9,
+      "ventilators_available": 7,
+      "last_updated": "2025-12-01T21:26:55.385644"
+    }
+  }
+]

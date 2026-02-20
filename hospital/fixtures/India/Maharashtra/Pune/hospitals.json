@@ -1,0 +1,173 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 19,
+    "fields": {
+      "name": "Fortune Hospital",
+      "registration_number": "eef8b8e2-97ee-43e2-8656-2017a52359a1",
+      "address": "810 Satara Road, Hadapsar, Pune - 411004",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411004,
+      "phone": "+915412497467",
+      "email": "amolsood@parmer-upadhyay.com",
+      "latitude": 18.495926,
+      "longitude": 73.851905,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.328644",
+      "updated_at": "2025-12-01T21:26:55.328644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 20,
+    "fields": {
+      "name": "Hope Clinic",
+      "registration_number": "99c21967-c57a-4385-af98-bffa814a1819",
+      "address": "67/94 Nagar Road, Kothrud, Pune - 411004",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411004,
+      "phone": "+917402633037",
+      "email": "vedika11@subramaniam-mani.info",
+      "latitude": 18.587678,
+      "longitude": 73.821297,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.328644",
+      "updated_at": "2025-12-01T21:26:55.328644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 21,
+    "fields": {
+      "name": "Guardian Clinic",
+      "registration_number": "2d396230-4ed0-49c8-8c32-c39c5b3830e8",
+      "address": "261 Nagar Road, Hinjewadi, Pune - 411057",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411057,
+      "phone": "08297785861",
+      "email": "ikshitapadmanabhan@grover.com",
+      "latitude": 18.634566,
+      "longitude": 73.890908,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.329748",
+      "updated_at": "2025-12-01T21:26:55.329748"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 22,
+    "fields": {
+      "name": "Horizon Clinic",
+      "registration_number": "af2fea73-5635-4e7d-af74-86257c9988fa",
+      "address": "920 Pashan Road, Wakad, Pune - 411057",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411057,
+      "phone": "3030849353",
+      "email": "baradchaitaly@om-agarwal.com",
+      "latitude": 18.493909,
+      "longitude": 73.769732,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.329748",
+      "updated_at": "2025-12-01T21:26:55.329748"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 23,
+    "fields": {
+      "name": "Heritage Super Specialty Hospital",
+      "registration_number": "e2247b28-96d2-451e-ab65-07f799b91c7a",
+      "address": "96/57 Nagar Road, Kothrud, Pune - 411057",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411057,
+      "phone": "00902015151",
+      "email": "patelwarda@shah-sidhu.com",
+      "latitude": 18.497093,
+      "longitude": 73.92758,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.330743",
+      "updated_at": "2025-12-01T21:26:55.330743"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 24,
+    "fields": {
+      "name": "Lifeline Care Hospital",
+      "registration_number": "f277ae04-2031-46b7-aecb-f79811c766f2",
+      "address": "96/898 Baner Road, Kalyani Nagar, Pune - 411057",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411057,
+      "phone": "+915974535507",
+      "email": "maanas73@bora-sastry.biz",
+      "latitude": 18.486718,
+      "longitude": 73.874845,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.330743",
+      "updated_at": "2025-12-01T21:26:55.330743"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 25,
+    "fields": {
+      "name": "Prime Super Specialty Hospital",
+      "registration_number": "ca9c3eca-71b6-460b-8e20-2849f33cb85a",
+      "address": "91/36 Pashan Road, Shivajinagar, Pune - 411028",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411028,
+      "phone": "04168272714",
+      "email": "ayushman49@uppal-solanki.info",
+      "latitude": 18.577564,
+      "longitude": 73.942821,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.331750",
+      "updated_at": "2025-12-01T21:26:55.331750"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 26,
+    "fields": {
+      "name": "Angel Multispeciality Hospital",
+      "registration_number": "f495d487-4d3f-426f-a935-4541a980bdf8",
+      "address": "38/21 Sinhagad Road, Shivajinagar, Pune - 411004",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411004,
+      "phone": "09375934980",
+      "email": "kala38@prashad-mitra.com",
+      "latitude": 18.532599,
+      "longitude": 73.902211,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.331750",
+      "updated_at": "2025-12-01T21:26:55.331750"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 27,
+    "fields": {
+      "name": "Metro Medical Center",
+      "registration_number": "f7046977-d926-4384-b02a-3d3d7e920aa6",
+      "address": "898 FC Road, Hinjewadi, Pune - 411038",
+      "city": "Pune",
+      "state": "Maharashtra",
+      "pincode": 411038,
+      "phone": "+911081942398",
+      "email": "samar15@tandon.com",
+      "latitude": 18.597339,
+      "longitude": 73.949589,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.332743",
+      "updated_at": "2025-12-01T21:26:55.332743"
+    }
+  }
+]

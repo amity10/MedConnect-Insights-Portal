@@ -1,0 +1,114 @@
+[
+  {
+    "model": "hospital.doctor",
+    "pk": 3722,
+    "fields": {
+      "hospital": 138,
+      "department": 1030,
+      "name": "Kashish Ghosh",
+      "qualification": "MS",
+      "specialization": "Neurology",
+      "experience_years": 19,
+      "contact_number": "00956218395",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:26:55.589974"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 3723,
+    "fields": {
+      "hospital": 138,
+      "department": 1030,
+      "name": "Upkaar Natt",
+      "qualification": "MS",
+      "specialization": "Neurology",
+      "experience_years": 7,
+      "contact_number": "1803112559",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:26:55.589974"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 3724,
+    "fields": {
+      "hospital": 138,
+      "department": 1031,
+      "name": "Pranav Dara",
+      "qualification": "DNB",
+      "specialization": "Pulmonology",
+      "experience_years": 23,
+      "contact_number": "+910750312350",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:26:55.589974"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 3725,
+    "fields": {
+      "hospital": 138,
+      "department": 1031,
+      "name": "Vinaya Keer",
+      "qualification": "DNB",
+      "specialization": "Pulmonology",
+      "experience_years": 3,
+      "contact_number": "+912368903208",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:26:55.589974"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 3726,
+    "fields": {
+      "hospital": 138,
+      "department": 1031,
+      "name": "Kala Srinivas",
+      "qualification": "MS",
+      "specialization": "Pulmonology",
+      "experience_years": 16,
+      "contact_number": "05027605083",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:26:55.589974"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 3727,
+    "fields": {
+      "hospital": 138,
+      "department": 1032,
+      "name": "Vedant Dalal",
+      "qualification": "DM",
+      "specialization": "Urology",
+      "experience_years": 30,
+      "contact_number": "+914261328131",
+      "is_on_duty": true,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:26:55.589974"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 3728,
+    "fields": {
+      "hospital": 138,
+      "department": 1032,
+      "name": "Fiyaz Bail",
+      "qualification": "MS",
+      "specialization": "Urology",
+      "experience_years": 10,
+      "contact_number": "03638530050",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:26:55.589974"
+    }
+  }
+]

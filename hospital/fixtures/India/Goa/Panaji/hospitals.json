@@ -1,0 +1,59 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 218,
+        "fields": {
+            "name": "Sunrise Hospital",
+            "registration_number": "c7f42e3f-063c-4c43-8583-02fce1991e65",
+            "address": "H.No. 62 Temple Road, Central, Panaji - 311514",
+            "city": "Panaji",
+            "state": "Goa",
+            "pincode": 311514,
+            "phone": "+915337627370",
+            "email": "xghosh@datta.net",
+            "latitude": 20.787794,
+            "longitude": 73.294051,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.012456",
+            "updated_at": "2025-12-01T21:47:15.012456"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 219,
+        "fields": {
+            "name": "Unity Hospital",
+            "registration_number": "2e5d0168-d291-4810-95af-48b111b474ab",
+            "address": "77 College Road, Town, Panaji - 311514",
+            "city": "Panaji",
+            "state": "Goa",
+            "pincode": 311514,
+            "phone": "2684857924",
+            "email": "ekiya21@ramesh-mangat.com",
+            "latitude": 20.194698,
+            "longitude": 73.096508,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.013509",
+            "updated_at": "2025-12-01T21:47:15.013509"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 220,
+        "fields": {
+            "name": "Global Medical Center",
+            "registration_number": "08cdc524-6204-4cf5-9801-3a228cc6f000",
+            "address": "694 College Road, Town, Panaji - 311514",
+            "city": "Panaji",
+            "state": "Goa",
+            "pincode": 311514,
+            "phone": "+917792979523",
+            "email": "qbobal@rajan.net",
+            "latitude": 20.292355,
+            "longitude": 75.257117,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.013509",
+            "updated_at": "2025-12-01T21:47:15.013509"
+        }
+    }
+]

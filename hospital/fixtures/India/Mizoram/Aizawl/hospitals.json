@@ -1,0 +1,97 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 238,
+        "fields": {
+            "name": "Unity Hospital",
+            "registration_number": "437f0c45-7963-4da9-a8f8-042b3bdfae53",
+            "address": "47/010 Market Road, Town, Aizawl - 706965",
+            "city": "Aizawl",
+            "state": "Mizoram",
+            "pincode": 706965,
+            "phone": "+911872424313",
+            "email": "manevivaan@sha.org",
+            "latitude": 20.415569,
+            "longitude": 77.826396,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.063613",
+            "updated_at": "2025-12-01T21:47:15.063613"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 239,
+        "fields": {
+            "name": "Prime Health Institute",
+            "registration_number": "8a488439-dae0-488d-9129-4a1028441f83",
+            "address": "35/69 Market Road, Central, Aizawl - 706965",
+            "city": "Aizawl",
+            "state": "Mizoram",
+            "pincode": 706965,
+            "phone": "6811309724",
+            "email": "girik65@badami.com",
+            "latitude": 20.624554,
+            "longitude": 73.922811,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.063613",
+            "updated_at": "2025-12-01T21:47:15.063613"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 240,
+        "fields": {
+            "name": "Sunrise Medical Center",
+            "registration_number": "05bb4f38-e19c-4960-b9d7-48e77e4bcc2b",
+            "address": "23 Temple Road, Central, Aizawl - 706965",
+            "city": "Aizawl",
+            "state": "Mizoram",
+            "pincode": 706965,
+            "phone": "5305058745",
+            "email": "samigabriel@bali.info",
+            "latitude": 20.630675,
+            "longitude": 76.590205,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.065057",
+            "updated_at": "2025-12-01T21:47:15.065057"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 241,
+        "fields": {
+            "name": "Prime Health Institute",
+            "registration_number": "d604da67-f355-4bab-85b9-23a03262c49c",
+            "address": "H.No. 980 Main Road, Central, Aizawl - 706965",
+            "city": "Aizawl",
+            "state": "Mizoram",
+            "pincode": 706965,
+            "phone": "+913421995222",
+            "email": "karpesamesh@dani.com",
+            "latitude": 20.208968,
+            "longitude": 74.366244,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.065057",
+            "updated_at": "2025-12-01T21:47:15.065057"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 242,
+        "fields": {
+            "name": "CityCare Hospital",
+            "registration_number": "bf06c8f8-3ce2-4d62-8aa1-48329a341007",
+            "address": "693 Hospital Road, Central, Aizawl - 706965",
+            "city": "Aizawl",
+            "state": "Mizoram",
+            "pincode": 706965,
+            "phone": "1752667591",
+            "email": "widishaacharya@kashyap.com",
+            "latitude": 20.499832,
+            "longitude": 72.537029,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.066074",
+            "updated_at": "2025-12-01T21:47:15.066074"
+        }
+    }
+]

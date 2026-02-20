@@ -1,0 +1,90 @@
+[
+  {
+    "model": "hospital.icustatus",
+    "pk": 137,
+    "fields": {
+      "hospital": 137,
+      "total_icu_beds": 1,
+      "available_icu_beds": 1,
+      "ventilators_available": 1,
+      "last_updated": "2025-12-01T21:47:14.846384"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 138,
+    "fields": {
+      "hospital": 138,
+      "total_icu_beds": 9,
+      "available_icu_beds": 0,
+      "ventilators_available": 3,
+      "last_updated": "2025-12-01T21:47:14.846384"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 139,
+    "fields": {
+      "hospital": 139,
+      "total_icu_beds": 14,
+      "available_icu_beds": 5,
+      "ventilators_available": 5,
+      "last_updated": "2025-12-01T21:47:14.847381"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 140,
+    "fields": {
+      "hospital": 140,
+      "total_icu_beds": 1,
+      "available_icu_beds": 1,
+      "ventilators_available": 0,
+      "last_updated": "2025-12-01T21:47:14.847381"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 141,
+    "fields": {
+      "hospital": 141,
+      "total_icu_beds": 4,
+      "available_icu_beds": 0,
+      "ventilators_available": 4,
+      "last_updated": "2025-12-01T21:47:14.848380"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 142,
+    "fields": {
+      "hospital": 142,
+      "total_icu_beds": 12,
+      "available_icu_beds": 6,
+      "ventilators_available": 4,
+      "last_updated": "2025-12-01T21:47:14.848380"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 143,
+    "fields": {
+      "hospital": 143,
+      "total_icu_beds": 20,
+      "available_icu_beds": 15,
+      "ventilators_available": 3,
+      "last_updated": "2025-12-01T21:47:14.849380"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 144,
+    "fields": {
+      "hospital": 144,
+      "total_icu_beds": 12,
+      "available_icu_beds": 10,
+      "ventilators_available": 0,
+      "last_updated": "2025-12-01T21:47:14.849380"
+    }
+  }
+]

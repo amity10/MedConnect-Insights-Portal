@@ -1,0 +1,114 @@
+{% extends "base.html" %}
+{% block title %}My Visits | MedConnect{% endblock %}
+
+{% block content %}
+
+<!-- =========================
+ PAGE HEADER
+========================= -->
+<div class="mb-4">
+    <h3 class="fw-bold mb-1">My Visits</h3>
+    <p class="text-muted mb-0">
+        View and manage your scheduled hospital visits
+    </p>
+</div>
+
+{% if visits %}
+    <div class="row g-4">
+
+        {% for v in visits %}
+            <div class="col-md-6">
+                <div class="card-ui h-100">
+
+                    <!-- Hospital -->
+                    <h6 class="fw-semibold mb-2">
+                        <i class="bi bi-hospital me-2 text-primary"></i>
+                        {{ v.hospital.name }}
+                    </h6>
+
+                    <!-- Doctor -->
+                    <p class="mb-1">
+                        <i class="bi bi-person-badge me-2 text-success"></i>
+                        Dr. {{ v.doctor.name }}
+                        {% if v.doctor.specialization %}
+                            <span class="text-muted">
+                                ({{ v.doctor.specialization }})
+                            </span>
+                        {% endif %}
+                    </p>
+
+                    <!-- Date -->
+                    <p class="mb-2">
+                        <i class="bi bi-calendar-event me-2 text-secondary"></i>
+                        {{ v.visit_date|date:"d M Y" }}
+                    </p>
+
+                    <!-- Status -->
+                    <p class="mb-3">
+                        Status:
+                        {% if v.status == "scheduled" %}
+                            <span class="badge bg-success">
+                                Scheduled
+                            </span>
+                        {% elif v.status == "cancelled" %}
+                            <span class="badge bg-danger">
+                                Cancelled
+                            </span>
+                        {% else %}
+                            <span class="badge bg-secondary">
+                                {{ v.status|capfirst }}
+                            </span>
+                        {% endif %}
+                    </p>
+
+                    <!-- Action -->
+                    {% if v.status == "scheduled" %}
+                        <button
+                            class="btn btn-sm btn-outline-danger"
+                            onclick="cancelVisit({{ v.id }})">
+                            <i class="bi bi-x-circle me-1"></i>
+                            Cancel Visit
+                        </button>
+                    {% endif %}
+
+                </div>
+            </div>
+        {% endfor %}
+
+    </div>
+{% else %}
+    <div class="card-ui text-center py-4">
+        <p class="text-muted mb-0">
+            You don’t have any hospital visits yet.
+        </p>
+    </div>
+{% endif %}
+
+<script>
+async function cancelVisit(visitId) {
+    if (!confirm("Cancel this visit?")) return;
+
+    try {
+        const resp = await fetch("/api/cancel-visit/", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "X-CSRFToken": "{{ csrf_token }}"
+            },
+            body: JSON.stringify({ visit_id: visitId })
+        });
+
+        const data = await resp.json();
+
+        if (data.ok) {
+            location.reload();
+        } else {
+            alert(data.error || "Failed to cancel visit");
+        }
+    } catch (err) {
+        alert("Something went wrong. Please try again.");
+    }
+}
+</script>
+
+{% endblock %}

@@ -1,0 +1,40 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 112,
+    "fields": {
+      "name": "Lotus Hospital",
+      "registration_number": "01733233-8723-4591-8650-3cf80f7ad20d",
+      "address": "87/734 Hospital Road, Velneshwar, Ratnagiri - 415639",
+      "city": "Ratnagiri",
+      "state": "Maharashtra",
+      "pincode": 415639,
+      "phone": "7728694275",
+      "email": "adwetaraja@more.com",
+      "latitude": 16.920951,
+      "longitude": 73.273574,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.514571",
+      "updated_at": "2025-12-01T21:26:55.514571"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 113,
+    "fields": {
+      "name": "Lotus Health Institute",
+      "registration_number": "9806beb6-7059-4897-a824-4443b853ff40",
+      "address": "01/14 Hospital Road, Mandai Road, Ratnagiri - 415612",
+      "city": "Ratnagiri",
+      "state": "Maharashtra",
+      "pincode": 415612,
+      "phone": "5610219322",
+      "email": "nilimaganguly@ganesh-morar.com",
+      "latitude": 17.016119,
+      "longitude": 73.26517,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.514571",
+      "updated_at": "2025-12-01T21:26:55.514571"
+    }
+  }
+]

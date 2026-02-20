@@ -1,0 +1,305 @@
+{% extends "base.html" %}
+{% block title %}{{ hospital.name }} | MedConnect{% endblock %}
+
+{% block content %}
+
+<div class="mb-4">
+    <h3 class="fw-bold mb-1">{{ hospital.name }}</h3>
+    <p class="text-muted mb-0">
+        {{ hospital.address }}, {{ hospital.city }}, {{ hospital.state }}
+    </p>
+</div>
+
+<div class="row g-4">
+
+    <!-- LEFT -->
+    <div class="col-md-8">
+
+        <!-- Availability -->
+        <div class="card-ui mb-4">
+            <h6 class="fw-semibold mb-3">Availability</h6>
+
+            <ul class="list-unstyled mb-0">
+                <li>
+                    🚨 Emergency:
+                    <strong class="{{ hospital.is_emergency_available|yesno:'text-success,text-danger' }}">
+                        {{ hospital.is_emergency_available|yesno:"Available,Not Available" }}
+                    </strong>
+                </li>
+
+                <li>
+                    🛏 Beds:
+                    {{ beds.available_beds|default:"-" }} /
+                    {{ beds.total_beds|default:"-" }}
+                </li>
+
+                <li>
+                    🚑 ICU:
+                    {{ icu.available_icu_beds|default:"-" }} /
+                    {{ icu.total_icu_beds|default:"-" }}
+                </li>
+            </ul>
+        </div>
+
+        <!-- Departments -->
+        <div class="card-ui mb-4">
+            <h6 class="fw-semibold mb-3">Departments</h6>
+
+            {% if departments %}
+                <div class="d-flex flex-wrap gap-2">
+                    {% for d in departments %}
+                        <span class="badge bg-light text-dark px-3 py-2">
+                            {{ d.name }}
+                        </span>
+                    {% endfor %}
+                </div>
+            {% else %}
+                <p class="text-muted mb-0">No departments listed.</p>
+            {% endif %}
+        </div>
+
+        <!-- Doctors -->
+        <div class="card-ui">
+            <h6 class="fw-semibold mb-3">Doctors</h6>
+
+            {% if doctors %}
+                <ul class="list-group list-group-flush">
+                    {% for doc in doctors %}
+                        <li class="list-group-item px-0">
+
+                            👨‍⚕️ <strong>Dr. {{ doc.name }}</strong>
+                            {% if doc.specialization %}
+                                <span class="text-muted">
+                                    ({{ doc.specialization }})
+                                </span>
+                            {% endif %}
+
+                            {% if doc.qualification or doc.experience_years > 0 %}
+                                <div class="small text-muted mt-1">
+                                    {% if doc.qualification %}
+                                        🎓 {{ doc.qualification }}
+                                    {% endif %}
+                                    {% if doc.experience_years > 0 %}
+                                        {% if doc.qualification %} | {% endif %}
+                                        {{ doc.experience_years }} yrs experience
+                                    {% endif %}
+                                </div>
+                            {% endif %}
+
+                            <div class="small mt-1">
+                                {% if doc.is_on_duty %}
+                                    <span class="text-success fw-semibold">
+                                        🟢 On Duty
+                                    </span>
+                                    {% if doc.opd_timing %}
+                                        <span class="text-muted">
+                                            (OPD: {{ doc.opd_timing }})
+                                        </span>
+                                    {% endif %}
+                                {% else %}
+                                    <span class="text-danger fw-semibold">
+                                        🔴 Not On Duty Today
+                                    </span>
+                                {% endif %}
+                            </div>
+
+                            <!-- SAVE VISIT -->
+                            <button
+                                class="btn btn-sm btn-outline-success mt-2"
+                                onclick="openVisitModal({{ doc.id }}, '{{ doc.name }}')">
+                                Save Visit
+                            </button>
+
+                        </li>
+                    {% endfor %}
+                </ul>
+            {% else %}
+                <p class="text-muted mb-0">No doctors listed.</p>
+            {% endif %}
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="col-md-4">
+        <div class="card-ui">
+            <h6 class="fw-semibold mb-3">Actions</h6>
+
+            <button
+                class="btn btn-outline-primary w-100"
+                onclick="openContactModal()">
+                Contact Hospital
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<!-- =========================
+ VISIT DATE MODAL
+========================= -->
+<div class="modal fade" id="visitModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Schedule Visit</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <p class="mb-2">
+                    Visiting <strong id="doctorName"></strong>
+                </p>
+
+                <label class="form-label">Select visit date</label>
+
+                <select id="visitOption" class="form-select mb-3" onchange="toggleDatePicker()">
+                    <option value="today">Today</option>
+                    <option value="tomorrow">Tomorrow</option>
+                    <option value="custom">Pick a date</option>
+                </select>
+
+                <input type="date" id="customDate" class="form-control d-none"/>
+            </div>
+
+            <div class="modal-footer">
+                <button class="btn btn-outline-secondary" data-bs-dismiss="modal">
+                    Cancel
+                </button>
+                <button class="btn btn-success" onclick="confirmVisit()">
+                    Confirm Visit
+                </button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- =========================
+ CONTACT HOSPITAL MODAL
+========================= -->
+<div class="modal fade" id="contactModal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+
+            <div class="modal-header">
+                <h5 class="modal-title">Contact {{ hospital.name }}</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+            </div>
+
+            <div class="modal-body">
+                <p>📍 {{ hospital.address }}, {{ hospital.city }}, {{ hospital.state }}</p>
+
+                {% if hospital.phone %}
+                    <p>📞 <strong>{{ hospital.phone }}</strong></p>
+                {% else %}
+                    <p class="text-muted">📞 Phone not available</p>
+                {% endif %}
+
+                {% if hospital.email %}
+                    <p>📧 <strong>{{ hospital.email }}</strong></p>
+                {% else %}
+                    <p class="text-muted">📧 Email not available</p>
+                {% endif %}
+            </div>
+
+            <div class="modal-footer">
+                {% if hospital.phone %}
+                    <a href="tel:{{ hospital.phone }}" class="btn btn-success">Call</a>
+                {% endif %}
+                {% if hospital.email %}
+                    <a href="mailto:{{ hospital.email }}" class="btn btn-outline-primary">Email</a>
+                {% endif %}
+                <button class="btn btn-outline-secondary" data-bs-dismiss="modal">Close</button>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<script>
+let selectedDoctorId = null;
+let selectedDoctorName = "";
+let visitModalInstance = null;
+
+function openVisitModal(doctorId, doctorName) {
+    selectedDoctorId = doctorId;
+    selectedDoctorName = doctorName;
+    document.getElementById("doctorName").innerText = doctorName;
+    document.getElementById("visitOption").value = "today";
+    document.getElementById("customDate").classList.add("d-none");
+
+    visitModalInstance = new bootstrap.Modal(
+        document.getElementById("visitModal")
+    );
+    visitModalInstance.show();
+}
+
+function toggleDatePicker() {
+    const opt = document.getElementById("visitOption").value;
+    document.getElementById("customDate")
+        .classList.toggle("d-none", opt !== "custom");
+}
+
+/* ✅ MISSING FUNCTION — NOW ADDED */
+async function confirmVisit() {
+    if (!selectedDoctorId) {
+        alert("Doctor not selected");
+        return;
+    }
+
+    let visitDate = "";
+    const option = document.getElementById("visitOption").value;
+
+    if (option === "today") {
+        visitDate = new Date().toISOString().split("T")[0];
+    } else if (option === "tomorrow") {
+        const d = new Date();
+        d.setDate(d.getDate() + 1);
+        visitDate = d.toISOString().split("T")[0];
+    } else {
+        visitDate = document.getElementById("customDate").value;
+        if (!visitDate) {
+            alert("Please select a date");
+            return;
+        }
+    }
+
+    try {
+        const resp = await fetch("/api/save-visit/", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json",
+                "X-CSRFToken": "{{ csrf_token }}"
+            },
+            body: JSON.stringify({
+                hospital_id: {{ hospital.id }},
+                doctor_id: selectedDoctorId,
+                visit_date: visitDate
+            })
+        });
+
+        const data = await resp.json();
+
+        if (!resp.ok || data.error) {
+            alert(data.error || "Unable to save visit");
+            return;
+        }
+
+        alert("✅ Visit scheduled successfully!");
+        visitModalInstance.hide();
+
+    } catch (err) {
+        alert("Something went wrong. Try again.");
+    }
+}
+
+function openContactModal() {
+    new bootstrap.Modal(
+        document.getElementById("contactModal")
+    ).show();
+}
+</script>
+
+{% endblock %}

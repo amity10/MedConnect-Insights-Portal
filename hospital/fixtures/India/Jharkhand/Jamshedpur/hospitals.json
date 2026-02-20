@@ -1,0 +1,78 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 206,
+        "fields": {
+            "name": "Apex Medical Center",
+            "registration_number": "970368ff-2c20-4f4f-beda-1cefd4adc66b",
+            "address": "93 Station Road, Town, Jamshedpur - 829560",
+            "city": "Jamshedpur",
+            "state": "Jharkhand",
+            "pincode": 829560,
+            "phone": "+917654739968",
+            "email": "kuppal@guha.net",
+            "latitude": 20.914666,
+            "longitude": 72.192663,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.978223",
+            "updated_at": "2025-12-01T21:47:14.978223"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 207,
+        "fields": {
+            "name": "Unity Hospital",
+            "registration_number": "b3c57e7b-b76c-49a5-ae77-d7d0aea332b0",
+            "address": "61 Temple Road, Town, Jamshedpur - 829560",
+            "city": "Jamshedpur",
+            "state": "Jharkhand",
+            "pincode": 829560,
+            "phone": "9091338426",
+            "email": "skumar@khurana.info",
+            "latitude": 20.569318,
+            "longitude": 76.840012,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.979546",
+            "updated_at": "2025-12-01T21:47:14.979546"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 208,
+        "fields": {
+            "name": "Global Medical Center",
+            "registration_number": "a294bc2a-5f28-4fdb-80aa-2336a73cb181",
+            "address": "H.No. 414 Temple Road, Town, Jamshedpur - 829560",
+            "city": "Jamshedpur",
+            "state": "Jharkhand",
+            "pincode": 829560,
+            "phone": "1821114891",
+            "email": "tparekh@naik-rama.org",
+            "latitude": 20.402966,
+            "longitude": 76.685298,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.979546",
+            "updated_at": "2025-12-01T21:47:14.979546"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 209,
+        "fields": {
+            "name": "Apex Health Institute",
+            "registration_number": "2c58668e-967b-4a64-bb02-217255163d5b",
+            "address": "H.No. 64 Market Road, Town, Jamshedpur - 829560",
+            "city": "Jamshedpur",
+            "state": "Jharkhand",
+            "pincode": 829560,
+            "phone": "+912079310547",
+            "email": "rborde@desai.com",
+            "latitude": 20.150015,
+            "longitude": 76.469191,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.980570",
+            "updated_at": "2025-12-01T21:47:14.980570"
+        }
+    }
+]

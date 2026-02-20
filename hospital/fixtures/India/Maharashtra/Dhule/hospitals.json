@@ -1,0 +1,40 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 101,
+    "fields": {
+      "name": "Horizon Care Hospital",
+      "registration_number": "9c39c005-91e5-4b4b-a68e-7ad7ec1bb253",
+      "address": "48/302 Temple Road, RBI Colony, Dhule - 424001",
+      "city": "Dhule",
+      "state": "Maharashtra",
+      "pincode": 424001,
+      "phone": "01666714494",
+      "email": "veerpau@buch.com",
+      "latitude": 20.884989,
+      "longitude": 74.986524,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.486562",
+      "updated_at": "2025-12-01T21:26:55.486562"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 102,
+    "fields": {
+      "name": "Guardian Hospital",
+      "registration_number": "0495ec58-f706-40a1-9e36-0a38b73659ec",
+      "address": "76/825 Station Road, Nashik Road, Dhule - 424001",
+      "city": "Dhule",
+      "state": "Maharashtra",
+      "pincode": 424001,
+      "phone": "+917836286802",
+      "email": "nathan45@jani.com",
+      "latitude": 20.755471,
+      "longitude": 75.014769,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.487590",
+      "updated_at": "2025-12-01T21:26:55.487590"
+    }
+  }
+]

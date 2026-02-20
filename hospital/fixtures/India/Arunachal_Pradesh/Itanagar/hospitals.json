@@ -1,0 +1,59 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 266,
+        "fields": {
+            "name": "CityCare Medical Center",
+            "registration_number": "a31b89b2-d438-4835-b099-6a902a8d9453",
+            "address": "223 Hospital Road, Central, Itanagar - 896749",
+            "city": "Itanagar",
+            "state": "Arunachal Pradesh",
+            "pincode": 896749,
+            "phone": "6116635499",
+            "email": "ladlimadan@krishna.com",
+            "latitude": 20.755021,
+            "longitude": 77.973163,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.126253",
+            "updated_at": "2025-12-01T21:47:15.126253"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 267,
+        "fields": {
+            "name": "Global Medical Center",
+            "registration_number": "00c17f06-9f4b-4ff5-a60d-ac37e0b3cf6d",
+            "address": "H.No. 774 Station Road, Central, Itanagar - 896749",
+            "city": "Itanagar",
+            "state": "Arunachal Pradesh",
+            "pincode": 896749,
+            "phone": "06292780881",
+            "email": "tejassur@mann.com",
+            "latitude": 20.84744,
+            "longitude": 77.378432,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.127253",
+            "updated_at": "2025-12-01T21:47:15.127253"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 268,
+        "fields": {
+            "name": "Global Medical Center",
+            "registration_number": "d1fed193-dae4-44c2-a49b-aadfe23bcb69",
+            "address": "H.No. 351 Main Road, Town, Itanagar - 896749",
+            "city": "Itanagar",
+            "state": "Arunachal Pradesh",
+            "pincode": 896749,
+            "phone": "2615264459",
+            "email": "isoni@chada-jhaveri.com",
+            "latitude": 20.257112,
+            "longitude": 73.640528,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.127253",
+            "updated_at": "2025-12-01T21:47:15.127253"
+        }
+    }
+]

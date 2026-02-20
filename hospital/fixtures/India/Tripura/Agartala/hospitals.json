@@ -1,0 +1,97 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 257,
+        "fields": {
+            "name": "Apex Health Institute",
+            "registration_number": "8d032993-3f86-4c6d-99a7-05353b07f2d7",
+            "address": "H.No. 977 Main Road, Central, Agartala - 354797",
+            "city": "Agartala",
+            "state": "Tripura",
+            "pincode": 354797,
+            "phone": "+915762609021",
+            "email": "yadavganga@konda.com",
+            "latitude": 20.889474,
+            "longitude": 75.260059,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.105012",
+            "updated_at": "2025-12-01T21:47:15.105012"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 258,
+        "fields": {
+            "name": "Prime Medical Center",
+            "registration_number": "2c93af7a-ac91-41ce-9084-647a83dadf84",
+            "address": "H.No. 54 Market Road, Town, Agartala - 354797",
+            "city": "Agartala",
+            "state": "Tripura",
+            "pincode": 354797,
+            "phone": "04011103562",
+            "email": "saumya16@saini.net",
+            "latitude": 20.62735,
+            "longitude": 73.412595,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.106006",
+            "updated_at": "2025-12-01T21:47:15.106006"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 259,
+        "fields": {
+            "name": "CityCare Medical Center",
+            "registration_number": "43b46efe-7ede-4a06-9e72-0844ca167e22",
+            "address": "H.No. 289 Temple Road, Central, Agartala - 354797",
+            "city": "Agartala",
+            "state": "Tripura",
+            "pincode": 354797,
+            "phone": "+919227978298",
+            "email": "dakshesh54@dada-goda.org",
+            "latitude": 20.749876,
+            "longitude": 76.704728,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.107019",
+            "updated_at": "2025-12-01T21:47:15.107019"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 260,
+        "fields": {
+            "name": "Sunrise Medical Center",
+            "registration_number": "34d19875-34cd-4f81-b067-6fb0f6175e4c",
+            "address": "H.No. 55 Hospital Road, Central, Agartala - 354797",
+            "city": "Agartala",
+            "state": "Tripura",
+            "pincode": 354797,
+            "phone": "+910846624913",
+            "email": "kkadakia@bhardwaj.com",
+            "latitude": 20.838437,
+            "longitude": 75.52581,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.108009",
+            "updated_at": "2025-12-01T21:47:15.108009"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 261,
+        "fields": {
+            "name": "Sunrise Health Institute",
+            "registration_number": "f93bf163-8c59-4540-b7c4-4289fc3141dd",
+            "address": "65/888 Hospital Road, Town, Agartala - 354797",
+            "city": "Agartala",
+            "state": "Tripura",
+            "pincode": 354797,
+            "phone": "9875901449",
+            "email": "ladli71@dhar.com",
+            "latitude": 20.797842,
+            "longitude": 76.342188,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.109013",
+            "updated_at": "2025-12-01T21:47:15.109013"
+        }
+    }
+]

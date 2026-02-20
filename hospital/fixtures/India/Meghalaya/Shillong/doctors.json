@@ -1,0 +1,1826 @@
+[
+  {
+    "model": "hospital.doctor",
+    "pk": 5996,
+    "fields": {
+      "hospital": 230,
+      "department": 1716,
+      "name": "Ikshita Mittal",
+      "qualification": "MS",
+      "specialization": "Urology",
+      "experience_years": 23,
+      "contact_number": "6962962245",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 5997,
+    "fields": {
+      "hospital": 230,
+      "department": 1717,
+      "name": "Agastya Kalla",
+      "qualification": "DNB",
+      "specialization": "Orthopedics",
+      "experience_years": 32,
+      "contact_number": "9274460011",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 5998,
+    "fields": {
+      "hospital": 230,
+      "department": 1717,
+      "name": "Ganga Magar",
+      "qualification": "MD",
+      "specialization": "Orthopedics",
+      "experience_years": 29,
+      "contact_number": "01449979280",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 5999,
+    "fields": {
+      "hospital": 230,
+      "department": 1717,
+      "name": "Aarush Bir",
+      "qualification": "MS",
+      "specialization": "Orthopedics",
+      "experience_years": 22,
+      "contact_number": "5013683908",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6000,
+    "fields": {
+      "hospital": 230,
+      "department": 1718,
+      "name": "Urvi Sheth",
+      "qualification": "DNB",
+      "specialization": "Pulmonology",
+      "experience_years": 17,
+      "contact_number": "04799437157",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6001,
+    "fields": {
+      "hospital": 230,
+      "department": 1718,
+      "name": "Advika Dora",
+      "qualification": "MBBS",
+      "specialization": "Pulmonology",
+      "experience_years": 6,
+      "contact_number": "+918931138367",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6002,
+    "fields": {
+      "hospital": 230,
+      "department": 1719,
+      "name": "Harrison Sodhi",
+      "qualification": "DM",
+      "specialization": "Nephrology",
+      "experience_years": 23,
+      "contact_number": "0074016453",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6003,
+    "fields": {
+      "hospital": 230,
+      "department": 1719,
+      "name": "Kiaan Barman",
+      "qualification": "MBBS",
+      "specialization": "Nephrology",
+      "experience_years": 23,
+      "contact_number": "+912402390315",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6004,
+    "fields": {
+      "hospital": 230,
+      "department": 1719,
+      "name": "Anika Mani",
+      "qualification": "MBBS",
+      "specialization": "Nephrology",
+      "experience_years": 14,
+      "contact_number": "4440590630",
+      "is_on_duty": true,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6005,
+    "fields": {
+      "hospital": 230,
+      "department": 1719,
+      "name": "Victor Manda",
+      "qualification": "DM",
+      "specialization": "Nephrology",
+      "experience_years": 25,
+      "contact_number": "00339199915",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6006,
+    "fields": {
+      "hospital": 230,
+      "department": 1719,
+      "name": "Jagrati Lala",
+      "qualification": "DM",
+      "specialization": "Nephrology",
+      "experience_years": 13,
+      "contact_number": "6507757259",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6007,
+    "fields": {
+      "hospital": 230,
+      "department": 1720,
+      "name": "Tamanna Yogi",
+      "qualification": "MBBS",
+      "specialization": "Pediatrics",
+      "experience_years": 9,
+      "contact_number": "08026037535",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6008,
+    "fields": {
+      "hospital": 230,
+      "department": 1720,
+      "name": "Aarav Wason",
+      "qualification": "DNB",
+      "specialization": "Pediatrics",
+      "experience_years": 18,
+      "contact_number": "+912868156425",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6009,
+    "fields": {
+      "hospital": 230,
+      "department": 1720,
+      "name": "Adya Chaudhuri",
+      "qualification": "MBBS",
+      "specialization": "Pediatrics",
+      "experience_years": 16,
+      "contact_number": "01841627667",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6010,
+    "fields": {
+      "hospital": 230,
+      "department": 1720,
+      "name": "Michael Dar",
+      "qualification": "DM",
+      "specialization": "Pediatrics",
+      "experience_years": 9,
+      "contact_number": "+917496372500",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6011,
+    "fields": {
+      "hospital": 230,
+      "department": 1721,
+      "name": "Unnati Madan",
+      "qualification": "MS",
+      "specialization": "Dermatology",
+      "experience_years": 26,
+      "contact_number": "+914144269406",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6012,
+    "fields": {
+      "hospital": 230,
+      "department": 1721,
+      "name": "Azaan Garde",
+      "qualification": "MD",
+      "specialization": "Dermatology",
+      "experience_years": 34,
+      "contact_number": "6724627134",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6013,
+    "fields": {
+      "hospital": 230,
+      "department": 1721,
+      "name": "Warinder Gill",
+      "qualification": "DM",
+      "specialization": "Dermatology",
+      "experience_years": 34,
+      "contact_number": "03549917887",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6014,
+    "fields": {
+      "hospital": 230,
+      "department": 1721,
+      "name": "Omya Jain",
+      "qualification": "DM",
+      "specialization": "Dermatology",
+      "experience_years": 24,
+      "contact_number": "+913931607585",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.046060"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6015,
+    "fields": {
+      "hospital": 230,
+      "department": 1721,
+      "name": "Unni Edwin",
+      "qualification": "MBBS",
+      "specialization": "Dermatology",
+      "experience_years": 35,
+      "contact_number": "0280317223",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6016,
+    "fields": {
+      "hospital": 230,
+      "department": 1721,
+      "name": "Liam Savant",
+      "qualification": "DM",
+      "specialization": "Dermatology",
+      "experience_years": 30,
+      "contact_number": "0993776392",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6017,
+    "fields": {
+      "hospital": 230,
+      "department": 1722,
+      "name": "Nimrat Bumb",
+      "qualification": "MBBS",
+      "specialization": "Ophthalmology",
+      "experience_years": 1,
+      "contact_number": "+917477120045",
+      "is_on_duty": true,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6018,
+    "fields": {
+      "hospital": 230,
+      "department": 1722,
+      "name": "Aachal Narasimhan",
+      "qualification": "MD",
+      "specialization": "Ophthalmology",
+      "experience_years": 32,
+      "contact_number": "+916899812422",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6019,
+    "fields": {
+      "hospital": 231,
+      "department": 1723,
+      "name": "Noah Yadav",
+      "qualification": "DM",
+      "specialization": "Nephrology",
+      "experience_years": 4,
+      "contact_number": "+915820785751",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6020,
+    "fields": {
+      "hospital": 231,
+      "department": 1723,
+      "name": "Divya Tata",
+      "qualification": "DM",
+      "specialization": "Nephrology",
+      "experience_years": 28,
+      "contact_number": "03474742603",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6021,
+    "fields": {
+      "hospital": 231,
+      "department": 1723,
+      "name": "Sachi Garde",
+      "qualification": "MS",
+      "specialization": "Nephrology",
+      "experience_years": 29,
+      "contact_number": "4955446450",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6022,
+    "fields": {
+      "hospital": 231,
+      "department": 1723,
+      "name": "Benjamin Kaul",
+      "qualification": "DNB",
+      "specialization": "Nephrology",
+      "experience_years": 22,
+      "contact_number": "4698966629",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6023,
+    "fields": {
+      "hospital": 231,
+      "department": 1723,
+      "name": "Wahab Chacko",
+      "qualification": "DM",
+      "specialization": "Nephrology",
+      "experience_years": 5,
+      "contact_number": "+918867607545",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6024,
+    "fields": {
+      "hospital": 231,
+      "department": 1723,
+      "name": "Omaja Char",
+      "qualification": "DM",
+      "specialization": "Nephrology",
+      "experience_years": 20,
+      "contact_number": "+914726259988",
+      "is_on_duty": true,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6025,
+    "fields": {
+      "hospital": 231,
+      "department": 1724,
+      "name": "Pooja Soni",
+      "qualification": "MBBS",
+      "specialization": "Neurology",
+      "experience_years": 32,
+      "contact_number": "3679519985",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6026,
+    "fields": {
+      "hospital": 231,
+      "department": 1724,
+      "name": "Nihal Bir",
+      "qualification": "DNB",
+      "specialization": "Neurology",
+      "experience_years": 7,
+      "contact_number": "07544133670",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6027,
+    "fields": {
+      "hospital": 231,
+      "department": 1724,
+      "name": "Manya Soman",
+      "qualification": "DNB",
+      "specialization": "Neurology",
+      "experience_years": 7,
+      "contact_number": "00125694374",
+      "is_on_duty": true,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6028,
+    "fields": {
+      "hospital": 231,
+      "department": 1724,
+      "name": "Azaan Borra",
+      "qualification": "MBBS",
+      "specialization": "Neurology",
+      "experience_years": 1,
+      "contact_number": "+911674570313",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6029,
+    "fields": {
+      "hospital": 231,
+      "department": 1724,
+      "name": "Tripti Sahota",
+      "qualification": "DM",
+      "specialization": "Neurology",
+      "experience_years": 14,
+      "contact_number": "01079507429",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6030,
+    "fields": {
+      "hospital": 231,
+      "department": 1724,
+      "name": "Rachana Deshpande",
+      "qualification": "MD",
+      "specialization": "Neurology",
+      "experience_years": 10,
+      "contact_number": "3254410949",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6031,
+    "fields": {
+      "hospital": 231,
+      "department": 1725,
+      "name": "Onkar Samra",
+      "qualification": "DM",
+      "specialization": "Ophthalmology",
+      "experience_years": 21,
+      "contact_number": "09990177179",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6032,
+    "fields": {
+      "hospital": 231,
+      "department": 1725,
+      "name": "Tara Mander",
+      "qualification": "MD",
+      "specialization": "Ophthalmology",
+      "experience_years": 13,
+      "contact_number": "02951921896",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6033,
+    "fields": {
+      "hospital": 231,
+      "department": 1725,
+      "name": "Mekhala Saha",
+      "qualification": "DM",
+      "specialization": "Ophthalmology",
+      "experience_years": 22,
+      "contact_number": "+913957222453",
+      "is_on_duty": true,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6034,
+    "fields": {
+      "hospital": 231,
+      "department": 1725,
+      "name": "Yachana Kuruvilla",
+      "qualification": "MS",
+      "specialization": "Ophthalmology",
+      "experience_years": 3,
+      "contact_number": "5986759070",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6035,
+    "fields": {
+      "hospital": 231,
+      "department": 1725,
+      "name": "Ekani Batta",
+      "qualification": "MBBS",
+      "specialization": "Ophthalmology",
+      "experience_years": 9,
+      "contact_number": "+919463834589",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6036,
+    "fields": {
+      "hospital": 231,
+      "department": 1725,
+      "name": "Eiravati Sengupta",
+      "qualification": "MD",
+      "specialization": "Ophthalmology",
+      "experience_years": 11,
+      "contact_number": "+915289358549",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6037,
+    "fields": {
+      "hospital": 231,
+      "department": 1726,
+      "name": "Gaurav Chaudhari",
+      "qualification": "MS",
+      "specialization": "Oncology",
+      "experience_years": 8,
+      "contact_number": "+912637240859",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6038,
+    "fields": {
+      "hospital": 231,
+      "department": 1726,
+      "name": "George Joshi",
+      "qualification": "DNB",
+      "specialization": "Oncology",
+      "experience_years": 10,
+      "contact_number": "+913488910394",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6039,
+    "fields": {
+      "hospital": 231,
+      "department": 1726,
+      "name": "Avi Dhillon",
+      "qualification": "MBBS",
+      "specialization": "Oncology",
+      "experience_years": 13,
+      "contact_number": "+912408066803",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6040,
+    "fields": {
+      "hospital": 231,
+      "department": 1727,
+      "name": "Praneel Iyer",
+      "qualification": "MS",
+      "specialization": "Cardiology",
+      "experience_years": 31,
+      "contact_number": "+919279414801",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6041,
+    "fields": {
+      "hospital": 231,
+      "department": 1727,
+      "name": "Theodore Purohit",
+      "qualification": "MS",
+      "specialization": "Cardiology",
+      "experience_years": 28,
+      "contact_number": "08163271545",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6042,
+    "fields": {
+      "hospital": 231,
+      "department": 1728,
+      "name": "Joshua Sarna",
+      "qualification": "MD",
+      "specialization": "ENT",
+      "experience_years": 23,
+      "contact_number": "01310806736",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6043,
+    "fields": {
+      "hospital": 231,
+      "department": 1728,
+      "name": "Shravya Vala",
+      "qualification": "MS",
+      "specialization": "ENT",
+      "experience_years": 29,
+      "contact_number": "9561964690",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6044,
+    "fields": {
+      "hospital": 231,
+      "department": 1728,
+      "name": "Harita Mand",
+      "qualification": "MBBS",
+      "specialization": "ENT",
+      "experience_years": 3,
+      "contact_number": "01938169833",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6045,
+    "fields": {
+      "hospital": 231,
+      "department": 1728,
+      "name": "Azad Narayanan",
+      "qualification": "DNB",
+      "specialization": "ENT",
+      "experience_years": 17,
+      "contact_number": "3812961573",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6046,
+    "fields": {
+      "hospital": 231,
+      "department": 1728,
+      "name": "Nirja Amble",
+      "qualification": "DNB",
+      "specialization": "ENT",
+      "experience_years": 20,
+      "contact_number": "5156812077",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6047,
+    "fields": {
+      "hospital": 231,
+      "department": 1729,
+      "name": "Matthew Sura",
+      "qualification": "MS",
+      "specialization": "Pediatrics",
+      "experience_years": 31,
+      "contact_number": "04363126256",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6048,
+    "fields": {
+      "hospital": 231,
+      "department": 1729,
+      "name": "Ryan Jha",
+      "qualification": "MD",
+      "specialization": "Pediatrics",
+      "experience_years": 7,
+      "contact_number": "5487541576",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6049,
+    "fields": {
+      "hospital": 231,
+      "department": 1729,
+      "name": "Megha Bajwa",
+      "qualification": "DM",
+      "specialization": "Pediatrics",
+      "experience_years": 6,
+      "contact_number": "+912397264710",
+      "is_on_duty": true,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6050,
+    "fields": {
+      "hospital": 231,
+      "department": 1729,
+      "name": "Gunbir De",
+      "qualification": "MBBS",
+      "specialization": "Pediatrics",
+      "experience_years": 27,
+      "contact_number": "+919405405673",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6051,
+    "fields": {
+      "hospital": 231,
+      "department": 1729,
+      "name": "Ekani Choudhry",
+      "qualification": "DNB",
+      "specialization": "Pediatrics",
+      "experience_years": 26,
+      "contact_number": "+912673470505",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6052,
+    "fields": {
+      "hospital": 231,
+      "department": 1730,
+      "name": "Meghana Setty",
+      "qualification": "MD",
+      "specialization": "Dermatology",
+      "experience_years": 35,
+      "contact_number": "+910169650478",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6053,
+    "fields": {
+      "hospital": 231,
+      "department": 1730,
+      "name": "Vedant Mutti",
+      "qualification": "MBBS",
+      "specialization": "Dermatology",
+      "experience_years": 24,
+      "contact_number": "+914786025131",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6054,
+    "fields": {
+      "hospital": 232,
+      "department": 1731,
+      "name": "Panini Verma",
+      "qualification": "MD",
+      "specialization": "Nephrology",
+      "experience_years": 26,
+      "contact_number": "+914622319260",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6055,
+    "fields": {
+      "hospital": 232,
+      "department": 1731,
+      "name": "Damini Thaker",
+      "qualification": "MD",
+      "specialization": "Nephrology",
+      "experience_years": 28,
+      "contact_number": "3418155889",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6056,
+    "fields": {
+      "hospital": 232,
+      "department": 1731,
+      "name": "Harsh Bath",
+      "qualification": "MD",
+      "specialization": "Nephrology",
+      "experience_years": 10,
+      "contact_number": "+914494006053",
+      "is_on_duty": true,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6057,
+    "fields": {
+      "hospital": 232,
+      "department": 1731,
+      "name": "Dominic Agarwal",
+      "qualification": "DNB",
+      "specialization": "Nephrology",
+      "experience_years": 24,
+      "contact_number": "+915059947977",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6058,
+    "fields": {
+      "hospital": 232,
+      "department": 1731,
+      "name": "Abha Bala",
+      "qualification": "MBBS",
+      "specialization": "Nephrology",
+      "experience_years": 26,
+      "contact_number": "1785264383",
+      "is_on_duty": true,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6059,
+    "fields": {
+      "hospital": 232,
+      "department": 1731,
+      "name": "Sai Borra",
+      "qualification": "DM",
+      "specialization": "Nephrology",
+      "experience_years": 3,
+      "contact_number": "+914673083695",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6060,
+    "fields": {
+      "hospital": 232,
+      "department": 1732,
+      "name": "Samuel Saxena",
+      "qualification": "MBBS",
+      "specialization": "Psychiatry",
+      "experience_years": 5,
+      "contact_number": "3694162158",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6061,
+    "fields": {
+      "hospital": 232,
+      "department": 1732,
+      "name": "Panini Trivedi",
+      "qualification": "MBBS",
+      "specialization": "Psychiatry",
+      "experience_years": 12,
+      "contact_number": "+915813068863",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6062,
+    "fields": {
+      "hospital": 232,
+      "department": 1732,
+      "name": "Vinaya Peri",
+      "qualification": "MD",
+      "specialization": "Psychiatry",
+      "experience_years": 14,
+      "contact_number": "+918795823755",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.047062"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6063,
+    "fields": {
+      "hospital": 232,
+      "department": 1732,
+      "name": "Wriddhish Narang",
+      "qualification": "DM",
+      "specialization": "Psychiatry",
+      "experience_years": 3,
+      "contact_number": "09351266577",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6064,
+    "fields": {
+      "hospital": 232,
+      "department": 1733,
+      "name": "Udarsh Bhatti",
+      "qualification": "DNB",
+      "specialization": "Gastroenterology",
+      "experience_years": 11,
+      "contact_number": "01203418328",
+      "is_on_duty": true,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6065,
+    "fields": {
+      "hospital": 232,
+      "department": 1733,
+      "name": "Andrew Bansal",
+      "qualification": "MD",
+      "specialization": "Gastroenterology",
+      "experience_years": 5,
+      "contact_number": "06286903483",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6066,
+    "fields": {
+      "hospital": 232,
+      "department": 1733,
+      "name": "Aishani Deo",
+      "qualification": "MD",
+      "specialization": "Gastroenterology",
+      "experience_years": 15,
+      "contact_number": "+918502182918",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6067,
+    "fields": {
+      "hospital": 232,
+      "department": 1733,
+      "name": "Kiaan Shroff",
+      "qualification": "DM",
+      "specialization": "Gastroenterology",
+      "experience_years": 11,
+      "contact_number": "3159253220",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6068,
+    "fields": {
+      "hospital": 232,
+      "department": 1733,
+      "name": "Zayan Bains",
+      "qualification": "DM",
+      "specialization": "Gastroenterology",
+      "experience_years": 10,
+      "contact_number": "6555957251",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6069,
+    "fields": {
+      "hospital": 232,
+      "department": 1734,
+      "name": "Faqid Nagarajan",
+      "qualification": "MD",
+      "specialization": "ENT",
+      "experience_years": 2,
+      "contact_number": "08382544863",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6070,
+    "fields": {
+      "hospital": 232,
+      "department": 1734,
+      "name": "Wishi More",
+      "qualification": "MD",
+      "specialization": "ENT",
+      "experience_years": 12,
+      "contact_number": "2039453685",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6071,
+    "fields": {
+      "hospital": 232,
+      "department": 1734,
+      "name": "Azad Bains",
+      "qualification": "MBBS",
+      "specialization": "ENT",
+      "experience_years": 9,
+      "contact_number": "0706691212",
+      "is_on_duty": true,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6072,
+    "fields": {
+      "hospital": 232,
+      "department": 1735,
+      "name": "Chaitaly Goel",
+      "qualification": "DNB",
+      "specialization": "Pediatrics",
+      "experience_years": 29,
+      "contact_number": "6702330125",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6073,
+    "fields": {
+      "hospital": 232,
+      "department": 1735,
+      "name": "Jyoti Shanker",
+      "qualification": "DNB",
+      "specialization": "Pediatrics",
+      "experience_years": 4,
+      "contact_number": "05882973481",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6074,
+    "fields": {
+      "hospital": 232,
+      "department": 1736,
+      "name": "Eesha Narang",
+      "qualification": "DM",
+      "specialization": "Urology",
+      "experience_years": 21,
+      "contact_number": "+911455772692",
+      "is_on_duty": false,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6075,
+    "fields": {
+      "hospital": 232,
+      "department": 1736,
+      "name": "Falguni Kunda",
+      "qualification": "DM",
+      "specialization": "Urology",
+      "experience_years": 35,
+      "contact_number": "02262632466",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6076,
+    "fields": {
+      "hospital": 232,
+      "department": 1736,
+      "name": "Daksh Tara",
+      "qualification": "DM",
+      "specialization": "Urology",
+      "experience_years": 10,
+      "contact_number": "6355424522",
+      "is_on_duty": true,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6077,
+    "fields": {
+      "hospital": 232,
+      "department": 1736,
+      "name": "David Dugar",
+      "qualification": "MD",
+      "specialization": "Urology",
+      "experience_years": 10,
+      "contact_number": "+919793421050",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6078,
+    "fields": {
+      "hospital": 232,
+      "department": 1736,
+      "name": "Ekaraj Dutt",
+      "qualification": "DM",
+      "specialization": "Urology",
+      "experience_years": 2,
+      "contact_number": "03184113917",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6079,
+    "fields": {
+      "hospital": 232,
+      "department": 1737,
+      "name": "Aahana Pall",
+      "qualification": "DM",
+      "specialization": "Orthopedics",
+      "experience_years": 4,
+      "contact_number": "+912374427209",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6080,
+    "fields": {
+      "hospital": 232,
+      "department": 1737,
+      "name": "Vinaya Contractor",
+      "qualification": "DNB",
+      "specialization": "Orthopedics",
+      "experience_years": 27,
+      "contact_number": "01835717332",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6081,
+    "fields": {
+      "hospital": 232,
+      "department": 1737,
+      "name": "Jagvi Shah",
+      "qualification": "DM",
+      "specialization": "Orthopedics",
+      "experience_years": 21,
+      "contact_number": "09861155645",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6082,
+    "fields": {
+      "hospital": 232,
+      "department": 1737,
+      "name": "Tristan Gala",
+      "qualification": "MS",
+      "specialization": "Orthopedics",
+      "experience_years": 32,
+      "contact_number": "07640834683",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6083,
+    "fields": {
+      "hospital": 232,
+      "department": 1738,
+      "name": "Anjali Banerjee",
+      "qualification": "DNB",
+      "specialization": "Radiology",
+      "experience_years": 2,
+      "contact_number": "+916816705208",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6084,
+    "fields": {
+      "hospital": 232,
+      "department": 1738,
+      "name": "Dev Garg",
+      "qualification": "DNB",
+      "specialization": "Radiology",
+      "experience_years": 10,
+      "contact_number": "09583164845",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6085,
+    "fields": {
+      "hospital": 232,
+      "department": 1738,
+      "name": "Tripti Sathe",
+      "qualification": "MD",
+      "specialization": "Radiology",
+      "experience_years": 24,
+      "contact_number": "2376963752",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6086,
+    "fields": {
+      "hospital": 232,
+      "department": 1738,
+      "name": "Lila Gera",
+      "qualification": "DNB",
+      "specialization": "Radiology",
+      "experience_years": 30,
+      "contact_number": "2219428701",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6087,
+    "fields": {
+      "hospital": 232,
+      "department": 1738,
+      "name": "Tanay Acharya",
+      "qualification": "DNB",
+      "specialization": "Radiology",
+      "experience_years": 35,
+      "contact_number": "1796430982",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6088,
+    "fields": {
+      "hospital": 232,
+      "department": 1739,
+      "name": "Anjali Khosla",
+      "qualification": "MBBS",
+      "specialization": "Pulmonology",
+      "experience_years": 18,
+      "contact_number": "7813217710",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6089,
+    "fields": {
+      "hospital": 232,
+      "department": 1739,
+      "name": "Yashodhara Nigam",
+      "qualification": "DNB",
+      "specialization": "Pulmonology",
+      "experience_years": 30,
+      "contact_number": "4359539563",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6090,
+    "fields": {
+      "hospital": 232,
+      "department": 1739,
+      "name": "Rayaan Doshi",
+      "qualification": "DNB",
+      "specialization": "Pulmonology",
+      "experience_years": 6,
+      "contact_number": "3296397694",
+      "is_on_duty": true,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6091,
+    "fields": {
+      "hospital": 232,
+      "department": 1739,
+      "name": "Dev Jha",
+      "qualification": "DM",
+      "specialization": "Pulmonology",
+      "experience_years": 33,
+      "contact_number": "05638546252",
+      "is_on_duty": false,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6092,
+    "fields": {
+      "hospital": 232,
+      "department": 1740,
+      "name": "Pallavi Bakshi",
+      "qualification": "MS",
+      "specialization": "Neurology",
+      "experience_years": 10,
+      "contact_number": "07175170118",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6093,
+    "fields": {
+      "hospital": 232,
+      "department": 1740,
+      "name": "Banjeet Gola",
+      "qualification": "MBBS",
+      "specialization": "Neurology",
+      "experience_years": 9,
+      "contact_number": "06517956269",
+      "is_on_duty": true,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6094,
+    "fields": {
+      "hospital": 232,
+      "department": 1740,
+      "name": "Adya Rajagopal",
+      "qualification": "MBBS",
+      "specialization": "Neurology",
+      "experience_years": 25,
+      "contact_number": "4457453439",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6095,
+    "fields": {
+      "hospital": 232,
+      "department": 1740,
+      "name": "Darika Cherian",
+      "qualification": "DNB",
+      "specialization": "Neurology",
+      "experience_years": 2,
+      "contact_number": "07770788614",
+      "is_on_duty": true,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6096,
+    "fields": {
+      "hospital": 232,
+      "department": 1740,
+      "name": "Omya Minhas",
+      "qualification": "MD",
+      "specialization": "Neurology",
+      "experience_years": 32,
+      "contact_number": "6828069641",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6097,
+    "fields": {
+      "hospital": 232,
+      "department": 1741,
+      "name": "Indira Sharaf",
+      "qualification": "DNB",
+      "specialization": "Ophthalmology",
+      "experience_years": 3,
+      "contact_number": "+914700946228",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6098,
+    "fields": {
+      "hospital": 232,
+      "department": 1741,
+      "name": "Ekanta Prashad",
+      "qualification": "DNB",
+      "specialization": "Ophthalmology",
+      "experience_years": 35,
+      "contact_number": "09017779125",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6099,
+    "fields": {
+      "hospital": 232,
+      "department": 1741,
+      "name": "Zayyan Bhagat",
+      "qualification": "MBBS",
+      "specialization": "Ophthalmology",
+      "experience_years": 26,
+      "contact_number": "05911132819",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6100,
+    "fields": {
+      "hospital": 232,
+      "department": 1741,
+      "name": "Pushti Mishra",
+      "qualification": "DNB",
+      "specialization": "Ophthalmology",
+      "experience_years": 24,
+      "contact_number": "+913247449356",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6101,
+    "fields": {
+      "hospital": 232,
+      "department": 1741,
+      "name": "Isha Maharaj",
+      "qualification": "DNB",
+      "specialization": "Ophthalmology",
+      "experience_years": 34,
+      "contact_number": "6630158932",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.048106"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6102,
+    "fields": {
+      "hospital": 233,
+      "department": 1742,
+      "name": "Triya Kothari",
+      "qualification": "DM",
+      "specialization": "General Medicine",
+      "experience_years": 26,
+      "contact_number": "1469641502",
+      "is_on_duty": false,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.049064"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6103,
+    "fields": {
+      "hospital": 233,
+      "department": 1743,
+      "name": "Hardik Choudhury",
+      "qualification": "MD",
+      "specialization": "Radiology",
+      "experience_years": 3,
+      "contact_number": "02933374051",
+      "is_on_duty": false,
+      "opd_timing": "08:30-12:30",
+      "created_at": "2025-12-01T21:47:15.049064"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6104,
+    "fields": {
+      "hospital": 233,
+      "department": 1743,
+      "name": "Varenya Dixit",
+      "qualification": "MBBS",
+      "specialization": "Radiology",
+      "experience_years": 4,
+      "contact_number": "02842286519",
+      "is_on_duty": false,
+      "opd_timing": "14:00-18:00",
+      "created_at": "2025-12-01T21:47:15.049064"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6105,
+    "fields": {
+      "hospital": 233,
+      "department": 1743,
+      "name": "Balendra Bobal",
+      "qualification": "MBBS",
+      "specialization": "Radiology",
+      "experience_years": 19,
+      "contact_number": "+914444065528",
+      "is_on_duty": true,
+      "opd_timing": "10:00-14:00",
+      "created_at": "2025-12-01T21:47:15.049064"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6106,
+    "fields": {
+      "hospital": 233,
+      "department": 1744,
+      "name": "Vasana Saraf",
+      "qualification": "DM",
+      "specialization": "Cardiology",
+      "experience_years": 24,
+      "contact_number": "00591784476",
+      "is_on_duty": false,
+      "opd_timing": "11:00-16:00",
+      "created_at": "2025-12-01T21:47:15.049064"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6107,
+    "fields": {
+      "hospital": 233,
+      "department": 1744,
+      "name": "Yashawini Saran",
+      "qualification": "DNB",
+      "specialization": "Cardiology",
+      "experience_years": 29,
+      "contact_number": "9754725661",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.049064"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6108,
+    "fields": {
+      "hospital": 233,
+      "department": 1744,
+      "name": "Onkar Bakshi",
+      "qualification": "MS",
+      "specialization": "Cardiology",
+      "experience_years": 27,
+      "contact_number": "+917310773732",
+      "is_on_duty": true,
+      "opd_timing": "16:00-20:00",
+      "created_at": "2025-12-01T21:47:15.049064"
+    }
+  },
+  {
+    "model": "hospital.doctor",
+    "pk": 6109,
+    "fields": {
+      "hospital": 233,
+      "department": 1744,
+      "name": "Ekiya Goda",
+      "qualification": "MBBS",
+      "specialization": "Cardiology",
+      "experience_years": 21,
+      "contact_number": "+915170473285",
+      "is_on_duty": true,
+      "opd_timing": "09:00-13:00",
+      "created_at": "2025-12-01T21:47:15.049064"
+    }
+  }
+]

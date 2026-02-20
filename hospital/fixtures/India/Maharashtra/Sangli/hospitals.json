@@ -1,0 +1,59 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 108,
+    "fields": {
+      "name": "Silver Oak Medical Center",
+      "registration_number": "efac2af3-938f-4071-b0dc-66ef27d1ed67",
+      "address": "728 College Road, College Road, Sangli - 416416",
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "pincode": 416416,
+      "phone": "+913856717578",
+      "email": "veda51@sule.info",
+      "latitude": 16.867257,
+      "longitude": 74.741417,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.502560",
+      "updated_at": "2025-12-01T21:26:55.502560"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 109,
+    "fields": {
+      "name": "Sunrise Hospital",
+      "registration_number": "e4f51176-7bbf-4c99-8b5e-be94ee86f203",
+      "address": "45 Hospital Road, Near Bus Stand, Sangli - 416416",
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "pincode": 416416,
+      "phone": "+914324460715",
+      "email": "kdesai@andra.com",
+      "latitude": 16.831801,
+      "longitude": 74.757296,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.503566",
+      "updated_at": "2025-12-01T21:26:55.503566"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 110,
+    "fields": {
+      "name": "Faith Clinic",
+      "registration_number": "bfbbe58b-aab0-4a2c-bbe8-4d3ba6449505",
+      "address": "44/062 Temple Road, College Road, Sangli - 416416",
+      "city": "Sangli",
+      "state": "Maharashtra",
+      "pincode": 416416,
+      "phone": "07832886790",
+      "email": "qborah@biswas.com",
+      "latitude": 16.866677,
+      "longitude": 74.82576,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.503566",
+      "updated_at": "2025-12-01T21:26:55.503566"
+    }
+  }
+]

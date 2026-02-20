@@ -1,0 +1,35 @@
+[
+  {
+    "model": "hospital.bedavailability",
+    "pk": 312,
+    "fields": {
+      "hospital": 125,
+      "ward_name": "General",
+      "total_beds": 11,
+      "available_beds": 10,
+      "last_updated": "2025-12-01T21:26:55.557160"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 313,
+    "fields": {
+      "hospital": 125,
+      "ward_name": "Maternity",
+      "total_beds": 120,
+      "available_beds": 64,
+      "last_updated": "2025-12-01T21:26:55.557160"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 314,
+    "fields": {
+      "hospital": 125,
+      "ward_name": "Private",
+      "total_beds": 112,
+      "available_beds": 18,
+      "last_updated": "2025-12-01T21:26:55.557160"
+    }
+  }
+]

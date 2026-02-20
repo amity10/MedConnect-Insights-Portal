@@ -1,0 +1,154 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 137,
+    "fields": {
+      "name": "Bengal Hospital",
+      "registration_number": "7be149e5-0f1a-4935-afb5-7024d9129ac5",
+      "address": "H.No. 648 Park Street, Park Street, Kolkata - 700064",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 700064,
+      "phone": "03887200940",
+      "email": "ipant@raju-basak.info",
+      "latitude": 22.682224,
+      "longitude": 88.43519,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.845386",
+      "updated_at": "2025-12-01T21:47:14.845386"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 138,
+    "fields": {
+      "name": "Bengal Hospital",
+      "registration_number": "6c03b71b-38fb-4631-9ef1-1d3cfb6b4a0c",
+      "address": "58 EM Bypass, Park Street, Kolkata - 711101",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 711101,
+      "phone": "+912384847482",
+      "email": "chakradharbatra@banerjee.biz",
+      "latitude": 22.509267,
+      "longitude": 88.31912,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.846384",
+      "updated_at": "2025-12-01T21:47:14.846384"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 139,
+    "fields": {
+      "name": "Hooghly Healthcare",
+      "registration_number": "a6a0b88e-7f1f-46f4-bd18-6930c503efff",
+      "address": "H.No. 335 Park Street, Howrah, Kolkata - 711101",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 711101,
+      "phone": "+917181104321",
+      "email": "mason79@mammen-apte.info",
+      "latitude": 22.504463,
+      "longitude": 88.481306,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.846384",
+      "updated_at": "2025-12-01T21:47:14.846384"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 140,
+    "fields": {
+      "name": "Bengal Healthcare",
+      "registration_number": "3130bd4d-ddaa-4fdc-995e-1a7af87e1833",
+      "address": "H.No. 11 Park Street, Howrah, Kolkata - 700064",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 700064,
+      "phone": "6296273842",
+      "email": "charan11@loke.org",
+      "latitude": 22.694991,
+      "longitude": 88.466978,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.847381",
+      "updated_at": "2025-12-01T21:47:14.847381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 141,
+    "fields": {
+      "name": "EastCity Healthcare",
+      "registration_number": "417243de-6e57-4f2a-942e-a32c50800fef",
+      "address": "394 A J C Bose Road, Salt Lake, Kolkata - 700064",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 700064,
+      "phone": "9445471806",
+      "email": "zaitrasubramanian@prasad-malhotra.com",
+      "latitude": 22.507753,
+      "longitude": 88.47911,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.847381",
+      "updated_at": "2025-12-01T21:47:14.847381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 142,
+    "fields": {
+      "name": "Bengal Hospital",
+      "registration_number": "f1166fa0-f59e-4e29-b743-a25bdd59a787",
+      "address": "04/226 EM Bypass, Howrah, Kolkata - 700016",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 700016,
+      "phone": "+918209417655",
+      "email": "ethaman@rattan.org",
+      "latitude": 22.490959,
+      "longitude": 88.286082,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.848380",
+      "updated_at": "2025-12-01T21:47:14.848380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 143,
+    "fields": {
+      "name": "Ganges Hospital",
+      "registration_number": "64a5d8e1-5945-47f4-82d1-7cf677e0c78e",
+      "address": "35/53 Park Street, Park Street, Kolkata - 700064",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 700064,
+      "phone": "06546219497",
+      "email": "theodoresampath@deshpande.biz",
+      "latitude": 22.53596,
+      "longitude": 88.494251,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.848380",
+      "updated_at": "2025-12-01T21:47:14.848380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 144,
+    "fields": {
+      "name": "Bengal Medical Centre",
+      "registration_number": "8d1307a5-af20-440f-a1d9-9a0eae41bf55",
+      "address": "H.No. 60 EM Bypass, Park Street, Kolkata - 700064",
+      "city": "Kolkata",
+      "state": "West Bengal",
+      "pincode": 700064,
+      "phone": "9726578159",
+      "email": "whanda@walia-pathak.com",
+      "latitude": 22.604866,
+      "longitude": 88.472863,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.849380",
+      "updated_at": "2025-12-01T21:47:14.849380"
+    }
+  }
+]

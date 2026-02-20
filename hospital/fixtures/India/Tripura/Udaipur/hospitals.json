@@ -1,0 +1,78 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 262,
+        "fields": {
+            "name": "Unity Hospital",
+            "registration_number": "cfe4f8db-7325-4f22-a964-63fde7ffaae7",
+            "address": "792 Market Road, Central, Udaipur - 700446",
+            "city": "Udaipur",
+            "state": "Tripura",
+            "pincode": 700446,
+            "phone": "7840865076",
+            "email": "vedant15@tripathi-keer.com",
+            "latitude": 20.785849,
+            "longitude": 72.404753,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.116237",
+            "updated_at": "2025-12-01T21:47:15.116237"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 263,
+        "fields": {
+            "name": "Sunrise Medical Center",
+            "registration_number": "346afc6a-0019-4771-a705-aaf08bf81d9f",
+            "address": "H.No. 198 Market Road, Central, Udaipur - 700446",
+            "city": "Udaipur",
+            "state": "Tripura",
+            "pincode": 700446,
+            "phone": "+912198074584",
+            "email": "krishnananirudh@dugar.com",
+            "latitude": 20.321447,
+            "longitude": 72.034329,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.116237",
+            "updated_at": "2025-12-01T21:47:15.116237"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 264,
+        "fields": {
+            "name": "Unity Medical Center",
+            "registration_number": "242c00b2-d809-43d5-8991-882554ef2e69",
+            "address": "27/59 College Road, Town, Udaipur - 700446",
+            "city": "Udaipur",
+            "state": "Tripura",
+            "pincode": 700446,
+            "phone": "3121044769",
+            "email": "anayar@sheth-zachariah.com",
+            "latitude": 20.772758,
+            "longitude": 75.714477,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.117251",
+            "updated_at": "2025-12-01T21:47:15.117251"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 265,
+        "fields": {
+            "name": "Apex Medical Center",
+            "registration_number": "a3218cd5-3cfe-48e0-a79e-6f7b67b563b6",
+            "address": "05/34 Market Road, Central, Udaipur - 700446",
+            "city": "Udaipur",
+            "state": "Tripura",
+            "pincode": 700446,
+            "phone": "04643526915",
+            "email": "hemangyohannan@nigam.com",
+            "latitude": 20.741724,
+            "longitude": 77.109655,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.117251",
+            "updated_at": "2025-12-01T21:47:15.117251"
+        }
+    }
+]

@@ -1,0 +1,97 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 199,
+        "fields": {
+            "name": "Prime Medical Center",
+            "registration_number": "19effe08-93aa-4993-9017-0ed8057146b1",
+            "address": "H.No. 867 Main Road, Central, Faridabad - 894182",
+            "city": "Faridabad",
+            "state": "Haryana",
+            "pincode": 894182,
+            "phone": "+910863746646",
+            "email": "naraineta@dalia-sehgal.biz",
+            "latitude": 20.709777,
+            "longitude": 74.607015,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.961226",
+            "updated_at": "2025-12-01T21:47:14.961226"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 200,
+        "fields": {
+            "name": "Prime Health Institute",
+            "registration_number": "dab5388a-142c-4044-9962-d89a321421b8",
+            "address": "95 Hospital Road, Central, Faridabad - 894182",
+            "city": "Faridabad",
+            "state": "Haryana",
+            "pincode": 894182,
+            "phone": "04864265340",
+            "email": "tgoda@raman-bhagat.com",
+            "latitude": 20.113958,
+            "longitude": 72.021309,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.962248",
+            "updated_at": "2025-12-01T21:47:14.962248"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 201,
+        "fields": {
+            "name": "Prime Health Institute",
+            "registration_number": "7a50bb20-3728-4840-9c61-86e9584ffecb",
+            "address": "H.No. 83 Station Road, Central, Faridabad - 894182",
+            "city": "Faridabad",
+            "state": "Haryana",
+            "pincode": 894182,
+            "phone": "+917005888585",
+            "email": "lkala@mangat.net",
+            "latitude": 20.710586,
+            "longitude": 72.833357,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.963239",
+            "updated_at": "2025-12-01T21:47:14.963239"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 202,
+        "fields": {
+            "name": "Global Hospital",
+            "registration_number": "b8d5de9d-efd7-4f81-ab0b-2fa79ea0b7e5",
+            "address": "56/77 Hospital Road, Central, Faridabad - 894182",
+            "city": "Faridabad",
+            "state": "Haryana",
+            "pincode": 894182,
+            "phone": "+919725823786",
+            "email": "waidawali@radhakrishnan-sha.info",
+            "latitude": 20.423896,
+            "longitude": 73.404248,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.963239",
+            "updated_at": "2025-12-01T21:47:14.963239"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 203,
+        "fields": {
+            "name": "Unity Hospital",
+            "registration_number": "52ca3b6d-aebc-495a-946e-9dfc26243075",
+            "address": "H.No. 31 Main Road, Town, Faridabad - 894182",
+            "city": "Faridabad",
+            "state": "Haryana",
+            "pincode": 894182,
+            "phone": "03748324237",
+            "email": "vanshadhillon@kohli.info",
+            "latitude": 20.830105,
+            "longitude": 75.990185,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.964237",
+            "updated_at": "2025-12-01T21:47:14.964237"
+        }
+    }
+]

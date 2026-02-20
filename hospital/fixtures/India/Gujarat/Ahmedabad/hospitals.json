@@ -1,0 +1,268 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 98,
+    "fields": {
+      "name": "Sardar Care Centre",
+      "registration_number": "eee11800-a43f-4370-8bc8-d2295152e694",
+      "address": "38/162 C G Road, Satellite, Ahmedabad - 382481",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 382481,
+      "phone": "+917322197386",
+      "email": "zarnahanda@sibal.com",
+      "latitude": 23.085665,
+      "longitude": 72.566753,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.781383",
+      "updated_at": "2025-12-01T21:47:14.781383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 99,
+    "fields": {
+      "name": "Sabarmati Care Centre",
+      "registration_number": "684704ec-200e-4690-b0b5-8e43d1e74253",
+      "address": "H.No. 79 Law Garden Road, Navrangpura, Ahmedabad - 380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380001,
+      "phone": "09772198962",
+      "email": "gbhalla@tank.com",
+      "latitude": 23.047663,
+      "longitude": 72.641262,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.781383",
+      "updated_at": "2025-12-01T21:47:14.781383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 100,
+    "fields": {
+      "name": "Sabarmati Care Centre",
+      "registration_number": "64d5ffa2-bb49-456e-9174-7bd841f413c9",
+      "address": "H.No. 54 SG Highway, Satellite, Ahmedabad - 380009",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380009,
+      "phone": "+916578430537",
+      "email": "aagate@dara.com",
+      "latitude": 23.019316,
+      "longitude": 72.531051,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.782383",
+      "updated_at": "2025-12-01T21:47:14.782383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 101,
+    "fields": {
+      "name": "Gujarat Hospital",
+      "registration_number": "99ef2691-0101-4608-a9e8-53baea2c0f65",
+      "address": "H.No. 316 Ashram Road, Gota, Ahmedabad - 380009",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380009,
+      "phone": "01360481452",
+      "email": "usarna@ranganathan.com",
+      "latitude": 23.012712,
+      "longitude": 72.699112,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.783381",
+      "updated_at": "2025-12-01T21:47:14.783381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 102,
+    "fields": {
+      "name": "Sardar Medical Institute",
+      "registration_number": "3c4315cf-fce7-4e52-9914-1b1150847a44",
+      "address": "80/80 Law Garden Road, Satellite, Ahmedabad - 382481",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 382481,
+      "phone": "08065295263",
+      "email": "nathan30@prasad.net",
+      "latitude": 23.049056,
+      "longitude": 72.550008,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.783381",
+      "updated_at": "2025-12-01T21:47:14.783381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 103,
+    "fields": {
+      "name": "Gujarat Hospital",
+      "registration_number": "158e3fdb-83aa-497d-87fd-5f1619d9611f",
+      "address": "21/71 SG Highway, Satellite, Ahmedabad - 382481",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 382481,
+      "phone": "1586676430",
+      "email": "chanatristan@kashyap-sharma.org",
+      "latitude": 23.09703,
+      "longitude": 72.689321,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.783381",
+      "updated_at": "2025-12-01T21:47:14.783381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 104,
+    "fields": {
+      "name": "Sardar Care Centre",
+      "registration_number": "f043449b-304e-478d-ad91-4aaa9a42e636",
+      "address": "H.No. 07 SG Highway, Maninagar, Ahmedabad - 380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380001,
+      "phone": "+912936189221",
+      "email": "aahana80@mukherjee.biz",
+      "latitude": 23.014389,
+      "longitude": 72.6084,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.784380",
+      "updated_at": "2025-12-01T21:47:14.784380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 105,
+    "fields": {
+      "name": "Gujarat Medical Institute",
+      "registration_number": "e3b79359-7880-40e5-849d-2157384d4045",
+      "address": "426 C G Road, Maninagar, Ahmedabad - 380009",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380009,
+      "phone": "07823008385",
+      "email": "tchanda@swaminathan-loyal.biz",
+      "latitude": 23.014938,
+      "longitude": 72.573142,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.784380",
+      "updated_at": "2025-12-01T21:47:14.784380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 106,
+    "fields": {
+      "name": "Sardar Care Centre",
+      "registration_number": "31106313-9535-47a7-88bc-1ebd3e36c945",
+      "address": "H.No. 63 C G Road, Gota, Ahmedabad - 380009",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380009,
+      "phone": "3568731568",
+      "email": "sathvikshenoy@solanki.com",
+      "latitude": 23.084777,
+      "longitude": 72.511804,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.785380",
+      "updated_at": "2025-12-01T21:47:14.785380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 107,
+    "fields": {
+      "name": "Vibrant Medical Institute",
+      "registration_number": "55487967-9894-4cb2-8b8d-8164d0f06d16",
+      "address": "H.No. 617 Ashram Road, Maninagar, Ahmedabad - 380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380001,
+      "phone": "1706711956",
+      "email": "xbora@atwal.com",
+      "latitude": 23.04771,
+      "longitude": 72.528351,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.785380",
+      "updated_at": "2025-12-01T21:47:14.785380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 108,
+    "fields": {
+      "name": "Sardar Hospital",
+      "registration_number": "8e55d15c-3dae-4799-a2b4-e180515de4a1",
+      "address": "21 Ashram Road, Maninagar, Ahmedabad - 380015",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380015,
+      "phone": "08846306847",
+      "email": "prandhawa@chakraborty.net",
+      "latitude": 23.086036,
+      "longitude": 72.541271,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.785380",
+      "updated_at": "2025-12-01T21:47:14.785380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 109,
+    "fields": {
+      "name": "Sabarmati Care Centre",
+      "registration_number": "4902fd61-4d85-43a9-b6f6-362948383d0d",
+      "address": "H.No. 306 Law Garden Road, Gota, Ahmedabad - 380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380001,
+      "phone": "6339329880",
+      "email": "prabhakardaksh@sarin.com",
+      "latitude": 23.075905,
+      "longitude": 72.517366,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.786380",
+      "updated_at": "2025-12-01T21:47:14.786380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 110,
+    "fields": {
+      "name": "Sardar Hospital",
+      "registration_number": "9aaeb443-e032-4365-b9ed-80618aa03f6a",
+      "address": "H.No. 01 Ashram Road, Gota, Ahmedabad - 380001",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380001,
+      "phone": "09021997941",
+      "email": "mohammeddutt@narula.info",
+      "latitude": 23.014739,
+      "longitude": 72.526643,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.787379",
+      "updated_at": "2025-12-01T21:47:14.787379"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 111,
+    "fields": {
+      "name": "Gujarat Medical Institute",
+      "registration_number": "4667805d-5ff9-4d94-87a4-f0c04268739d",
+      "address": "H.No. 276 C G Road, Satellite, Ahmedabad - 380015",
+      "city": "Ahmedabad",
+      "state": "Gujarat",
+      "pincode": 380015,
+      "phone": "+919708390259",
+      "email": "divyasama@narasimhan.com",
+      "latitude": 23.048779,
+      "longitude": 72.651484,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.787379",
+      "updated_at": "2025-12-01T21:47:14.787379"
+    }
+  }
+]

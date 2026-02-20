@@ -1,0 +1,40 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 204,
+        "fields": {
+            "name": "Sunrise Medical Center",
+            "registration_number": "1b345020-eb1f-4f13-a90e-a61da68f23b6",
+            "address": "58/961 Station Road, Town, Ranchi - 932859",
+            "city": "Ranchi",
+            "state": "Jharkhand",
+            "pincode": 932859,
+            "phone": "3401310859",
+            "email": "karzayan@mangal.net",
+            "latitude": 20.00642,
+            "longitude": 74.227886,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.971224",
+            "updated_at": "2025-12-01T21:47:14.971224"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 205,
+        "fields": {
+            "name": "Prime Hospital",
+            "registration_number": "1a71ca2b-4880-4d09-bb86-56a10e083064",
+            "address": "19/70 Main Road, Central, Ranchi - 932859",
+            "city": "Ranchi",
+            "state": "Jharkhand",
+            "pincode": 932859,
+            "phone": "08862832159",
+            "email": "babugautam@mani-batra.com",
+            "latitude": 20.492516,
+            "longitude": 75.791055,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.971224",
+            "updated_at": "2025-12-01T21:47:14.971224"
+        }
+    }
+]

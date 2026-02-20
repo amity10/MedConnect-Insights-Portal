@@ -1,0 +1,90 @@
+[
+  {
+    "model": "hospital.icustatus",
+    "pk": 112,
+    "fields": {
+      "hospital": 112,
+      "total_icu_beds": 1,
+      "available_icu_beds": 0,
+      "ventilators_available": 1,
+      "last_updated": "2025-12-01T21:47:14.800383"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 113,
+    "fields": {
+      "hospital": 113,
+      "total_icu_beds": 15,
+      "available_icu_beds": 8,
+      "ventilators_available": 8,
+      "last_updated": "2025-12-01T21:47:14.801385"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 114,
+    "fields": {
+      "hospital": 114,
+      "total_icu_beds": 6,
+      "available_icu_beds": 2,
+      "ventilators_available": 0,
+      "last_updated": "2025-12-01T21:47:14.801385"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 115,
+    "fields": {
+      "hospital": 115,
+      "total_icu_beds": 9,
+      "available_icu_beds": 8,
+      "ventilators_available": 8,
+      "last_updated": "2025-12-01T21:47:14.802381"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 116,
+    "fields": {
+      "hospital": 116,
+      "total_icu_beds": 9,
+      "available_icu_beds": 1,
+      "ventilators_available": 6,
+      "last_updated": "2025-12-01T21:47:14.802381"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 117,
+    "fields": {
+      "hospital": 117,
+      "total_icu_beds": 3,
+      "available_icu_beds": 0,
+      "ventilators_available": 3,
+      "last_updated": "2025-12-01T21:47:14.803380"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 118,
+    "fields": {
+      "hospital": 118,
+      "total_icu_beds": 7,
+      "available_icu_beds": 6,
+      "ventilators_available": 0,
+      "last_updated": "2025-12-01T21:47:14.803380"
+    }
+  },
+  {
+    "model": "hospital.icustatus",
+    "pk": 119,
+    "fields": {
+      "hospital": 119,
+      "total_icu_beds": 20,
+      "available_icu_beds": 18,
+      "ventilators_available": 1,
+      "last_updated": "2025-12-01T21:47:14.804380"
+    }
+  }
+]

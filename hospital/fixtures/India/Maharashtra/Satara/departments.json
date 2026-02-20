@@ -1,0 +1,82 @@
+[
+  {
+    "model": "hospital.department",
+    "pk": 828,
+    "fields": {
+      "hospital": 111,
+      "name": "Gastroenterology",
+      "floor": "Floor 1",
+      "services": "Comprehensive Gastroenterology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 829,
+    "fields": {
+      "hospital": 111,
+      "name": "Cardiology",
+      "floor": "Floor 2",
+      "services": "Comprehensive Cardiology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 830,
+    "fields": {
+      "hospital": 111,
+      "name": "Psychiatry",
+      "floor": "Floor 5",
+      "services": "Comprehensive Psychiatry services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 831,
+    "fields": {
+      "hospital": 111,
+      "name": "Pediatrics",
+      "floor": "Floor 4",
+      "services": "Comprehensive Pediatrics services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 832,
+    "fields": {
+      "hospital": 111,
+      "name": "Neurology",
+      "floor": "Floor 2",
+      "services": "Comprehensive Neurology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 833,
+    "fields": {
+      "hospital": 111,
+      "name": "Nephrology",
+      "floor": "Floor 2",
+      "services": "Comprehensive Nephrology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 834,
+    "fields": {
+      "hospital": 111,
+      "name": "Oncology",
+      "floor": "Floor 1",
+      "services": "Comprehensive Oncology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 835,
+    "fields": {
+      "hospital": 111,
+      "name": "Pulmonology",
+      "floor": "Floor 1",
+      "services": "Comprehensive Pulmonology services"
+    }
+  }
+]

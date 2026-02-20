@@ -1,0 +1,154 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 48,
+    "fields": {
+      "name": "Faith Clinic",
+      "registration_number": "24e447cd-79e0-4079-a657-6c033e486ff8",
+      "address": "71/434 Eastern Express Highway, Wagle Estate, Thane - 400615",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "pincode": 400615,
+      "phone": "07999385537",
+      "email": "rajeshriahluwalia@bains.com",
+      "latitude": 19.259608,
+      "longitude": 73.144528,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.378652",
+      "updated_at": "2025-12-01T21:26:55.379649"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 49,
+    "fields": {
+      "name": "Horizon Multispeciality Hospital",
+      "registration_number": "b235c114-b27d-4193-8383-256eb1a6fecb",
+      "address": "H.No. 222 Eastern Express Highway, Vartak Nagar, Thane - 400601",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "pincode": 400601,
+      "phone": "+919588289816",
+      "email": "chaudharilekha@swamy.com",
+      "latitude": 19.126356,
+      "longitude": 73.165466,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.380667",
+      "updated_at": "2025-12-01T21:26:55.380667"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 50,
+    "fields": {
+      "name": "Noble Medical Center",
+      "registration_number": "987a080b-3057-4805-a440-71a0f9ed2781",
+      "address": "40/47 Kapurbawdi Road, Ghodbunder, Thane - 400601",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "pincode": 400601,
+      "phone": "07772475617",
+      "email": "reyansh86@pandya.com",
+      "latitude": 19.285072,
+      "longitude": 73.129955,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.381754",
+      "updated_at": "2025-12-01T21:26:55.381754"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 51,
+    "fields": {
+      "name": "Noble Super Specialty Hospital",
+      "registration_number": "45b5f5cd-3ef2-4b54-a7b1-4cfe09939d68",
+      "address": "128 Kapurbawdi Road, Ghodbunder, Thane - 400601",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "pincode": 400601,
+      "phone": "+917904847505",
+      "email": "nkhosla@ramakrishnan.org",
+      "latitude": 19.208579,
+      "longitude": 73.086191,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.382748",
+      "updated_at": "2025-12-01T21:26:55.382748"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 52,
+    "fields": {
+      "name": "Sri Sai Clinic",
+      "registration_number": "59cfd403-e304-4e0f-b4dd-655651fccfa1",
+      "address": "48 Ghodbunder Road, Vartak Nagar, Thane - 400607",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "pincode": 400607,
+      "phone": "03867645075",
+      "email": "lbava@bose-mani.com",
+      "latitude": 19.001819,
+      "longitude": 73.093124,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.382748",
+      "updated_at": "2025-12-01T21:26:55.382748"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 53,
+    "fields": {
+      "name": "Horizon Super Specialty Hospital",
+      "registration_number": "f4b2d86a-859f-4af8-97d0-898ce6771301",
+      "address": "34 Eastern Express Highway, Majiwada, Thane - 400601",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "pincode": 400601,
+      "phone": "04847091328",
+      "email": "rehaanbarman@wable.com",
+      "latitude": 19.180272,
+      "longitude": 72.926606,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.383748",
+      "updated_at": "2025-12-01T21:26:55.383748"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 54,
+    "fields": {
+      "name": "Silver Oak Multispeciality Hospital",
+      "registration_number": "6bda0232-d938-4ee3-b8aa-e134d1640a20",
+      "address": "13/46 Kapurbawdi Road, Bhiwandi Road, Thane - 400607",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "pincode": 400607,
+      "phone": "01061600218",
+      "email": "nitarasaran@kale.info",
+      "latitude": 19.130574,
+      "longitude": 73.009257,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.384747",
+      "updated_at": "2025-12-01T21:26:55.384747"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 55,
+    "fields": {
+      "name": "Sterling Multispeciality Hospital",
+      "registration_number": "9decadeb-9ff2-4131-84a1-eaa8d551bff7",
+      "address": "872 Pokhran Road, Ghodbunder, Thane - 400602",
+      "city": "Thane",
+      "state": "Maharashtra",
+      "pincode": 400602,
+      "phone": "4223545600",
+      "email": "bhavsarshivani@narain.info",
+      "latitude": 19.243914,
+      "longitude": 73.117752,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.384747",
+      "updated_at": "2025-12-01T21:26:55.384747"
+    }
+  }
+]

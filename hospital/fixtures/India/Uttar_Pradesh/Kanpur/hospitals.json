@@ -1,0 +1,116 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 131,
+    "fields": {
+      "name": "Awadh Hospital",
+      "registration_number": "b101761b-3dfb-46da-b2fb-d75131d485a5",
+      "address": "H.No. 025 Hospital Road, Swaroop Nagar, Kanpur - 208001",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "pincode": 208001,
+      "phone": "+915514906230",
+      "email": "indrajitnaidu@anand.net",
+      "latitude": 26.482259,
+      "longitude": 80.383891,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.832382",
+      "updated_at": "2025-12-01T21:47:14.832382"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 132,
+    "fields": {
+      "name": "Awadh Hospital",
+      "registration_number": "5549ae0e-96e9-4286-a8a5-d2e234e9e328",
+      "address": "420 Station Road, Govind Nagar, Kanpur - 208017",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "pincode": 208017,
+      "phone": "0174458214",
+      "email": "edhitha48@ahuja-thakkar.info",
+      "latitude": 26.402631,
+      "longitude": 80.293454,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.833383",
+      "updated_at": "2025-12-01T21:47:14.833383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 133,
+    "fields": {
+      "name": "Prayag Hospital",
+      "registration_number": "017db309-2072-4d72-974c-baf69465fc85",
+      "address": "38/953 Market Road, Govind Nagar, Kanpur - 208001",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "pincode": 208001,
+      "phone": "06861437337",
+      "email": "balveerkota@sankaran.com",
+      "latitude": 26.471473,
+      "longitude": 80.221592,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.833383",
+      "updated_at": "2025-12-01T21:47:14.833383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 134,
+    "fields": {
+      "name": "Awadh Medical Centre",
+      "registration_number": "9440bda2-2cf9-4020-934a-8d2e17d90906",
+      "address": "558 Market Road, Kalyanpur, Kanpur - 208017",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "pincode": 208017,
+      "phone": "+918870731008",
+      "email": "aayushtak@naik-khosla.com",
+      "latitude": 26.433992,
+      "longitude": 80.378493,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.834381",
+      "updated_at": "2025-12-01T21:47:14.834381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 135,
+    "fields": {
+      "name": "Kosala Medical Centre",
+      "registration_number": "b21790a7-d5a1-43ce-b920-62025235daf8",
+      "address": "H.No. 364 Market Road, Swaroop Nagar, Kanpur - 208017",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "pincode": 208017,
+      "phone": "+911409070504",
+      "email": "cghosh@varty.com",
+      "latitude": 26.428521,
+      "longitude": 80.293445,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.834381",
+      "updated_at": "2025-12-01T21:47:14.834381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 136,
+    "fields": {
+      "name": "Ganga Hospital",
+      "registration_number": "69a2affd-888c-4667-9fa0-5fc18fb02c0c",
+      "address": "H.No. 284 Station Road, Swaroop Nagar, Kanpur - 208001",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh",
+      "pincode": 208001,
+      "phone": "+916858494255",
+      "email": "jagatranganathan@saraf-dhar.info",
+      "latitude": 26.497579,
+      "longitude": 80.397066,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.835380",
+      "updated_at": "2025-12-01T21:47:14.835380"
+    }
+  }
+]

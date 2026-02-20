@@ -1,0 +1,40 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 221,
+        "fields": {
+            "name": "Apex Hospital",
+            "registration_number": "cb523a04-61cb-4155-ba83-ac4e74119d3e",
+            "address": "35/562 Hospital Road, Central, Margao - 743179",
+            "city": "Margao",
+            "state": "Goa",
+            "pincode": 743179,
+            "phone": "0443758837",
+            "email": "pallaanika@rajagopalan-chandra.com",
+            "latitude": 20.640707,
+            "longitude": 72.752166,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.018754",
+            "updated_at": "2025-12-01T21:47:15.018754"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 222,
+        "fields": {
+            "name": "CityCare Medical Center",
+            "registration_number": "26822250-465d-4a04-966d-083a44b1868f",
+            "address": "34/432 Station Road, Central, Margao - 743179",
+            "city": "Margao",
+            "state": "Goa",
+            "pincode": 743179,
+            "phone": "06722203845",
+            "email": "prabhubhavna@lala.net",
+            "latitude": 20.248552,
+            "longitude": 77.388877,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.018754",
+            "updated_at": "2025-12-01T21:47:15.018754"
+        }
+    }
+]

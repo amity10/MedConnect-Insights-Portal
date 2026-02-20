@@ -1,0 +1,190 @@
+{% extends "base.html" %}
+{% block title %}Register | MedConnect{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-6">
+
+        <div class="card-ui">
+            <h4 class="fw-bold text-center mb-2">Create Account</h4>
+            <p class="text-muted text-center mb-4">
+                Verify your email to complete registration
+            </p>
+
+            <form id="registerForm">
+
+                <!-- Username -->
+                <div class="mb-3">
+                    <label class="form-label">Username</label>
+                    <input class="form-control" id="username" required>
+                </div>
+
+                <!-- Email -->
+                <div class="mb-3">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-control" id="email" required>
+                </div>
+
+                <!-- Age & Gender -->
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Age</label>
+                        <input type="number" class="form-control" id="age">
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Gender</label>
+                        <select class="form-select" id="gender">
+                            <option value="">Select</option>
+                            <option>M</option>
+                            <option>F</option>
+                            <option>O</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- City & State -->
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">
+                            City <span class="text-danger">*</span>
+                        </label>
+                        <input
+                            class="form-control"
+                            id="city"
+                            placeholder="e.g. Mumbai"
+                            required>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">
+                            State <span class="text-danger">*</span>
+                        </label>
+                        <input
+                            class="form-control"
+                            id="state"
+                            placeholder="e.g. Maharashtra"
+                            required>
+                    </div>
+                </div>
+
+                <!-- ✅ PINCODE (IMPORTANT FIX) -->
+                <div class="mb-3">
+                    <label class="form-label">
+                        Pincode <span class="text-danger">*</span>
+                    </label>
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="pincode"
+                        placeholder="e.g. 400069"
+                        maxlength="6"
+                        required>
+
+                    <small class="text-muted">
+                        Used to find nearest hospitals accurately.
+                    </small>
+                </div>
+
+                <!-- Full Address -->
+                <div class="mb-3">
+                    <label class="form-label">
+                        Full Address <span class="text-danger">*</span>
+                    </label>
+                    <textarea
+                        class="form-control"
+                        id="address"
+                        rows="3"
+                        placeholder="House/Area, City, District, State, Pincode
+Example: Flat 12, Andheri East, Mumbai, Maharashtra, 400069"
+                        required></textarea>
+
+                    <small class="text-muted">
+                        Please enter complete address. This helps us find nearby hospitals quickly.
+                    </small>
+                </div>
+
+                <!-- Password -->
+                <div class="mb-3">
+                    <label class="form-label">Password</label>
+                    <input type="password" class="form-control" id="password" required>
+                </div>
+
+                <!-- Confirm Password -->
+                <div class="mb-3">
+                    <label class="form-label">Confirm Password</label>
+                    <input type="password" class="form-control" id="confirm" required>
+                </div>
+
+                <div id="errorBox" class="alert alert-danger d-none"></div>
+
+                <button class="btn btn-success w-100">
+                    Send Verification Code
+                </button>
+            </form>
+        </div>
+
+    </div>
+</div>
+
+<script>
+document.getElementById("registerForm").addEventListener("submit", async function (e) {
+    e.preventDefault();
+
+    const data = {
+        username: document.getElementById("username").value.trim(),
+        email: document.getElementById("email").value.trim(),
+        age: document.getElementById("age").value,
+        gender: document.getElementById("gender").value,
+        city: document.getElementById("city").value.trim(),
+        state: document.getElementById("state").value.trim(),
+        pincode: document.getElementById("pincode").value.trim(),   // ✅ ADDED
+        address: document.getElementById("address").value.trim(),
+        password: document.getElementById("password").value,
+        confirm_password: document.getElementById("confirm").value
+    };
+
+    const errorBox = document.getElementById("errorBox");
+
+    if (!data.city || !data.state) {
+        errorBox.innerText = "City and State are required";
+        errorBox.classList.remove("d-none");
+        return;
+    }
+
+    if (!/^\d{6}$/.test(data.pincode)) {
+        errorBox.innerText = "Please enter a valid 6-digit pincode";
+        errorBox.classList.remove("d-none");
+        return;
+    }
+
+    if (data.address.length < 15) {
+        errorBox.innerText = "Please enter complete address";
+        errorBox.classList.remove("d-none");
+        return;
+    }
+
+    if (data.password !== data.confirm_password) {
+        errorBox.innerText = "Passwords do not match";
+        errorBox.classList.remove("d-none");
+        return;
+    }
+
+    const res = await fetch("/auth/register/api/", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data)
+    });
+
+    const result = await res.json();
+
+    if (!res.ok) {
+        errorBox.innerText = result.error || "Registration failed";
+        errorBox.classList.remove("d-none");
+        return;
+    }
+
+    window.location.href = result.redirect;
+});
+</script>
+
+{% endblock %}

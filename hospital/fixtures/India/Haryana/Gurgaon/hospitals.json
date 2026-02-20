@@ -1,0 +1,97 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 194,
+        "fields": {
+            "name": "Prime Hospital",
+            "registration_number": "3d15e8f7-b082-4336-bd92-51dac905188e",
+            "address": "H.No. 03 College Road, Town, Gurgaon - 187025",
+            "city": "Gurgaon",
+            "state": "Haryana",
+            "pincode": 187025,
+            "phone": "05923786766",
+            "email": "ppillay@narayanan.com",
+            "latitude": 20.926443,
+            "longitude": 74.509528,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.950943",
+            "updated_at": "2025-12-01T21:47:14.950943"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 195,
+        "fields": {
+            "name": "Sunrise Medical Center",
+            "registration_number": "29c2392b-1092-4475-91c4-03b9bc8ff128",
+            "address": "23/795 Station Road, Central, Gurgaon - 187025",
+            "city": "Gurgaon",
+            "state": "Haryana",
+            "pincode": 187025,
+            "phone": "09634929128",
+            "email": "yahvisaha@kapoor.com",
+            "latitude": 20.751524,
+            "longitude": 77.827059,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.951936",
+            "updated_at": "2025-12-01T21:47:14.951936"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 196,
+        "fields": {
+            "name": "Apex Hospital",
+            "registration_number": "d2d24913-34a7-440d-b806-da34be814743",
+            "address": "22/34 Main Road, Central, Gurgaon - 187025",
+            "city": "Gurgaon",
+            "state": "Haryana",
+            "pincode": 187025,
+            "phone": "8495718482",
+            "email": "watika87@varma.com",
+            "latitude": 20.390792,
+            "longitude": 75.756381,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.951936",
+            "updated_at": "2025-12-01T21:47:14.951936"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 197,
+        "fields": {
+            "name": "Global Medical Center",
+            "registration_number": "be488403-3000-4bca-a4cb-c36b7c1e2a0f",
+            "address": "77 Main Road, Central, Gurgaon - 187025",
+            "city": "Gurgaon",
+            "state": "Haryana",
+            "pincode": 187025,
+            "phone": "+919024694811",
+            "email": "dhritibobal@dewan.net",
+            "latitude": 20.698114,
+            "longitude": 72.311637,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.952938",
+            "updated_at": "2025-12-01T21:47:14.952938"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 198,
+        "fields": {
+            "name": "CityCare Hospital",
+            "registration_number": "13800e0e-9f9c-4c19-9cfe-bd6d47ccc31b",
+            "address": "251 Main Road, Town, Gurgaon - 187025",
+            "city": "Gurgaon",
+            "state": "Haryana",
+            "pincode": 187025,
+            "phone": "+915459011958",
+            "email": "takamara@krishnan-menon.com",
+            "latitude": 20.271939,
+            "longitude": 72.383246,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.952938",
+            "updated_at": "2025-12-01T21:47:14.952938"
+        }
+    }
+]

@@ -1,0 +1,97 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 243,
+        "fields": {
+            "name": "CityCare Health Institute",
+            "registration_number": "f47d419e-859f-4cb7-a8ca-7daa4f4db6e4",
+            "address": "87 Station Road, Town, Lunglei - 298155",
+            "city": "Lunglei",
+            "state": "Mizoram",
+            "pincode": 298155,
+            "phone": "4118718718",
+            "email": "jagdish65@chaudhari-dayal.com",
+            "latitude": 20.628365,
+            "longitude": 75.371838,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.072415",
+            "updated_at": "2025-12-01T21:47:15.072415"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 244,
+        "fields": {
+            "name": "Apex Hospital",
+            "registration_number": "703fd1b5-047f-415f-8ea0-eade26c1ebee",
+            "address": "41/30 College Road, Town, Lunglei - 298155",
+            "city": "Lunglei",
+            "state": "Mizoram",
+            "pincode": 298155,
+            "phone": "4654996669",
+            "email": "krishnamurthymaya@mishra.com",
+            "latitude": 20.148403,
+            "longitude": 74.582266,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.074436",
+            "updated_at": "2025-12-01T21:47:15.074436"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 245,
+        "fields": {
+            "name": "CityCare Hospital",
+            "registration_number": "8f2baaa1-c9c1-4898-b29a-1b95e7eb0a9d",
+            "address": "62/923 Station Road, Central, Lunglei - 298155",
+            "city": "Lunglei",
+            "state": "Mizoram",
+            "pincode": 298155,
+            "phone": "5184361072",
+            "email": "robertkoshy@lal.net",
+            "latitude": 20.432681,
+            "longitude": 74.056977,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.075426",
+            "updated_at": "2025-12-01T21:47:15.075426"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 246,
+        "fields": {
+            "name": "Global Hospital",
+            "registration_number": "cbee54b1-85b2-46bb-aaf9-dff7ce515e12",
+            "address": "533 Temple Road, Central, Lunglei - 298155",
+            "city": "Lunglei",
+            "state": "Mizoram",
+            "pincode": 298155,
+            "phone": "9087763881",
+            "email": "chatura61@gill-deshmukh.info",
+            "latitude": 20.890578,
+            "longitude": 72.005818,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.076433",
+            "updated_at": "2025-12-01T21:47:15.076433"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 247,
+        "fields": {
+            "name": "Apex Medical Center",
+            "registration_number": "77a089b5-94ba-407d-98bb-b4d5e366b88d",
+            "address": "520 Station Road, Town, Lunglei - 298155",
+            "city": "Lunglei",
+            "state": "Mizoram",
+            "pincode": 298155,
+            "phone": "+916820836196",
+            "email": "esani@deol.org",
+            "latitude": 20.418467,
+            "longitude": 77.768197,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.076433",
+            "updated_at": "2025-12-01T21:47:15.076433"
+        }
+    }
+]

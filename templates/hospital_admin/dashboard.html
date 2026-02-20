@@ -1,0 +1,231 @@
+{% extends "hospital_admin/base.html" %}
+{% block title %}Hospital Admin Dashboard{% endblock %}
+{% block page_title %}Dashboard{% endblock %}
+
+{% block content %}
+
+<!-- HEADER -->
+<div class="mb-4">
+    <h4 class="fw-bold text-dark">
+        {{ hospital.name }}
+        <span class="text-muted fs-6">| Admin Dashboard</span>
+    </h4>
+</div>
+
+<!-- ===================== STAT CARDS ===================== -->
+<div class="row g-4 mb-4">
+
+    <div class="col-md-3">
+        <div class="card-ui stat-card">
+            <div>
+                <h6>Total Doctors</h6>
+                <h3>{{ total_doctors }}</h3>
+            </div>
+            <i class="bi bi-person-badge stat-icon"></i>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card-ui stat-card">
+            <div>
+                <h6>Departments</h6>
+                <h3>{{ total_departments }}</h3>
+            </div>
+            <i class="bi bi-diagram-3 stat-icon"></i>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card-ui stat-card">
+            <div>
+                <h6>Today's Visits</h6>
+                <h3>{{ visits_today }}</h3>
+            </div>
+            <i class="bi bi-calendar-check stat-icon"></i>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card-ui stat-card">
+            <div>
+                <h6>Emergency</h6>
+                {% if hospital.is_emergency_available %}
+                    <span class="badge bg-danger">Available</span>
+                {% else %}
+                    <span class="badge bg-secondary">Unavailable</span>
+                {% endif %}
+            </div>
+            <i class="bi bi-hospital stat-icon"></i>
+        </div>
+    </div>
+
+</div>
+
+<!-- ===================== VISIT STATUS ===================== -->
+<div class="row g-4 mb-4">
+    <div class="col-md-3"><div class="card-ui text-center"><h6>Planned</h6><h3>{{ visit_stats.planned }}</h3></div></div>
+    <div class="col-md-3"><div class="card-ui text-center"><h6>Completed</h6><h3 class="text-success">{{ visit_stats.completed }}</h3></div></div>
+    <div class="col-md-3"><div class="card-ui text-center"><h6>Missed</h6><h3 class="text-warning">{{ visit_stats.missed }}</h3></div></div>
+    <div class="col-md-3"><div class="card-ui text-center"><h6>Cancelled</h6><h3 class="text-danger">{{ visit_stats.cancelled }}</h3></div></div>
+</div>
+
+<!-- ===================== BEDS & ICU ===================== -->
+<div class="row g-4 mb-4">
+
+    <div class="col-md-6">
+        <div class="card-ui">
+            <h6>Beds Availability</h6>
+            {% if beds %}
+                <p class="fw-semibold">{{ beds.available_beds }} / {{ beds.total_beds }}</p>
+            {% else %}
+                <p class="text-muted">No data</p>
+            {% endif %}
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card-ui">
+            <h6>ICU Availability</h6>
+            {% if icu %}
+                <p class="fw-semibold">{{ icu.available_icu_beds }} / {{ icu.total_icu_beds }}</p>
+            {% else %}
+                <p class="text-muted">No data</p>
+            {% endif %}
+        </div>
+    </div>
+
+</div>
+
+<!-- ===================== CHARTS (ROW 1) ===================== -->
+<div class="row g-4 mt-4">
+
+    <div class="col-md-6">
+        <div class="card-ui">
+            <h6>Visit Status (Bar)</h6>
+            <canvas id="visitBarChart"></canvas>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card-ui">
+            <h6>Beds vs ICU (Doughnut)</h6>
+            <canvas id="bedsIcuChart"></canvas>
+        </div>
+    </div>
+
+</div>
+
+<!-- ===================== CHARTS (ROW 2) ===================== -->
+<div class="row g-4 mt-4">
+
+    <div class="col-md-4">
+        <div class="card-ui">
+            <h6>Visit Distribution (Pie)</h6>
+            <canvas id="visitPieChart"></canvas>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card-ui">
+            <h6>Resource Utilization</h6>
+            <canvas id="resourceBarChart"></canvas>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card-ui">
+            <h6>Operational Health</h6>
+            <canvas id="healthRadarChart"></canvas>
+        </div>
+    </div>
+
+</div>
+
+<!-- ===================== CHART SCRIPTS ===================== -->
+<script>
+/* Visit Bar */
+new Chart(visitBarChart, {
+    type: 'bar',
+    data: {
+        labels: ['Planned', 'Completed', 'Missed', 'Cancelled'],
+        datasets: [{
+            data: [
+                {{ visit_stats.planned }},
+                {{ visit_stats.completed }},
+                {{ visit_stats.missed }},
+                {{ visit_stats.cancelled }}
+            ],
+            backgroundColor: ['#0d6efd', '#198754', '#ffc107', '#dc3545']
+        }]
+    },
+    options: { plugins: { legend: { display: false } } }
+});
+
+/* Beds ICU Doughnut */
+new Chart(bedsIcuChart, {
+    type: 'doughnut',
+    data: {
+        labels: ['Beds', 'ICU'],
+        datasets: [{
+            data: [
+                {% if beds %}{{ beds.available_beds }}{% else %}0{% endif %},
+                {% if icu %}{{ icu.available_icu_beds }}{% else %}0{% endif %}
+            ],
+            backgroundColor: ['#0d6efd', '#dc3545']
+        }]
+    }
+});
+
+/* Visit Pie */
+new Chart(visitPieChart, {
+    type: 'pie',
+    data: {
+        labels: ['Planned', 'Completed', 'Missed', 'Cancelled'],
+        datasets: [{
+            data: [
+                {{ visit_stats.planned }},
+                {{ visit_stats.completed }},
+                {{ visit_stats.missed }},
+                {{ visit_stats.cancelled }}
+            ],
+            backgroundColor: ['#0d6efd', '#198754', '#ffc107', '#dc3545']
+        }]
+    }
+});
+
+/* Resource Bar */
+new Chart(resourceBarChart, {
+    type: 'bar',
+    data: {
+        labels: ['Beds', 'ICU'],
+        datasets: [{
+            label: 'Available',
+            data: [
+                {% if beds %}{{ beds.available_beds }}{% else %}0{% endif %},
+                {% if icu %}{{ icu.available_icu_beds }}{% else %}0{% endif %}
+            ],
+            backgroundColor: '#0d6efd'
+        }]
+    }
+});
+
+/* Health Radar */
+new Chart(healthRadarChart, {
+    type: 'radar',
+    data: {
+        labels: ['Completed', 'Beds', 'ICU', 'Low Miss'],
+        datasets: [{
+            data: [
+                {{ visit_stats.completed }},
+                {% if beds %}{{ beds.available_beds }}{% else %}0{% endif %},
+                {% if icu %}{{ icu.available_icu_beds }}{% else %}0{% endif %},
+                100 - ({{ visit_stats.missed }} + {{ visit_stats.cancelled }})
+            ],
+            backgroundColor: 'rgba(13,110,253,0.2)',
+            borderColor: '#0d6efd'
+        }]
+    }
+});
+</script>
+
+{% endblock %}

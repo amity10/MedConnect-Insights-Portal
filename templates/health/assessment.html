@@ -1,0 +1,205 @@
+{% extends "base.html" %}
+{% block title %}Health Assessment | MedConnect{% endblock %}
+
+{% block content %}
+
+<div class="row justify-content-center">
+    <div class="col-lg-8">
+
+        <!-- =========================
+        PAGE HEADER
+        ========================= -->
+        <div class="card-ui mb-4">
+            <h3 class="fw-bold mb-1">Health Assessment</h3>
+            <p class="text-muted mb-0">
+                Answer a few questions to receive preliminary health guidance.
+                This does not replace professional medical advice.
+            </p>
+        </div>
+
+      
+
+        <!-- =========================
+        SYMPTOMS
+        ========================= -->
+        <div class="card-ui mb-4">
+            <h6 class="fw-semibold mb-3">Symptoms</h6>
+
+            <label class="form-label">Describe your symptoms</label>
+            <textarea class="form-control"
+                      rows="3"
+                      placeholder="e.g. fever, headache, cough"></textarea>
+        </div>
+
+        <!-- =========================
+        SEVERITY & DURATION
+        ========================= -->
+        <div class="card-ui mb-4">
+            <h6 class="fw-semibold mb-3">Symptom Details</h6>
+
+            <!-- Severity -->
+            <div class="mb-3">
+                <label class="form-label">How severe are your symptoms?</label>
+                <div class="d-flex gap-3 flex-wrap">
+                    <label class="btn btn-outline-success">
+                        <input type="radio" name="severity"> Mild
+                    </label>
+                    <label class="btn btn-outline-warning">
+                        <input type="radio" name="severity"> Moderate
+                    </label>
+                    <label class="btn btn-outline-danger">
+                        <input type="radio" name="severity"> Severe
+                    </label>
+                </div>
+            </div>
+
+            <!-- Duration -->
+            <div>
+                <label class="form-label">How long have you had these symptoms?</label>
+                <select class="form-select">
+                    <option value="">Select duration</option>
+                    <option>Today</option>
+                    <option>1–3 days</option>
+                    <option>More than 3 days</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- =========================
+        ACTION BUTTON
+        ========================= -->
+        <div class="text-center mb-4">
+            <button class="btn btn-success px-5 py-2">
+                Analyze My Symptoms
+            </button>
+        </div>
+
+        <!-- =========================
+        RESULT (HIDDEN INITIALLY)
+        ========================= -->
+        <div class="card-ui d-none" id="resultBox">
+            <h6 class="fw-semibold mb-2">Assessment Result</h6>
+
+            <p class="mb-2">
+                Based on the information provided, your symptoms appear to be
+                <strong class="text-warning">moderate</strong>.
+            </p>
+
+            <p class="text-muted mb-3">
+                Monitor your condition closely. If symptoms worsen or persist,
+                consider consulting a healthcare professional.
+            </p>
+
+            <a href="/hospitals/" class="btn btn-outline-primary btn-sm">
+                Find Nearby Hospitals
+            </a>
+        </div>
+
+        <!-- =========================
+        DISCLAIMER
+        ========================= -->
+        <div class="text-center mt-4">
+            <small class="text-muted">
+                This tool is for informational purposes only and does not provide
+                a medical diagnosis.
+            </small>
+        </div>
+
+    </div>
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+    const analyzeBtn = document.querySelector("button.btn-success");
+    const resultBox = document.getElementById("resultBox");
+
+    function normalizeSeverity(raw) {
+        if (!raw) return null;
+        raw = raw.toLowerCase();
+        if (raw.includes("emergency") || raw.includes("severe") || raw.includes("high")) {
+            return "Severe";
+        }
+        if (raw.includes("moderate") || raw.includes("medium")) {
+            return "Moderate";
+        }
+        return "Mild";
+    }
+
+    analyzeBtn.addEventListener("click", async function () {
+
+        const symptoms = document.querySelector("textarea").value.trim();
+        const severityInput = document.querySelector("input[name='severity']:checked");
+        const duration = document.querySelector("select").value;
+
+        if (!symptoms || !severityInput || !duration) {
+            alert("Please select symptom severity and duration.");
+            return;
+        }
+
+        const userSeverity = severityInput.parentElement.innerText.trim();
+
+        const resp = await fetch("/health/api/check/", {
+            method: "POST",
+            headers: {"Content-Type": "application/json"},
+            body: JSON.stringify({
+                symptoms: symptoms,
+                user_severity: userSeverity,
+                duration: duration
+            })
+        });
+
+        const data = await resp.json();
+
+        // 🔥 THIS LINE FIXES EVERYTHING
+        const severity = normalizeSeverity(data.condition_level) || userSeverity;
+        const department = data.suggested_department || null;
+
+        let resultTitle = "";
+        let resultMessage = "";
+        let resultClass = "";
+
+        if (severity === "Mild") {
+            resultTitle = "Mild Symptoms Detected";
+            resultMessage =
+                "Your symptoms appear to be mild. Home care, rest, and hydration are usually sufficient. Monitor your condition.";
+            resultClass = "text-success";
+        }
+        else if (severity === "Moderate") {
+            resultTitle = "Moderate Symptoms Detected";
+            resultMessage =
+                "Your symptoms appear to be moderate. Please monitor your condition closely. Consult a doctor if symptoms persist or worsen.";
+            resultClass = "text-warning";
+        }
+        else if (severity === "Severe") {
+            resultTitle = "Severe Symptoms Detected";
+            resultMessage =
+                "Your symptoms appear to be severe. Medical attention is recommended. Please consult a hospital immediately.";
+            resultClass = "text-danger";
+        }
+
+        resultBox.classList.remove("d-none");
+        resultBox.innerHTML = `
+            <h6 class="fw-semibold mb-2 ${resultClass}">${resultTitle}</h6>
+            <p class="mb-2">${resultMessage}</p>
+            ${
+                department
+                ? `<p class="mb-3"><strong>Recommended Department:</strong> ${department}</p>`
+                : ""
+            }
+            ${
+                severity !== "Mild"
+                ? `<a href="/hospitals/" class="btn btn-outline-primary btn-sm">
+                        Find Nearby Hospitals
+                   </a>`
+                : ""
+            }
+        `;
+
+        resultBox.scrollIntoView({ behavior: "smooth" });
+    });
+});
+</script>
+
+
+{% endblock %}

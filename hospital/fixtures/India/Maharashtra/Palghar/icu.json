@@ -1,0 +1,13 @@
+[
+  {
+    "model": "hospital.icustatus",
+    "pk": 115,
+    "fields": {
+      "hospital": 115,
+      "total_icu_beds": 5,
+      "available_icu_beds": 1,
+      "ventilators_available": 5,
+      "last_updated": "2025-12-01T21:26:55.521563"
+    }
+  }
+]

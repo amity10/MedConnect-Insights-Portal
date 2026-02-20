@@ -1,0 +1,21 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 121,
+    "fields": {
+      "name": "Heritage Medical Center",
+      "registration_number": "a1866cb9-90f9-4d98-a61c-5239e28ae71f",
+      "address": "H.No. 613 Station Road, Old Bus Stand, Washim - 444501",
+      "city": "Washim",
+      "state": "Maharashtra",
+      "pincode": 444501,
+      "phone": "+917456340875",
+      "email": "ijayabalasubramanian@dasgupta.com",
+      "latitude": 20.327276,
+      "longitude": 77.686195,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.538559",
+      "updated_at": "2025-12-01T21:26:55.538559"
+    }
+  }
+]

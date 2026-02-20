@@ -1,0 +1,97 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 62,
+    "fields": {
+      "name": "Prime Medical Center",
+      "registration_number": "dfb79c70-24e3-439c-8b66-dd5118585785",
+      "address": "H.No. 56 Main Road, Waluj, Aurangabad - 431133",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "pincode": 431133,
+      "phone": "+915339740815",
+      "email": "bsibal@khalsa.com",
+      "latitude": 19.923719,
+      "longitude": 75.45942,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.402644",
+      "updated_at": "2025-12-01T21:26:55.402644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 63,
+    "fields": {
+      "name": "Guardian Clinic",
+      "registration_number": "9d6b3a80-9214-439d-b964-944e5748f744",
+      "address": "H.No. 35 Market Road, Camp, Aurangabad - 431003",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "pincode": 431003,
+      "phone": "01107876216",
+      "email": "niyer@sachar-kapur.com",
+      "latitude": 19.806489,
+      "longitude": 75.358097,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.403645",
+      "updated_at": "2025-12-01T21:26:55.403645"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 64,
+    "fields": {
+      "name": "Faith Medical Center",
+      "registration_number": "602d05f0-bcae-416c-982a-07aad0a83238",
+      "address": "913 College Road, Garkheda, Aurangabad - 431001",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "pincode": 431001,
+      "phone": "7445740355",
+      "email": "benishaan@mammen-dave.com",
+      "latitude": 19.909346,
+      "longitude": 75.369795,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.403645",
+      "updated_at": "2025-12-01T21:26:55.403645"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 65,
+    "fields": {
+      "name": "Fortune Medical Center",
+      "registration_number": "455fc47e-1518-4d97-937e-742c40ae7d93",
+      "address": "25 Market Road, Garkheda, Aurangabad - 431003",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "pincode": 431003,
+      "phone": "7356284393",
+      "email": "borradeepa@khosla-gola.info",
+      "latitude": 19.868529,
+      "longitude": 75.231492,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.404642",
+      "updated_at": "2025-12-01T21:26:55.404642"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 66,
+    "fields": {
+      "name": "Prime Multispeciality Hospital",
+      "registration_number": "f2762f74-2385-44ba-970f-1a0f330499bf",
+      "address": "H.No. 204 College Road, Garkheda, Aurangabad - 431003",
+      "city": "Aurangabad",
+      "state": "Maharashtra",
+      "pincode": 431003,
+      "phone": "8769396992",
+      "email": "indira39@sundaram.com",
+      "latitude": 19.859924,
+      "longitude": 75.214792,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.404642",
+      "updated_at": "2025-12-01T21:26:55.404642"
+    }
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 154,
+    "fields": {
+      "name": "Royal Hospital",
+      "registration_number": "31d95b4a-050e-4f53-8e20-050fe481db6a",
+      "address": "943 Hospital Road, Vaishali Nagar, Jaipur - 302001",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302001,
+      "phone": "8144270936",
+      "email": "zaid38@khurana-jhaveri.com",
+      "latitude": 26.929934,
+      "longitude": 75.811363,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.879385",
+      "updated_at": "2025-12-01T21:47:14.879385"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 155,
+    "fields": {
+      "name": "Royal Clinic",
+      "registration_number": "4f6b59cc-4011-41c2-80da-8fbe3aba7595",
+      "address": "11/522 Station Road, C Scheme, Jaipur - 302021",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302021,
+      "phone": "3660363277",
+      "email": "ydasgupta@narayan.com",
+      "latitude": 26.921688,
+      "longitude": 75.731975,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.880384",
+      "updated_at": "2025-12-01T21:47:14.880384"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 156,
+    "fields": {
+      "name": "Rajput Hospital",
+      "registration_number": "33e3f3e4-8411-490f-ae38-901772392758",
+      "address": "H.No. 509 College Road, Malviya Nagar, Jaipur - 302021",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302021,
+      "phone": "03152219465",
+      "email": "tripti94@narang.com",
+      "latitude": 26.894716,
+      "longitude": 75.858849,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.880384",
+      "updated_at": "2025-12-01T21:47:14.880384"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 157,
+    "fields": {
+      "name": "Rajput Hospital",
+      "registration_number": "fb8094d9-2b9e-4314-8b38-952054c82fa7",
+      "address": "H.No. 90 College Road, Vaishali Nagar, Jaipur - 302001",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302001,
+      "phone": "2728080259",
+      "email": "mayadani@kannan.com",
+      "latitude": 26.854234,
+      "longitude": 75.795159,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.881381",
+      "updated_at": "2025-12-01T21:47:14.881381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 158,
+    "fields": {
+      "name": "Aravali Hospital",
+      "registration_number": "9db45411-ca18-4d88-b509-2201de87e81d",
+      "address": "52/782 Market Road, C Scheme, Jaipur - 302001",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302001,
+      "phone": "01861725648",
+      "email": "georgebajwa@thaman.com",
+      "latitude": 26.945819,
+      "longitude": 75.753976,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.881381",
+      "updated_at": "2025-12-01T21:47:14.881381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 159,
+    "fields": {
+      "name": "Rajput Clinic",
+      "registration_number": "e8668b1e-accf-4a82-93de-badc523a0063",
+      "address": "74/26 Hospital Road, C Scheme, Jaipur - 302001",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302001,
+      "phone": "9834156376",
+      "email": "fwagle@jani-mitra.com",
+      "latitude": 26.952813,
+      "longitude": 75.807405,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.881381",
+      "updated_at": "2025-12-01T21:47:14.881381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 160,
+    "fields": {
+      "name": "Royal Clinic",
+      "registration_number": "015ee03b-e61c-460c-972e-68431a80388e",
+      "address": "32/345 Temple Road, Vaishali Nagar, Jaipur - 302017",
+      "city": "Jaipur",
+      "state": "Rajasthan",
+      "pincode": 302017,
+      "phone": "+918567354235",
+      "email": "vravi@raj-chad.com",
+      "latitude": 26.838284,
+      "longitude": 75.722246,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.882380",
+      "updated_at": "2025-12-01T21:47:14.882380"
+    }
+  }
+]

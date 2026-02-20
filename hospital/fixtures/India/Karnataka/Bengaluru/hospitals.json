@@ -1,0 +1,249 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 63,
+    "fields": {
+      "name": "Namma Hospital",
+      "registration_number": "c9f62f3b-36f5-414b-9eaf-7d37580915ca",
+      "address": "H.No. 695 MG Road, HSR Layout, Bengaluru - 560066",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560066,
+      "phone": "07280853972",
+      "email": "vnarasimhan@prabhu-chana.info",
+      "latitude": 12.940059,
+      "longitude": 77.631904,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.719234",
+      "updated_at": "2025-12-01T21:47:14.719234"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 64,
+    "fields": {
+      "name": "Vijaya Hospital",
+      "registration_number": "5bc0f497-7860-450a-9d77-a762d518e788",
+      "address": "73 Bannerghatta Road, Whitefield, Bengaluru - 560102",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560102,
+      "phone": "5045960207",
+      "email": "hritik70@mammen-narula.com",
+      "latitude": 13.000927,
+      "longitude": 77.690873,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.720235",
+      "updated_at": "2025-12-01T21:47:14.720235"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 65,
+    "fields": {
+      "name": "Namma Medical Center",
+      "registration_number": "82731a04-ddec-4348-97c1-f8a56137b6d1",
+      "address": "613 Whitefield Road, Whitefield, Bengaluru - 560102",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560102,
+      "phone": "+918913998765",
+      "email": "maanasbhagat@tak.org",
+      "latitude": 13.047945,
+      "longitude": 77.612234,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.721260",
+      "updated_at": "2025-12-01T21:47:14.721260"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 66,
+    "fields": {
+      "name": "Deccan Care",
+      "registration_number": "feb3a490-4171-4bb8-ad57-4e3e7f4b1e07",
+      "address": "H.No. 51 MG Road, HSR Layout, Bengaluru - 560038",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560038,
+      "phone": "+916833412132",
+      "email": "krishnapatel@sachdeva-bera.info",
+      "latitude": 12.944429,
+      "longitude": 77.620607,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.721260",
+      "updated_at": "2025-12-01T21:47:14.721260"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 67,
+    "fields": {
+      "name": "Vijaya Hospital",
+      "registration_number": "d29f0ced-d3c3-4c68-b79b-eb2b0ac49d72",
+      "address": "963 Koramangala Road, MG Road, Bengaluru - 560038",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560038,
+      "phone": "+911185050693",
+      "email": "dattabina@gala.com",
+      "latitude": 12.970542,
+      "longitude": 77.6311,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.722245",
+      "updated_at": "2025-12-01T21:47:14.722245"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 68,
+    "fields": {
+      "name": "Vijaya Medical Center",
+      "registration_number": "951cf731-f131-45fe-bf05-524c25f5c80a",
+      "address": "24/88 Koramangala Road, Whitefield, Bengaluru - 560001",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560001,
+      "phone": "1655878693",
+      "email": "hsekhon@dua-modi.biz",
+      "latitude": 12.97061,
+      "longitude": 77.684583,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.722245",
+      "updated_at": "2025-12-01T21:47:14.722245"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 69,
+    "fields": {
+      "name": "Vijaya Medical Center",
+      "registration_number": "e71e4758-3804-44ba-a49b-b308c8754df1",
+      "address": "052 Old Airport Road, Indiranagar, Bengaluru - 560066",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560066,
+      "phone": "+910159949477",
+      "email": "llall@raja.com",
+      "latitude": 12.928234,
+      "longitude": 77.686617,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.723230",
+      "updated_at": "2025-12-01T21:47:14.723230"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 70,
+    "fields": {
+      "name": "Namma Care",
+      "registration_number": "443c75ab-896e-47ea-96d6-33a983e529e8",
+      "address": "776 Bannerghatta Road, Indiranagar, Bengaluru - 560001",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560001,
+      "phone": "06784807206",
+      "email": "gangulyteerth@varkey-ravi.com",
+      "latitude": 12.851473,
+      "longitude": 77.619053,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.724233",
+      "updated_at": "2025-12-01T21:47:14.724233"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 71,
+    "fields": {
+      "name": "Deccan Medical Center",
+      "registration_number": "55730593-6f9c-4555-8a5d-6ad6bcbd7a66",
+      "address": "12/52 MG Road, Whitefield, Bengaluru - 560102",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560102,
+      "phone": "06791875246",
+      "email": "narulapratyush@prasad-mukhopadhyay.biz",
+      "latitude": 12.911839,
+      "longitude": 77.673091,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.724233",
+      "updated_at": "2025-12-01T21:47:14.724233"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 72,
+    "fields": {
+      "name": "Deccan Hospital",
+      "registration_number": "b05a0f2d-e4a8-4736-b1db-1b815da42549",
+      "address": "834 Koramangala Road, MG Road, Bengaluru - 560102",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560102,
+      "phone": "06563525339",
+      "email": "rprabhakar@barad.com",
+      "latitude": 12.996082,
+      "longitude": 77.563085,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.725236",
+      "updated_at": "2025-12-01T21:47:14.725236"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 73,
+    "fields": {
+      "name": "Namma Medical Center",
+      "registration_number": "6ac67cf3-2396-4b63-902d-4092552a010b",
+      "address": "41 MG Road, Koramangala, Bengaluru - 560102",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560102,
+      "phone": "+915902845752",
+      "email": "rajatriveni@vasa-chana.net",
+      "latitude": 12.887776,
+      "longitude": 77.614294,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.726233",
+      "updated_at": "2025-12-01T21:47:14.726233"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 74,
+    "fields": {
+      "name": "Silicon Hospital",
+      "registration_number": "e0dfde2a-8d42-41bd-b1aa-467eefd00a4f",
+      "address": "54 MG Road, HSR Layout, Bengaluru - 560066",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560066,
+      "phone": "8519404535",
+      "email": "shankarpanini@bhattacharyya.com",
+      "latitude": 12.853119,
+      "longitude": 77.67466,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.726233",
+      "updated_at": "2025-12-01T21:47:14.726233"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 75,
+    "fields": {
+      "name": "Deccan Hospital",
+      "registration_number": "bed53131-b8a6-4cb4-ac7b-030eded65a4f",
+      "address": "66 MG Road, Indiranagar, Bengaluru - 560001",
+      "city": "Bengaluru",
+      "state": "Karnataka",
+      "pincode": 560001,
+      "phone": "08639813504",
+      "email": "ojasvi03@mann-chakraborty.info",
+      "latitude": 12.887884,
+      "longitude": 77.619466,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.727232",
+      "updated_at": "2025-12-01T21:47:14.727232"
+    }
+  }
+]

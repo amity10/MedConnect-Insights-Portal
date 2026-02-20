@@ -1,0 +1,311 @@
+{% extends "base.html" %}
+{% block title %}My Dashboard | MedConnect{% endblock %}
+
+{% block content %}
+
+<!-- ================= HEADER ================= -->
+<div class="mb-4">
+    <h3 class="fw-bold mb-1">
+        Welcome, {{ request.user.username }} 👋
+    </h3>
+    <p class="text-muted">
+        Here’s a snapshot of your health activity and records
+    </p>
+</div>
+
+<!-- ================= QUICK ACTIONS ================= -->
+<div class="row g-4 mb-4">
+
+    <div class="col-md-3">
+        <div class="card-ui text-center h-100 quick-card">
+            <i class="bi bi-heart-pulse fs-2 text-success mb-2"></i>
+            <h6 class="fw-semibold">New Assessment</h6>
+            <p class="text-muted small">Check symptoms & get guidance</p>
+            <a href="/health/check/" class="btn btn-sm btn-success">Start</a>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card-ui text-center h-100 quick-card">
+            <i class="bi bi-hospital fs-2 text-primary mb-2"></i>
+            <h6 class="fw-semibold">Find Hospitals</h6>
+            <p class="text-muted small">Search nearby facilities</p>
+            <a href="/hospitals/" class="btn btn-sm btn-outline-primary">Search</a>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card-ui text-center h-100 quick-card">
+            <i class="bi bi-clipboard-data fs-2 text-warning mb-2"></i>
+            <h6 class="fw-semibold">Medical History</h6>
+            <p class="text-muted small">View past assessments</p>
+            <a href="/health/history/" class="btn btn-sm btn-outline-warning">View</a>
+        </div>
+    </div>
+
+    <div class="col-md-3">
+        <div class="card-ui text-center h-100 quick-card">
+            <i class="bi bi-file-earmark-arrow-down fs-2 text-secondary mb-2"></i>
+            <h6 class="fw-semibold">My Visits</h6>
+            <p class="text-muted small">  View your scheduled hospital visits</p>
+            <a href="/my-visits/" class="btn btn-sm btn-outline-info"> View Visits</a>
+        </div>
+    </div>
+
+</div>
+
+<!-- ================= HEALTH SUMMARY ================= -->
+<div class="row g-4 mb-4">
+
+    <div class="col-md-4">
+        <div class="card-ui stat-card">
+            <div class="text-muted small">Total Assessments</div>
+            <h2 class="fw-bold">—</h2>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card-ui stat-card">
+            <div class="text-muted small">Last Condition</div>
+            <h5 class="fw-semibold text-warning">—</h5>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card-ui stat-card">
+            <div class="text-muted small">Last Department</div>
+            <h5 class="fw-semibold">—</h5>
+        </div>
+    </div>
+
+</div>
+
+<!-- ================= RECENT ASSESSMENTS ================= -->
+<div class="card-ui mb-4 fade-section">
+    <h6 class="fw-semibold mb-3">Recent Assessments</h6>
+    <table class="table table-sm align-middle">
+        <thead class="text-muted small">
+            <tr>
+                <th>Date</th>
+                <th>Condition</th>
+                <th>Department</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<!-- ================= RECENT VISITS ================= -->
+<div class="card-ui fade-section">
+    <h6 class="fw-semibold mb-3">Recent Hospital Visits</h6>
+    <table class="table table-sm align-middle">
+        <thead class="text-muted small">
+            <tr>
+                <th>Date</th>
+                <th>Hospital</th>
+                <th>Doctor</th>
+                <th>Status</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+</div>
+
+<!-- ================= ANALYTICS DASHBOARD ================= -->
+
+<!-- ROW 1 -->
+<div class="row g-4 mt-5 fade-section">
+
+    <div class="col-md-6">
+        <div class="card-ui chart-card">
+            <h6 class="fw-semibold mb-3">Assessments Over Time</h6>
+            <canvas id="assessmentLineChart" height="220"></canvas>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card-ui chart-card">
+            <h6 class="fw-semibold mb-3">Visit Status Distribution</h6>
+            <canvas id="visitStatusDoughnut" height="220"></canvas>
+        </div>
+    </div>
+
+</div>
+
+<!-- ROW 2 -->
+<div class="row g-4 mt-4 fade-section">
+
+    <div class="col-md-4">
+        <div class="card-ui">
+            <h6 class="fw-semibold mb-3">Condition Frequency</h6>
+            <canvas id="conditionBarChart" height="220"></canvas>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card-ui">
+            <h6 class="fw-semibold mb-3">Department Distribution</h6>
+            <canvas id="departmentPieChart" height="220"></canvas>
+        </div>
+    </div>
+
+    <div class="col-md-4">
+        <div class="card-ui">
+            <h6 class="fw-semibold mb-3">User Health Activity Radar</h6>
+            <canvas id="activityRadarChart" height="220"></canvas>
+        </div>
+    </div>
+
+</div>
+
+<!-- ROW 3 -->
+<div class="row g-4 mt-4 fade-section">
+
+    <div class="col-md-12">
+        <div class="card-ui">
+            <h6 class="fw-semibold mb-3">Visits Timeline</h6>
+            <canvas id="visitTimelineChart" height="100"></canvas>
+        </div>
+    </div>
+
+</div>
+
+<style>
+/* ================= POLISH STYLES ================= */
+
+.quick-card {
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+.quick-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+}
+
+.stat-card {
+    transition: background .3s ease;
+}
+.stat-card:hover {
+    background: #f8fafc;
+}
+
+.fade-section {
+    animation: fadeUp .6s ease forwards;
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(12px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.chart-card {
+    height: 320px;
+    display: flex;
+    flex-direction: column;
+}
+
+.chart-card canvas {
+    flex: 1 !important;
+    max-height: 240px !important;
+}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", async () => {
+
+    const res = await fetch("/dashboard/api/summary/");
+    const data = await res.json();
+    if (!data.ok) return;
+
+    const formatDate = d => d ? new Date(d).toLocaleDateString("en-IN") : "-";
+
+    /* ================= SUMMARY ================= */
+    document.querySelectorAll(".card-ui h2")[0].innerText = data.total_assessments ?? "0";
+    document.querySelectorAll(".card-ui h5")[0].innerText = data.last_condition ?? "—";
+    document.querySelectorAll(".card-ui h5")[1].innerText = data.last_department ?? "—";
+
+    /* ================= TABLES ================= */
+    const [assessTable, visitTable] = document.querySelectorAll("table tbody");
+
+    assessTable.innerHTML = "";
+    visitTable.innerHTML = "";
+
+    if (!data.recent_assessments.length) {
+        assessTable.innerHTML = `<tr><td colspan="4" class="text-center text-muted">No assessments yet</td></tr>`;
+    } else {
+        data.recent_assessments.forEach(a => {
+            assessTable.innerHTML += `
+                <tr>
+                    <td>${formatDate(a.date)}</td>
+                    <td>${a.condition || "-"}</td>
+                    <td>${a.department || "-"}</td>
+                    <td></td>
+                </tr>`;
+        });
+    }
+
+    if (!data.recent_visits.length) {
+        visitTable.innerHTML = `<tr><td colspan="4" class="text-center text-muted">No visits recorded</td></tr>`;
+    } else {
+        data.recent_visits.forEach(v => {
+            visitTable.innerHTML += `
+                <tr>
+                    <td>${formatDate(v.date)}</td>
+                    <td>${v.hospital_name || "-"}</td>
+                    <td>${v.doctor_name || "-"}</td>
+                    <td>${v.visit_status}</td>
+                </tr>`;
+        });
+    }
+
+    /* ================= CHARTS (UNCHANGED LOGIC) ================= */
+    const group = (arr, key) => arr.reduce((o,i)=>{ if(i[key]) o[i[key]]=(o[i[key]]||0)+1; return o; },{});
+
+    const assessments = data.recent_assessments || [];
+    const visits = data.recent_visits || [];
+
+    new Chart(assessmentLineChart, {
+        type:"line",
+        data:{ labels:assessments.map(a=>formatDate(a.date)),
+               datasets:[{data:assessments.map((_,i)=>i+1),borderColor:"#0d6efd",tension:.4}] }
+    });
+
+    new Chart(visitStatusDoughnut, {
+        type:"doughnut",
+        data:{ labels:Object.keys(group(visits,"visit_status")),
+               datasets:[{data:Object.values(group(visits,"visit_status")),
+               backgroundColor:["#0d6efd","#198754","#dc3545","#6c757d"]}] }
+    });
+
+    new Chart(conditionBarChart, {
+        type:"bar",
+        data:{ labels:Object.keys(group(assessments,"condition")),
+               datasets:[{data:Object.values(group(assessments,"condition")),backgroundColor:"#198754"}] }
+    });
+
+    new Chart(departmentPieChart, {
+        type:"pie",
+        data:{ labels:Object.keys(group(assessments,"department")),
+               datasets:[{data:Object.values(group(assessments,"department")),
+               backgroundColor:["#0d6efd","#ffc107","#198754","#dc3545"]}] }
+    });
+
+    new Chart(activityRadarChart, {
+        type:"radar",
+        data:{ labels:["Assessments","Visits","Conditions","Departments"],
+               datasets:[{data:[assessments.length,visits.length,
+               Object.keys(group(assessments,"condition")).length,
+               Object.keys(group(assessments,"department")).length],
+               backgroundColor:"rgba(13,110,253,.2)",borderColor:"#0d6efd"}] }
+    });
+
+    new Chart(visitTimelineChart, {
+        type:"line",
+        data:{ labels:visits.map(v=>formatDate(v.date)),
+               datasets:[{data:visits.map((_,i)=>i+1),borderColor:"#dc3545",tension:.4}] }
+    });
+
+});
+</script>
+
+{% endblock %}

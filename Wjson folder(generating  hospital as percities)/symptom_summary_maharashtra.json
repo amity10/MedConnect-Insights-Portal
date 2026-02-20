@@ -1,0 +1,759 @@
+{
+  "chest pain": {
+    "dept": "Cardiology",
+    "severity": "emergency",
+    "keywords_count": 4500,
+    "sample_keywords": [
+      "angina",
+      "bilateral angina",
+      "bilateral chest pain",
+      "bilateral from my angina",
+      "bilateral from my chest pain",
+      "bilateral from my heart pain",
+      "bilateral from my pressure chest",
+      "bilateral from my tight chest"
+    ],
+    "red_flags": [
+      "radiating to arm",
+      "sweating",
+      "jaw pain",
+      "faint"
+    ]
+  },
+  "palpitations": {
+    "dept": "Cardiology",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral fast heartbeat",
+      "bilateral from my fast heartbeat",
+      "bilateral from my heart racing",
+      "bilateral from my palpitations",
+      "bilateral heart racing",
+      "bilateral in my fast heartbeat",
+      "bilateral in my heart racing",
+      "bilateral in my palpitations"
+    ],
+    "red_flags": [
+      "fainting",
+      "breathless"
+    ]
+  },
+  "shortness of breath": {
+    "dept": "Pulmonology",
+    "severity": "emergency",
+    "keywords_count": 3602,
+    "sample_keywords": [
+      "bilateral breathlessness",
+      "bilateral can't breathe",
+      "bilateral difficulty breathing",
+      "bilateral from my breathlessness",
+      "bilateral from my can't breathe",
+      "bilateral from my difficulty breathing",
+      "bilateral from my shortness of breath",
+      "bilateral in my breathlessness"
+    ],
+    "red_flags": [
+      "blue lips",
+      "severe difficulty"
+    ]
+  },
+  "cough": {
+    "dept": "General Medicine",
+    "severity": "normal",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral cough",
+      "bilateral dry cough",
+      "bilateral from my cough",
+      "bilateral from my dry cough",
+      "bilateral from my wet cough",
+      "bilateral in my cough",
+      "bilateral in my dry cough",
+      "bilateral in my wet cough"
+    ],
+    "red_flags": [
+      "blood in sputum",
+      "fever"
+    ]
+  },
+  "persistent cough": {
+    "dept": "Pulmonology",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral chronic cough",
+      "bilateral cough weeks",
+      "bilateral from my chronic cough",
+      "bilateral from my cough weeks",
+      "bilateral from my persistent cough",
+      "bilateral in my chronic cough",
+      "bilateral in my cough weeks",
+      "bilateral in my persistent cough"
+    ],
+    "red_flags": [
+      "weight loss"
+    ]
+  },
+  "headache": {
+    "dept": "Neurology",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral from my head pain",
+      "bilateral from my headache",
+      "bilateral from my migraine",
+      "bilateral head pain",
+      "bilateral headache",
+      "bilateral in my head pain",
+      "bilateral in my headache",
+      "bilateral in my migraine"
+    ],
+    "red_flags": [
+      "vision loss",
+      "slurred speech"
+    ]
+  },
+  "dizziness": {
+    "dept": "Neurology",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral dizziness",
+      "bilateral dizzy",
+      "bilateral from my dizziness",
+      "bilateral from my dizzy",
+      "bilateral from my lightheaded",
+      "bilateral in my dizziness",
+      "bilateral in my dizzy",
+      "bilateral in my lightheaded"
+    ],
+    "red_flags": [
+      "fainting"
+    ]
+  },
+  "seizure": {
+    "dept": "Neurology",
+    "severity": "emergency",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral convulsion",
+      "bilateral fit",
+      "bilateral from my convulsion",
+      "bilateral from my fit",
+      "bilateral from my seizure",
+      "bilateral in my convulsion",
+      "bilateral in my fit",
+      "bilateral in my seizure"
+    ],
+    "red_flags": [
+      "not waking up",
+      "prolonged fit"
+    ]
+  },
+  "abdominal pain": {
+    "dept": "Gastroenterology",
+    "severity": "moderate",
+    "keywords_count": 3601,
+    "sample_keywords": [
+      "abdominal pain",
+      "abdomen pain",
+      "belly pain",
+      "bilateral abdomen pain",
+      "bilateral belly pain",
+      "bilateral from my abdomen pain",
+      "bilateral from my belly pain",
+      "bilateral from my stomach pain"
+    ],
+    "red_flags": [
+      "bloody vomit",
+      "rigid abdomen",
+      "sudden severe pain"
+    ]
+  },
+  "vomiting": {
+    "dept": "Gastroenterology",
+    "severity": "moderate",
+    "keywords_count": 2701,
+    "sample_keywords": [
+      "vomiting",
+      "bilateral from my nausea",
+      "bilateral from my throwing up",
+      "bilateral from my vomit",
+      "bilateral in my nausea",
+      "bilateral in my throwing up",
+      "bilateral in my vomit",
+      "bilateral mild from my nausea"
+    ],
+    "red_flags": [
+      "blood in vomit"
+    ]
+  },
+  "diarrhoea": {
+    "dept": "General Medicine",
+    "severity": "moderate",
+    "keywords_count": 2701,
+    "sample_keywords": [
+      "diarrhoea",
+      "bilateral diarrhea",
+      "bilateral from my diarrhea",
+      "bilateral from my loose stool",
+      "bilateral from my watery stool",
+      "bilateral in my diarrhea",
+      "bilateral in my loose stool",
+      "bilateral in my watery stool"
+    ],
+    "red_flags": [
+      "dehydration",
+      "blood stool"
+    ]
+  },
+  "sore throat": {
+    "dept": "ENT",
+    "severity": "normal",
+    "keywords_count": 1800,
+    "sample_keywords": [
+      "bilateral from my sore throat",
+      "bilateral from my throat pain",
+      "bilateral in my sore throat",
+      "bilateral in my throat pain",
+      "bilateral mild from my sore throat",
+      "bilateral mild from my throat pain",
+      "bilateral mild in my sore throat",
+      "bilateral mild in my throat pain"
+    ],
+    "red_flags": [
+      "cannot swallow"
+    ]
+  },
+  "ear pain": {
+    "dept": "ENT",
+    "severity": "normal",
+    "keywords_count": 1800,
+    "sample_keywords": [
+      "bilateral ear pain",
+      "bilateral earache",
+      "bilateral from my ear pain",
+      "bilateral from my earache",
+      "bilateral in my ear pain",
+      "bilateral in my earache",
+      "bilateral mild ear pain",
+      "bilateral mild earache"
+    ],
+    "red_flags": [
+      "sudden hearing loss"
+    ]
+  },
+  "nosebleed": {
+    "dept": "ENT",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral epistaxis",
+      "bilateral from my epistaxis",
+      "bilateral from my nose bleed",
+      "bilateral from my nosebleed",
+      "bilateral in my epistaxis",
+      "bilateral in my nose bleed",
+      "bilateral in my nosebleed",
+      "bilateral mild epistaxis"
+    ],
+    "red_flags": [
+      "cannot stop bleeding",
+      "heavy bleeding"
+    ]
+  },
+  "blurred vision": {
+    "dept": "Ophthalmology",
+    "severity": "moderate",
+    "keywords_count": 3600,
+    "sample_keywords": [
+      "bilateral blurred vision",
+      "bilateral blurry vision",
+      "bilateral cannot see clearly",
+      "bilateral from my blurred vision",
+      "bilateral from my blurry vision",
+      "bilateral from my cannot see clearly",
+      "bilateral from my vision blurry",
+      "bilateral in my blurred vision"
+    ],
+    "red_flags": [
+      "sudden vision loss",
+      "loss of vision"
+    ]
+  },
+  "eye pain": {
+    "dept": "Ophthalmology",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral eye pain",
+      "bilateral from my eye pain",
+      "bilateral from my pain in eye",
+      "bilateral from my red painful eye",
+      "bilateral in my eye pain",
+      "bilateral in my pain in eye",
+      "bilateral in my red painful eye",
+      "bilateral mild eye pain"
+    ],
+    "red_flags": [
+      "vision loss",
+      "severe trauma to eye"
+    ]
+  },
+  "rash": {
+    "dept": "Dermatology",
+    "severity": "normal",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral from my itchy rash",
+      "bilateral from my rash",
+      "bilateral from my skin rash",
+      "bilateral in my itchy rash",
+      "bilateral in my rash",
+      "bilateral in my skin rash",
+      "bilateral itchy rash",
+      "bilateral mild from my itchy rash"
+    ],
+    "red_flags": [
+      "spreading fast",
+      "rash with breathing difficulty"
+    ]
+  },
+  "skin infection": {
+    "dept": "General Medicine",
+    "severity": "moderate",
+    "keywords_count": 4501,
+    "sample_keywords": [
+      "skin infection",
+      "abscess",
+      "bilateral abscess",
+      "bilateral boil",
+      "bilateral cellulitis",
+      "bilateral from my abscess",
+      "bilateral from my boil",
+      "bilateral from my cellulitis"
+    ],
+    "red_flags": [
+      "spreading redness",
+      "fever with infection"
+    ]
+  },
+  "back pain": {
+    "dept": "Orthopedics",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "back pain",
+      "bilateral back pain",
+      "bilateral from my back pain",
+      "bilateral from my lower back pain",
+      "bilateral from my lumbar pain",
+      "bilateral in my back pain",
+      "bilateral in my lower back pain",
+      "bilateral in my lumbar pain"
+    ],
+    "red_flags": [
+      "weakness in legs",
+      "loss of bladder control"
+    ]
+  },
+  "fracture": {
+    "dept": "Orthopedics",
+    "severity": "emergency",
+    "keywords_count": 3600,
+    "sample_keywords": [
+      "bilateral broken arm",
+      "bilateral broken bone",
+      "bilateral broken leg",
+      "bilateral fracture",
+      "bilateral from my broken arm",
+      "bilateral from my broken bone",
+      "bilateral from my broken leg",
+      "bilateral from my fracture"
+    ],
+    "red_flags": [
+      "exposed bone",
+      "severe bleeding"
+    ]
+  },
+  "vaginal bleeding": {
+    "dept": "Gynecology",
+    "severity": "emergency",
+    "keywords_count": 4500,
+    "sample_keywords": [
+      "bilateral bleeding after sex",
+      "bilateral bleeding between periods",
+      "bilateral bleeding during pregnancy",
+      "bilateral bleeding while pregnant",
+      "bilateral from my bleeding after sex",
+      "bilateral from my bleeding between periods",
+      "bilateral from my bleeding during pregnancy",
+      "bilateral from my bleeding while pregnant"
+    ],
+    "red_flags": [
+      "heavy bleeding",
+      "syncope",
+      "abdominal pain in pregnancy"
+    ]
+  },
+  "pelvic pain": {
+    "dept": "Gynecology",
+    "severity": "moderate",
+    "keywords_count": 4500,
+    "sample_keywords": [
+      "bilateral from my lower abdominal pain woman",
+      "bilateral from my ovarian pain",
+      "bilateral from my ovary pain",
+      "bilateral from my pelvic cramps",
+      "bilateral from my pelvic pain",
+      "bilateral in my lower abdominal pain woman",
+      "bilateral in my ovarian pain",
+      "bilateral in my ovary pain"
+    ],
+    "red_flags": [
+      "shock",
+      "very high fever",
+      "severe bleeding"
+    ]
+  },
+  "irregular periods": {
+    "dept": "Gynecology",
+    "severity": "mild",
+    "keywords_count": 4500,
+    "sample_keywords": [
+      "bilateral from my irregular periods",
+      "bilateral from my menstrual irregularity",
+      "bilateral from my missed period",
+      "bilateral from my periods irregular",
+      "bilateral from my spotting",
+      "bilateral in my irregular periods",
+      "bilateral in my menstrual irregularity",
+      "bilateral in my missed period"
+    ],
+    "red_flags": [
+      "very heavy bleeding",
+      "severe pelvic pain"
+    ]
+  },
+  "reduced fetal movement": {
+    "dept": "Gynecology",
+    "severity": "emergency",
+    "keywords_count": 3600,
+    "sample_keywords": [
+      "baby not moving",
+      "bilateral baby not moving",
+      "bilateral from my baby not moving",
+      "bilateral from my less baby movement",
+      "bilateral from my reduced baby movement",
+      "bilateral from my reduced fetal movement",
+      "bilateral in my baby not moving",
+      "bilateral in my less baby movement"
+    ],
+    "red_flags": [
+      "no fetal movement",
+      "no kicks"
+    ]
+  },
+  "child fever": {
+    "dept": "Pediatrics",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "baby fever",
+      "bilateral baby fever",
+      "bilateral child fever",
+      "bilateral fever in child",
+      "bilateral from my baby fever",
+      "bilateral from my child fever",
+      "bilateral from my fever in child",
+      "bilateral in my baby fever"
+    ],
+    "red_flags": [
+      "febrile seizure",
+      "not feeding"
+    ]
+  },
+  "poor feeding": {
+    "dept": "Pediatrics",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "baby not feeding",
+      "bilateral baby not feeding",
+      "bilateral from my baby not feeding",
+      "bilateral from my not feeding",
+      "bilateral from my poor feeding",
+      "bilateral in my baby not feeding",
+      "bilateral in my not feeding",
+      "bilateral in my poor feeding"
+    ],
+    "red_flags": [
+      "unable to rouse baby",
+      "blue lips"
+    ]
+  },
+  "blood in urine": {
+    "dept": "Nephrology",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral blood in urine",
+      "bilateral from my blood in urine",
+      "bilateral from my hematuria",
+      "bilateral from my red urine",
+      "bilateral hematuria",
+      "bilateral in my blood in urine",
+      "bilateral in my hematuria",
+      "bilateral in my red urine"
+    ],
+    "red_flags": [
+      "severe pain",
+      "decreased urine output"
+    ]
+  },
+  "urinary pain": {
+    "dept": "Urology",
+    "severity": "normal",
+    "keywords_count": 2701,
+    "sample_keywords": [
+      "urinary pain",
+      "bilateral burning urination",
+      "bilateral dysuria",
+      "bilateral from my burning urination",
+      "bilateral from my dysuria",
+      "bilateral from my painful urination",
+      "bilateral in my burning urination",
+      "bilateral in my dysuria"
+    ],
+    "red_flags": [
+      "fever with urinary pain",
+      "unable to pass urine"
+    ]
+  },
+  "anxiety": {
+    "dept": "Psychiatry",
+    "severity": "normal",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "anxiety",
+      "bilateral anxiety",
+      "bilateral from my anxiety",
+      "bilateral from my panic",
+      "bilateral from my panic attack",
+      "bilateral in my anxiety",
+      "bilateral in my panic",
+      "bilateral in my panic attack"
+    ],
+    "red_flags": [
+      "suicidal thoughts",
+      "self harm"
+    ]
+  },
+  "depression": {
+    "dept": "Psychiatry",
+    "severity": "normal",
+    "keywords_count": 2701,
+    "sample_keywords": [
+      "depression",
+      "bilateral depressed",
+      "bilateral from my depressed",
+      "bilateral from my hopeless",
+      "bilateral from my low mood",
+      "bilateral hopeless",
+      "bilateral in my depressed",
+      "bilateral in my hopeless"
+    ],
+    "red_flags": [
+      "suicidal ideation"
+    ]
+  },
+  "fever": {
+    "dept": "General Medicine",
+    "severity": "moderate",
+    "keywords_count": 4500,
+    "sample_keywords": [
+      "bilateral febrile",
+      "bilateral fever",
+      "bilateral feverish",
+      "bilateral from my febrile",
+      "bilateral from my fever",
+      "bilateral from my feverish",
+      "bilateral from my high temperature",
+      "bilateral from my temperature"
+    ],
+    "red_flags": [
+      "very high fever",
+      "fever with rash and breathlessness"
+    ]
+  },
+  "cold": {
+    "dept": "ENT",
+    "severity": "normal",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral cold",
+      "bilateral from my cold",
+      "bilateral from my runny nose",
+      "bilateral from my sneezing",
+      "bilateral in my cold",
+      "bilateral in my runny nose",
+      "bilateral in my sneezing",
+      "bilateral mild cold"
+    ],
+    "red_flags": [
+      "high fever",
+      "breathing difficulty"
+    ]
+  },
+  "high blood sugar": {
+    "dept": "General Medicine",
+    "severity": "moderate",
+    "keywords_count": 2701,
+    "sample_keywords": [
+      "high blood sugar",
+      "bilateral blood sugar high",
+      "bilateral from my blood sugar high",
+      "bilateral from my high sugar",
+      "bilateral from my hyperglycemia",
+      "bilateral high sugar",
+      "bilateral hyperglycemia",
+      "bilateral in my blood sugar high"
+    ],
+    "red_flags": [
+      "very high sugar",
+      "loss of consciousness"
+    ]
+  },
+  "low blood sugar": {
+    "dept": "General Medicine",
+    "severity": "emergency",
+    "keywords_count": 2701,
+    "sample_keywords": [
+      "low blood sugar",
+      "bilateral blood sugar low",
+      "bilateral from my blood sugar low",
+      "bilateral from my hypoglycemia",
+      "bilateral from my low sugar",
+      "bilateral hypoglycemia",
+      "bilateral in my blood sugar low",
+      "bilateral in my hypoglycemia"
+    ],
+    "red_flags": [
+      "loss of consciousness",
+      "seizure"
+    ]
+  },
+  "lump or mass": {
+    "dept": "Oncology",
+    "severity": "severe",
+    "keywords_count": 4501,
+    "sample_keywords": [
+      "lump or mass",
+      "bilateral from my growing lump",
+      "bilateral from my lump",
+      "bilateral from my mass",
+      "bilateral from my swelling lump",
+      "bilateral from my tumor",
+      "bilateral growing lump",
+      "bilateral in my growing lump"
+    ],
+    "red_flags": [
+      "rapidly growing lump",
+      "hard painless lump"
+    ]
+  },
+  "fatigue": {
+    "dept": "General Medicine",
+    "severity": "normal",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral exhausted",
+      "bilateral fatigue",
+      "bilateral from my exhausted",
+      "bilateral from my fatigue",
+      "bilateral from my very tired",
+      "bilateral in my exhausted",
+      "bilateral in my fatigue",
+      "bilateral in my very tired"
+    ],
+    "red_flags": [
+      "sudden severe fatigue with chest pain"
+    ]
+  },
+  "weight loss": {
+    "dept": "General Medicine",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral from my lost weight without trying",
+      "bilateral from my rapid weight loss",
+      "bilateral from my weight loss",
+      "bilateral in my lost weight without trying",
+      "bilateral in my rapid weight loss",
+      "bilateral in my weight loss",
+      "bilateral lost weight without trying",
+      "bilateral mild from my lost weight without trying"
+    ],
+    "red_flags": [
+      "rapid weight loss"
+    ]
+  },
+  "leg swelling": {
+    "dept": "General Medicine",
+    "severity": "moderate",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral edema",
+      "bilateral from my edema",
+      "bilateral from my leg swelling",
+      "bilateral from my swollen legs",
+      "bilateral in my edema",
+      "bilateral in my leg swelling",
+      "bilateral in my swollen legs",
+      "bilateral leg swelling"
+    ],
+    "red_flags": [
+      "sudden swelling one leg",
+      "pain in calf"
+    ]
+  },
+  "eye injury": {
+    "dept": "Ophthalmology",
+    "severity": "emergency",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral eye injury",
+      "bilateral eye trauma",
+      "bilateral from my eye injury",
+      "bilateral from my eye trauma",
+      "bilateral from my something in eye",
+      "bilateral in my eye injury",
+      "bilateral in my eye trauma",
+      "bilateral in my something in eye"
+    ],
+    "red_flags": [
+      "loss of vision",
+      "severe pain"
+    ]
+  },
+  "severe bleeding": {
+    "dept": "Emergency",
+    "severity": "emergency",
+    "keywords_count": 2700,
+    "sample_keywords": [
+      "bilateral bleeding heavily",
+      "bilateral from my bleeding heavily",
+      "bilateral from my heavy bleeding",
+      "bilateral from my severe bleeding",
+      "bilateral heavy bleeding",
+      "bilateral in my bleeding heavily",
+      "bilateral in my heavy bleeding",
+      "bilateral in my severe bleeding"
+    ],
+    "red_flags": [
+      "spurting blood",
+      "cannot stop bleeding"
+    ]
+  }
+}

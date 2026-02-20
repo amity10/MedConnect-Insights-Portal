@@ -1,0 +1,40 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 119,
+    "fields": {
+      "name": "Lotus Hospital",
+      "registration_number": "8a39e9b8-1df7-44c9-9795-ca0f3772e315",
+      "address": "33/745 Hospital Road, Market Area, Buldhana - 443102",
+      "city": "Buldhana",
+      "state": "Maharashtra",
+      "pincode": 443102,
+      "phone": "04777338574",
+      "email": "kavyavaidya@nazareth-arora.biz",
+      "latitude": 20.23314,
+      "longitude": 76.436103,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.534561",
+      "updated_at": "2025-12-01T21:26:55.534561"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 120,
+    "fields": {
+      "name": "Sterling Medical Center",
+      "registration_number": "e1222561-2a4c-4d6b-9930-adf0b95b2935",
+      "address": "H.No. 112 Hospital Road, Malkapur Road, Buldhana - 443001",
+      "city": "Buldhana",
+      "state": "Maharashtra",
+      "pincode": 443001,
+      "phone": "+919311420424",
+      "email": "vbora@lata.com",
+      "latitude": 20.353137,
+      "longitude": 76.09711,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.535591",
+      "updated_at": "2025-12-01T21:26:55.535591"
+    }
+  }
+]

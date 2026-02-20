@@ -1,0 +1,40 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 103,
+    "fields": {
+      "name": "Angel Multispeciality Hospital",
+      "registration_number": "a8801399-f522-438a-9cc6-c6c18baa55f9",
+      "address": "41/79 Market Road, Panchayat Road, Gondia - 441601",
+      "city": "Gondia",
+      "state": "Maharashtra",
+      "pincode": 441601,
+      "phone": "+916732001134",
+      "email": "jayaramandhriti@subramaniam.com",
+      "latitude": 20.93324,
+      "longitude": 80.180657,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.491562",
+      "updated_at": "2025-12-01T21:26:55.491562"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 104,
+    "fields": {
+      "name": "Faith Medical Center",
+      "registration_number": "1255c8ce-d6b3-4935-b659-64db81cd9523",
+      "address": "518 College Road, Panchayat Road, Gondia - 441601",
+      "city": "Gondia",
+      "state": "Maharashtra",
+      "pincode": 441601,
+      "phone": "03182511471",
+      "email": "jaggiyatan@dash-kashyap.com",
+      "latitude": 21.143834,
+      "longitude": 80.153209,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.491562",
+      "updated_at": "2025-12-01T21:26:55.491562"
+    }
+  }
+]

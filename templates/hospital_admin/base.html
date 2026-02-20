@@ -1,0 +1,215 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Hospital Admin{% endblock %}</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        body {
+            background-color: #f4f6f9;
+            font-family: 'Inter', sans-serif;
+        }
+
+        /* ================= SIDEBAR ================= */
+        .sidebar {
+            width: 250px;
+            height: 100vh;
+            position: fixed;
+            left: 0;
+            top: 0;
+            background: linear-gradient(180deg, #0b2c3d, #123f52);
+            color: #fff;
+            padding: 20px;
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .sidebar h4 {
+            font-weight: 600;
+            margin-bottom: 25px;
+            white-space: nowrap;
+        }
+
+        .sidebar a {
+            color: #dbe9f1;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            padding: 12px;
+            margin-bottom: 6px;
+            border-radius: 8px;
+            font-size: 15px;
+            transition: 0.2s;
+        }
+
+        .sidebar a i {
+            margin-right: 12px;
+            font-size: 18px;
+            min-width: 22px;
+        }
+
+        .sidebar a:hover,
+        .sidebar a.active {
+            background: rgba(255,255,255,0.15);
+            color: #fff;
+        }
+
+        /* ================= COLLAPSED SIDEBAR ================= */
+        .sidebar.collapsed {
+            width: 80px;
+        }
+
+        .sidebar.collapsed h4,
+        .sidebar.collapsed a span {
+            display: none;
+        }
+
+        .sidebar.collapsed a {
+            justify-content: center;
+        }
+
+        .sidebar.collapsed a i {
+            margin-right: 0;
+        }
+
+        /* ================= TOPBAR ================= */
+        .topbar {
+            height: 65px;
+            background: linear-gradient(180deg, #0b2c3d, #123f52);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0 30px;
+            margin-left: 250px;
+            transition: all 0.3s ease;
+            color: #fff;
+            position: sticky;
+            top: 0;
+            z-index: 999;
+        }
+
+        .topbar .left {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .topbar .toggle-btn {
+            font-size: 26px;
+            cursor: pointer;
+        }
+
+        .topbar .title {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        .topbar .actions i {
+            font-size: 20px;
+            margin-left: 18px;
+            cursor: pointer;
+            color: #dbe9f1;
+        }
+
+        /* ================= COLLAPSED TOPBAR ================= */
+        .topbar.collapsed {
+            margin-left: 80px;
+        }
+
+        /* ================= CONTENT ================= */
+        .content {
+            margin-left: 250px;
+            padding: 30px;
+            transition: all 0.3s ease;
+        }
+
+        .content.collapsed {
+            margin-left: 80px;
+        }
+
+        /* ================= CARD ================= */
+        .card-ui {
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 22px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- ================= SIDEBAR ================= -->
+<div class="sidebar" id="sidebar">
+    <h4>🏥 Hospital Admin</h4>
+
+    <a href="/hospital-panel/profile/">
+      <i class="bi bi-person-circle"></i> Profile
+    </a>
+
+
+    <a href="/hospital-panel/dashboard/" class="active">
+        <i class="bi bi-speedometer2"></i> <span>Dashboard</span>
+    </a>
+
+    <a href="/hospital-panel/visits/">
+        <i class="bi bi-calendar-check"></i> <span>Appointments</span>
+    </a>
+
+    <a href="/hospital-panel/doctors/">
+        <i class="bi bi-person-badge"></i> <span>Doctors</span>
+    </a>
+
+    <a href="/hospital-panel/departments/">
+        <i class="bi bi-diagram-3"></i> <span>Departments</span>
+    </a>
+
+    <a href="/hospital-panel/beds-icu/">
+        <i class="bi bi-hospital"></i> <span>Beds & ICU</span>
+    </a>
+
+    <hr class="text-light">
+
+    <a href="/auth/logout/">
+        <i class="bi bi-box-arrow-right"></i> <span>Logout</span>
+    </a>
+</div>
+
+<!-- ================= TOPBAR ================= -->
+<div class="topbar" id="topbar">
+    <div class="left">
+        <i class="bi bi-list toggle-btn" onclick="toggleSidebar()"></i>
+        <div class="title">
+            {% block page_title %}Dashboard{% endblock %}
+        </div>
+    </div>
+
+   
+</div>
+
+<!-- ================= CONTENT ================= -->
+<div class="content" id="content">
+    {% block content %}{% endblock %}
+</div>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+function toggleSidebar() {
+    document.getElementById("sidebar").classList.toggle("collapsed");
+    document.getElementById("topbar").classList.toggle("collapsed");
+    document.getElementById("content").classList.toggle("collapsed");
+}
+</script>
+
+</body>
+</html>

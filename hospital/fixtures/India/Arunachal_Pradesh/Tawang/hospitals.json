@@ -1,0 +1,40 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 269,
+        "fields": {
+            "name": "Prime Medical Center",
+            "registration_number": "42b4f41a-68a7-4df7-8d58-8ddc9cfdc1fa",
+            "address": "20/228 Station Road, Central, Tawang - 159631",
+            "city": "Tawang",
+            "state": "Arunachal Pradesh",
+            "pincode": 159631,
+            "phone": "+915459097770",
+            "email": "wsrivastava@thakur.info",
+            "latitude": 20.19781,
+            "longitude": 77.057255,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.133752",
+            "updated_at": "2025-12-01T21:47:15.133752"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 270,
+        "fields": {
+            "name": "CityCare Health Institute",
+            "registration_number": "762e6afd-1dad-4970-ab32-b97212b8d5b3",
+            "address": "83/62 Market Road, Central, Tawang - 159631",
+            "city": "Tawang",
+            "state": "Arunachal Pradesh",
+            "pincode": 159631,
+            "phone": "+910825141164",
+            "email": "rushil96@trivedi.com",
+            "latitude": 20.198115,
+            "longitude": 74.610383,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.135001",
+            "updated_at": "2025-12-01T21:47:15.135001"
+        }
+    }
+]

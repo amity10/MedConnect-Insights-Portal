@@ -1,0 +1,97 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 185,
+    "fields": {
+      "name": "Sunrise Health Institute",
+      "registration_number": "52678b16-665a-4d21-8d4a-8759f987b29b",
+      "address": "15/854 NH 27, Beltola, Guwahati - 781001",
+      "city": "Guwahati",
+      "state": "Assam",
+      "pincode": 781001,
+      "phone": "2151159743",
+      "email": "wmallick@vig.com",
+      "latitude": 26.109361,
+      "longitude": 91.747844,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.930937",
+      "updated_at": "2025-12-01T21:47:14.930937"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 186,
+    "fields": {
+      "name": "Apex Medical Center",
+      "registration_number": "50e14504-856b-4b20-ad97-9264ef095fb9",
+      "address": "72/54 Beltola Road, Beltola, Guwahati - 781028",
+      "city": "Guwahati",
+      "state": "Assam",
+      "pincode": 781028,
+      "phone": "+915145882210",
+      "email": "nakshatwal@suri.com",
+      "latitude": 26.164253,
+      "longitude": 91.799593,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.931966",
+      "updated_at": "2025-12-01T21:47:14.931966"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 187,
+    "fields": {
+      "name": "Unity Health Institute",
+      "registration_number": "29b72670-766f-48ff-8e6e-c7ae7d5bbbb7",
+      "address": "H.No. 65 NH 27, Beltola, Guwahati - 781028",
+      "city": "Guwahati",
+      "state": "Assam",
+      "pincode": 781028,
+      "phone": "2459306280",
+      "email": "mason96@chaudry.info",
+      "latitude": 26.174625,
+      "longitude": 91.798995,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.931966",
+      "updated_at": "2025-12-01T21:47:14.931966"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 188,
+    "fields": {
+      "name": "Sunrise Health Institute",
+      "registration_number": "01ec3755-c505-4d35-98fe-28b8c213d4cb",
+      "address": "08/430 GS Road, Beltola, Guwahati - 781001",
+      "city": "Guwahati",
+      "state": "Assam",
+      "pincode": 781001,
+      "phone": "06276734228",
+      "email": "ubandi@hari.com",
+      "latitude": 26.132338,
+      "longitude": 91.79728,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.931966",
+      "updated_at": "2025-12-01T21:47:14.931966"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 189,
+    "fields": {
+      "name": "Prime Hospital",
+      "registration_number": "86d62472-5d01-4c36-87ef-f546286d2cc2",
+      "address": "380 NH 27, Paltan Bazaar, Guwahati - 781001",
+      "city": "Guwahati",
+      "state": "Assam",
+      "pincode": 781001,
+      "phone": "+919004468092",
+      "email": "charanaggarwal@mohanty.biz",
+      "latitude": 26.165502,
+      "longitude": 91.709561,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.932952",
+      "updated_at": "2025-12-01T21:47:14.932952"
+    }
+  }
+]

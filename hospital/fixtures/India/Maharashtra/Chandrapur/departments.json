@@ -1,0 +1,32 @@
+[
+  {
+    "model": "hospital.department",
+    "pk": 1030,
+    "fields": {
+      "hospital": 138,
+      "name": "Neurology",
+      "floor": "Floor 1",
+      "services": "Comprehensive Neurology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1031,
+    "fields": {
+      "hospital": 138,
+      "name": "Pulmonology",
+      "floor": "Floor 4",
+      "services": "Comprehensive Pulmonology services"
+    }
+  },
+  {
+    "model": "hospital.department",
+    "pk": 1032,
+    "fields": {
+      "hospital": 138,
+      "name": "Urology",
+      "floor": "Floor 6",
+      "services": "Comprehensive Urology services"
+    }
+  }
+]

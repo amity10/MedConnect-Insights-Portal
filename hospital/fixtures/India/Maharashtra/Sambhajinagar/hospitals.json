@@ -1,0 +1,116 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 128,
+    "fields": {
+      "name": "Bloom Clinic",
+      "registration_number": "05f3d814-f561-4e9a-a473-aea7028da60d",
+      "address": "47/29 Market Road, Waluj, Sambhajinagar - 431001",
+      "city": "Sambhajinagar",
+      "state": "Maharashtra",
+      "pincode": 431001,
+      "phone": "+912360484818",
+      "email": "zsane@chacko-menon.com",
+      "latitude": 19.873443,
+      "longitude": 75.381903,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.568630",
+      "updated_at": "2025-12-01T21:26:55.568630"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 129,
+    "fields": {
+      "name": "CityCare Care Hospital",
+      "registration_number": "041737e3-6a2b-4f21-a7be-517c235f01fc",
+      "address": "77/418 Temple Road, CIDCO, Sambhajinagar - 431001",
+      "city": "Sambhajinagar",
+      "state": "Maharashtra",
+      "pincode": 431001,
+      "phone": "04968384182",
+      "email": "ukadakia@tandon-deep.net",
+      "latitude": 19.867344,
+      "longitude": 75.471786,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.568630",
+      "updated_at": "2025-12-01T21:26:55.568630"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 130,
+    "fields": {
+      "name": "Fortune Hospital",
+      "registration_number": "a6591aa9-ad23-4d65-bd00-1cfd7ff05ed2",
+      "address": "51 Hospital Road, Waluj, Sambhajinagar - 431136",
+      "city": "Sambhajinagar",
+      "state": "Maharashtra",
+      "pincode": 431136,
+      "phone": "+911717875014",
+      "email": "modyvedhika@ramesh.com",
+      "latitude": 19.813674,
+      "longitude": 75.380309,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.569644",
+      "updated_at": "2025-12-01T21:26:55.569644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 131,
+    "fields": {
+      "name": "Horizon Clinic",
+      "registration_number": "244c2d5d-9932-47eb-be51-668ec9ce681c",
+      "address": "758 Temple Road, Camp, Sambhajinagar - 431001",
+      "city": "Sambhajinagar",
+      "state": "Maharashtra",
+      "pincode": 431001,
+      "phone": "03204156685",
+      "email": "shanjoshua@reddy.com",
+      "latitude": 19.970888,
+      "longitude": 75.493295,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.570634",
+      "updated_at": "2025-12-01T21:26:55.570634"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 132,
+    "fields": {
+      "name": "Prime Medical Center",
+      "registration_number": "cf5481a7-c042-4a70-ba45-c1e7440e2519",
+      "address": "906 Hospital Road, CIDCO, Sambhajinagar - 431003",
+      "city": "Sambhajinagar",
+      "state": "Maharashtra",
+      "pincode": 431003,
+      "phone": "9639550729",
+      "email": "unni87@sahota.com",
+      "latitude": 19.847296,
+      "longitude": 75.367194,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.570634",
+      "updated_at": "2025-12-01T21:26:55.570634"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 133,
+    "fields": {
+      "name": "Lotus Multispeciality Hospital",
+      "registration_number": "8381d581-a146-4fcc-80d4-33b909635590",
+      "address": "96 College Road, CIDCO, Sambhajinagar - 431001",
+      "city": "Sambhajinagar",
+      "state": "Maharashtra",
+      "pincode": 431001,
+      "phone": "0968786775",
+      "email": "aradhana32@kapur.com",
+      "latitude": 19.894645,
+      "longitude": 75.459968,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.570634",
+      "updated_at": "2025-12-01T21:26:55.570634"
+    }
+  }
+]

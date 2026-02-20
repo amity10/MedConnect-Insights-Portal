@@ -1,0 +1,59 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 210,
+        "fields": {
+            "name": "Global Medical Center",
+            "registration_number": "666a9c07-1597-47eb-9e4c-be35b34fd17c",
+            "address": "98/55 Market Road, Central, Raipur - 807071",
+            "city": "Raipur",
+            "state": "Chhattisgarh",
+            "pincode": 807071,
+            "phone": "+916085022412",
+            "email": "edwinamaira@nigam-shanker.org",
+            "latitude": 20.195595,
+            "longitude": 77.404212,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.987655",
+            "updated_at": "2025-12-01T21:47:14.987655"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 211,
+        "fields": {
+            "name": "Prime Medical Center",
+            "registration_number": "706191a1-7069-4c75-ad9f-54f4ed186ef4",
+            "address": "H.No. 873 Market Road, Town, Raipur - 807071",
+            "city": "Raipur",
+            "state": "Chhattisgarh",
+            "pincode": 807071,
+            "phone": "07778522749",
+            "email": "xanand@nigam.biz",
+            "latitude": 20.741422,
+            "longitude": 76.247523,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:14.988836",
+            "updated_at": "2025-12-01T21:47:14.988836"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 212,
+        "fields": {
+            "name": "Prime Medical Center",
+            "registration_number": "bca6e809-ecf1-49dc-a44e-ee63fe01d396",
+            "address": "727 Main Road, Central, Raipur - 807071",
+            "city": "Raipur",
+            "state": "Chhattisgarh",
+            "pincode": 807071,
+            "phone": "+913719517881",
+            "email": "rajankiaan@khurana.com",
+            "latitude": 20.627005,
+            "longitude": 74.126515,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:14.988836",
+            "updated_at": "2025-12-01T21:47:14.988836"
+        }
+    }
+]

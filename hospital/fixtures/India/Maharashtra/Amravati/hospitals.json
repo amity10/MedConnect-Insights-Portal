@@ -1,0 +1,97 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 75,
+    "fields": {
+      "name": "Trinity Hospital",
+      "registration_number": "65ef84a6-24f1-4e69-9884-07f1da2254e5",
+      "address": "71/27 Main Road, Cotton Market, Amravati - 444602",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "pincode": 444602,
+      "phone": "05176024197",
+      "email": "abuch@rajagopalan-rao.com",
+      "latitude": 20.925116,
+      "longitude": 77.952417,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.426648",
+      "updated_at": "2025-12-01T21:26:55.426648"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 76,
+    "fields": {
+      "name": "CityCare Health Institute",
+      "registration_number": "9bea5c97-1dc3-4314-b127-8d517a08dc05",
+      "address": "91/051 Station Road, Badnera, Amravati - 444601",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "pincode": 444601,
+      "phone": "7891982670",
+      "email": "sangharachita@garde.biz",
+      "latitude": 20.914081,
+      "longitude": 77.758181,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.427658",
+      "updated_at": "2025-12-01T21:26:55.427658"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 77,
+    "fields": {
+      "name": "Lifeline Multispeciality Hospital",
+      "registration_number": "6cb36ebd-36e0-4fa0-9096-ce564c1cd6bc",
+      "address": "72/142 Market Road, Badnera, Amravati - 444701",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "pincode": 444701,
+      "phone": "0583628794",
+      "email": "abhachander@chhabra-goswami.com",
+      "latitude": 20.991983,
+      "longitude": 77.841873,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.428667",
+      "updated_at": "2025-12-01T21:26:55.428667"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 78,
+    "fields": {
+      "name": "Metro Clinic",
+      "registration_number": "e2906662-d8a2-458e-a7c8-a8677abe1024",
+      "address": "59 Hospital Road, Cotton Market, Amravati - 444602",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "pincode": 444602,
+      "phone": "00465554145",
+      "email": "bhavna73@kapur-verma.com",
+      "latitude": 21.187239,
+      "longitude": 77.694066,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.429646",
+      "updated_at": "2025-12-01T21:26:55.429646"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 79,
+    "fields": {
+      "name": "Metro Hospital",
+      "registration_number": "f0774744-9a5b-4e9e-a5f6-3ba62899cf15",
+      "address": "94/43 Temple Road, Nirala Nagar, Amravati - 444601",
+      "city": "Amravati",
+      "state": "Maharashtra",
+      "pincode": 444601,
+      "phone": "02456751224",
+      "email": "naveen35@din-chauhan.biz",
+      "latitude": 20.902365,
+      "longitude": 77.891518,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.429646",
+      "updated_at": "2025-12-01T21:26:55.429646"
+    }
+  }
+]

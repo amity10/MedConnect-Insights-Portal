@@ -1,0 +1,173 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 39,
+    "fields": {
+      "name": "Metro Multispeciality Hospital",
+      "registration_number": "7b6cbb42-7407-4418-af40-916aa1371a33",
+      "address": "H.No. 79 Nashik-Pune Road, Trimbak Road, Nashik - 422013",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422013,
+      "phone": "8670971994",
+      "email": "cheemayamini@saha-cherian.com",
+      "latitude": 20.065408,
+      "longitude": 73.920827,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.359642",
+      "updated_at": "2025-12-01T21:26:55.359642"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 40,
+    "fields": {
+      "name": "Sterling Super Specialty Hospital",
+      "registration_number": "9efde8e3-c033-4fb8-a6ad-76de2e92d8a4",
+      "address": "80 College Road, Satpur, Nashik - 422007",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422007,
+      "phone": "08754778490",
+      "email": "aroraurishilla@pathak-ratti.info",
+      "latitude": 20.053429,
+      "longitude": 73.968778,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.360647",
+      "updated_at": "2025-12-01T21:26:55.360647"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 41,
+    "fields": {
+      "name": "Heritage Care Hospital",
+      "registration_number": "e0b805b8-12ad-43a5-94e5-7ff371ef6fba",
+      "address": "24 Gangapur Road, Gangapur, Nashik - 422005",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422005,
+      "phone": "+913863960083",
+      "email": "adyalala@chaudhary.net",
+      "latitude": 20.044883,
+      "longitude": 73.801017,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.362645",
+      "updated_at": "2025-12-01T21:26:55.362645"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 42,
+    "fields": {
+      "name": "Lotus Care Hospital",
+      "registration_number": "487e8ce8-bbdc-4dbf-987b-0ca2a9e88705",
+      "address": "H.No. 300 Trimbak Road, Upnagar, Nashik - 422007",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422007,
+      "phone": "+918084067999",
+      "email": "udantshanker@kibe-basak.com",
+      "latitude": 20.00719,
+      "longitude": 73.994996,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.363643",
+      "updated_at": "2025-12-01T21:26:55.363643"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 43,
+    "fields": {
+      "name": "Apex Medical Center",
+      "registration_number": "93c14f3c-9e4a-4f64-a773-5dfd2bb66bf0",
+      "address": "27/84 Nashik-Pune Road, Upnagar, Nashik - 422007",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422007,
+      "phone": "5590467538",
+      "email": "qpillai@khalsa.com",
+      "latitude": 20.048141,
+      "longitude": 73.878682,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.364644",
+      "updated_at": "2025-12-01T21:26:55.364644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 44,
+    "fields": {
+      "name": "Fortune Medical Center",
+      "registration_number": "7e3cde2a-567c-4566-b13e-82ce11614b53",
+      "address": "08/40 Old Agra Road, Gangapur, Nashik - 422005",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422005,
+      "phone": "+912864919180",
+      "email": "ikshita87@kumar.com",
+      "latitude": 19.939765,
+      "longitude": 73.844391,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.365643",
+      "updated_at": "2025-12-01T21:26:55.365643"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 45,
+    "fields": {
+      "name": "Lifeline Care Hospital",
+      "registration_number": "583552a8-fcd4-437c-a14b-26a7145ca268",
+      "address": "H.No. 833 Nashik-Pune Road, Malhar Peth, Nashik - 422007",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422007,
+      "phone": "5319495422",
+      "email": "nathanielrattan@acharya.com",
+      "latitude": 20.038162,
+      "longitude": 73.883079,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.366650",
+      "updated_at": "2025-12-01T21:26:55.366650"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 46,
+    "fields": {
+      "name": "Apex Super Specialty Hospital",
+      "registration_number": "4f1ab63b-e77d-4d35-9d20-115b136df35b",
+      "address": "68 Nashik-Pune Road, Gangapur, Nashik - 422013",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422013,
+      "phone": "5905530695",
+      "email": "leela58@bhattacharyya.com",
+      "latitude": 19.933283,
+      "longitude": 74.094719,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.367641",
+      "updated_at": "2025-12-01T21:26:55.367641"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 47,
+    "fields": {
+      "name": "Fortune Hospital",
+      "registration_number": "135d49cf-e32c-4c6b-be24-f6e6306c3fee",
+      "address": "83/602 Old Agra Road, Gangapur, Nashik - 422010",
+      "city": "Nashik",
+      "state": "Maharashtra",
+      "pincode": 422010,
+      "phone": "07469891642",
+      "email": "dchakraborty@gola-munshi.net",
+      "latitude": 19.967214,
+      "longitude": 74.07622,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.368641",
+      "updated_at": "2025-12-01T21:26:55.368641"
+    }
+  }
+]

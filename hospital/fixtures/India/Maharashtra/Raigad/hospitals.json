@@ -1,0 +1,21 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 116,
+    "fields": {
+      "name": "Sri Sai Hospital",
+      "registration_number": "ae960da1-ffac-43ef-94c9-a0feda6f6d5c",
+      "address": "51 Temple Road, Alibag, Raigad - 410206",
+      "city": "Raigad",
+      "state": "Maharashtra",
+      "pincode": 410206,
+      "phone": "04225722927",
+      "email": "krishaborra@borah.org",
+      "latitude": 18.867055,
+      "longitude": 72.91317,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.524562",
+      "updated_at": "2025-12-01T21:26:55.524562"
+    }
+  }
+]

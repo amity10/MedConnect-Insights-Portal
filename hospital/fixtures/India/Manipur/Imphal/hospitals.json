@@ -1,0 +1,78 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 223,
+        "fields": {
+            "name": "Apex Hospital",
+            "registration_number": "00008e78-db70-4f4f-9dc4-29f48a782242",
+            "address": "H.No. 89 Temple Road, Central, Imphal - 962239",
+            "city": "Imphal",
+            "state": "Manipur",
+            "pincode": 962239,
+            "phone": "+916299511532",
+            "email": "khareforum@nadig.com",
+            "latitude": 20.729226,
+            "longitude": 73.860362,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.025968",
+            "updated_at": "2025-12-01T21:47:15.025968"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 224,
+        "fields": {
+            "name": "CityCare Medical Center",
+            "registration_number": "11deebaf-7ec7-49c3-b673-7c71aac8214c",
+            "address": "11/197 Main Road, Central, Imphal - 962239",
+            "city": "Imphal",
+            "state": "Manipur",
+            "pincode": 962239,
+            "phone": "09605055131",
+            "email": "nishasinha@oommen-srinivasan.com",
+            "latitude": 20.656444,
+            "longitude": 74.315242,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.027140",
+            "updated_at": "2025-12-01T21:47:15.027140"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 225,
+        "fields": {
+            "name": "Apex Health Institute",
+            "registration_number": "d61e903d-4df5-41db-b224-b9df03796c7c",
+            "address": "H.No. 27 College Road, Central, Imphal - 962239",
+            "city": "Imphal",
+            "state": "Manipur",
+            "pincode": 962239,
+            "phone": "07474326819",
+            "email": "chasmumsarma@dhawan-kadakia.info",
+            "latitude": 20.27798,
+            "longitude": 74.626097,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.027140",
+            "updated_at": "2025-12-01T21:47:15.027140"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 226,
+        "fields": {
+            "name": "Sunrise Hospital",
+            "registration_number": "a89c17dc-4981-4cd9-8c1e-9c2a387ac228",
+            "address": "746 Main Road, Central, Imphal - 962239",
+            "city": "Imphal",
+            "state": "Manipur",
+            "pincode": 962239,
+            "phone": "4495092880",
+            "email": "ekaraj03@basu.com",
+            "latitude": 20.262676,
+            "longitude": 76.843441,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.028196",
+            "updated_at": "2025-12-01T21:47:15.028196"
+        }
+    }
+]

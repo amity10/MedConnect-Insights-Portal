@@ -1,0 +1,90 @@
+[
+  {
+    "model": "hospital.bedavailability",
+    "pk": 253,
+    "fields": {
+      "hospital": 101,
+      "ward_name": "Pediatric",
+      "total_beds": 141,
+      "available_beds": 102,
+      "last_updated": "2025-12-01T21:26:55.486562"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 254,
+    "fields": {
+      "hospital": 101,
+      "ward_name": "Surgical",
+      "total_beds": 76,
+      "available_beds": 18,
+      "last_updated": "2025-12-01T21:26:55.486562"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 255,
+    "fields": {
+      "hospital": 101,
+      "ward_name": "Surgical",
+      "total_beds": 94,
+      "available_beds": 59,
+      "last_updated": "2025-12-01T21:26:55.486562"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 256,
+    "fields": {
+      "hospital": 101,
+      "ward_name": "General",
+      "total_beds": 99,
+      "available_beds": 82,
+      "last_updated": "2025-12-01T21:26:55.486562"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 257,
+    "fields": {
+      "hospital": 102,
+      "ward_name": "Pediatric",
+      "total_beds": 114,
+      "available_beds": 63,
+      "last_updated": "2025-12-01T21:26:55.487590"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 258,
+    "fields": {
+      "hospital": 102,
+      "ward_name": "General",
+      "total_beds": 25,
+      "available_beds": 24,
+      "last_updated": "2025-12-01T21:26:55.487590"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 259,
+    "fields": {
+      "hospital": 102,
+      "ward_name": "Maternity",
+      "total_beds": 104,
+      "available_beds": 85,
+      "last_updated": "2025-12-01T21:26:55.487590"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 260,
+    "fields": {
+      "hospital": 102,
+      "ward_name": "Pediatric",
+      "total_beds": 123,
+      "available_beds": 97,
+      "last_updated": "2025-12-01T21:26:55.487590"
+    }
+  }
+]

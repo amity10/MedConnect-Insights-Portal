@@ -1,0 +1,78 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 150,
+    "fields": {
+      "name": "Punjab Health Centre",
+      "registration_number": "15ac88cc-f580-4ee1-8433-0505ae2130d8",
+      "address": "12 College Road, Model Town, Ludhiana - 141001",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "pincode": 141001,
+      "phone": "2455888016",
+      "email": "prakashjoshua@goel.biz",
+      "latitude": 30.944224,
+      "longitude": 75.904883,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.867383",
+      "updated_at": "2025-12-01T21:47:14.867383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 151,
+    "fields": {
+      "name": "FiveRivers Health Centre",
+      "registration_number": "f2092c48-1846-47d5-ab97-30e1b0694bc9",
+      "address": "38/019 Temple Road, Feroze Gandhi Market, Ludhiana - 141001",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "pincode": 141001,
+      "phone": "+917245322273",
+      "email": "ladlucky@garde-chopra.com",
+      "latitude": 30.995267,
+      "longitude": 75.896456,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.868384",
+      "updated_at": "2025-12-01T21:47:14.868384"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 152,
+    "fields": {
+      "name": "FiveRivers Health Centre",
+      "registration_number": "ba402761-a541-4613-92cd-ff50ca1d71f6",
+      "address": "H.No. 190 Station Road, Feroze Gandhi Market, Ludhiana - 141001",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "pincode": 141001,
+      "phone": "06120801878",
+      "email": "lminhas@babu-ahuja.net",
+      "latitude": 30.926812,
+      "longitude": 75.895036,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.868384",
+      "updated_at": "2025-12-01T21:47:14.868384"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 153,
+    "fields": {
+      "name": "Amar Hospital",
+      "registration_number": "323438cf-88f0-47f9-a2fa-53c0306c1ea5",
+      "address": "H.No. 523 Main Road, Model Town, Ludhiana - 141001",
+      "city": "Ludhiana",
+      "state": "Punjab",
+      "pincode": 141001,
+      "phone": "+915665827394",
+      "email": "wdivan@pillai-zacharia.com",
+      "latitude": 30.97874,
+      "longitude": 75.825209,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.869412",
+      "updated_at": "2025-12-01T21:47:14.869412"
+    }
+  }
+]

@@ -1,0 +1,78 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 230,
+        "fields": {
+            "name": "Global Medical Center",
+            "registration_number": "7a765d9a-7b89-4b99-8e24-6463b4d34e71",
+            "address": "065 Temple Road, Town, Shillong - 120837",
+            "city": "Shillong",
+            "state": "Meghalaya",
+            "pincode": 120837,
+            "phone": "+911357798593",
+            "email": "atharvahluwalia@vora.org",
+            "latitude": 20.117733,
+            "longitude": 75.261412,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.046060",
+            "updated_at": "2025-12-01T21:47:15.046060"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 231,
+        "fields": {
+            "name": "Apex Medical Center",
+            "registration_number": "2a8ff574-e685-4026-bf32-2afc277ae62d",
+            "address": "H.No. 49 College Road, Town, Shillong - 120837",
+            "city": "Shillong",
+            "state": "Meghalaya",
+            "pincode": 120837,
+            "phone": "+911529800725",
+            "email": "rachana94@basak-tak.net",
+            "latitude": 20.284809,
+            "longitude": 73.393557,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.047062",
+            "updated_at": "2025-12-01T21:47:15.047062"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 232,
+        "fields": {
+            "name": "Sunrise Health Institute",
+            "registration_number": "54483b01-d197-44f8-a3b5-d12c7ff50c71",
+            "address": "H.No. 291 College Road, Central, Shillong - 120837",
+            "city": "Shillong",
+            "state": "Meghalaya",
+            "pincode": 120837,
+            "phone": "05021725939",
+            "email": "aditya32@deep.com",
+            "latitude": 20.33283,
+            "longitude": 72.039702,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.047062",
+            "updated_at": "2025-12-01T21:47:15.047062"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 233,
+        "fields": {
+            "name": "Global Hospital",
+            "registration_number": "a9d40841-699c-4540-89dc-39191869f255",
+            "address": "694 Hospital Road, Central, Shillong - 120837",
+            "city": "Shillong",
+            "state": "Meghalaya",
+            "pincode": 120837,
+            "phone": "00289040284",
+            "email": "omaja78@dutt-chada.com",
+            "latitude": 20.977104,
+            "longitude": 75.338201,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.048106",
+            "updated_at": "2025-12-01T21:47:15.048106"
+        }
+    }
+]

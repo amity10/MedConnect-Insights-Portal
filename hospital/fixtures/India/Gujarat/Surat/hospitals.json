@@ -1,0 +1,154 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 112,
+    "fields": {
+      "name": "Gujarat Care Centre",
+      "registration_number": "ff4687a5-2bf8-4542-a406-bba3b770c30e",
+      "address": "09/68 Main Road, Varachha, Surat - 395006",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": 395006,
+      "phone": "09455179493",
+      "email": "gautambrar@devi-kapoor.org",
+      "latitude": 21.244836,
+      "longitude": 72.881838,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.800383",
+      "updated_at": "2025-12-01T21:47:14.800383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 113,
+    "fields": {
+      "name": "Gujarat Medical Institute",
+      "registration_number": "098a9ee1-6cc8-4939-a89f-5d1cc9439d78",
+      "address": "H.No. 95 Market Road, Adajan, Surat - 395009",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": 395009,
+      "phone": "+910747653283",
+      "email": "waliawakeeta@taneja.com",
+      "latitude": 21.259768,
+      "longitude": 72.835505,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.800383",
+      "updated_at": "2025-12-01T21:47:14.800383"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 114,
+    "fields": {
+      "name": "Vibrant Medical Institute",
+      "registration_number": "6f482105-f42b-43c2-a13e-d7faaca8bf89",
+      "address": "H.No. 29 Market Road, Udhna, Surat - 394210",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": 394210,
+      "phone": "8998721230",
+      "email": "nrajagopal@mitra.com",
+      "latitude": 21.13112,
+      "longitude": 72.836391,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.801385",
+      "updated_at": "2025-12-01T21:47:14.801385"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 115,
+    "fields": {
+      "name": "Gujarat Hospital",
+      "registration_number": "90761ea7-b7a3-4ca4-9468-9b3567a73d17",
+      "address": "H.No. 62 Market Road, Adajan, Surat - 395009",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": 395009,
+      "phone": "09725247018",
+      "email": "raghav28@apte.net",
+      "latitude": 21.262504,
+      "longitude": 72.792701,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.801385",
+      "updated_at": "2025-12-01T21:47:14.801385"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 116,
+    "fields": {
+      "name": "Sardar Hospital",
+      "registration_number": "b642175f-f46a-49b2-947d-af61f8208cc9",
+      "address": "H.No. 206 Main Road, Udhna, Surat - 395009",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": 395009,
+      "phone": "+917574534199",
+      "email": "naveenmukherjee@lad.com",
+      "latitude": 21.270606,
+      "longitude": 72.700666,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.802381",
+      "updated_at": "2025-12-01T21:47:14.802381"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 117,
+    "fields": {
+      "name": "Sabarmati Medical Institute",
+      "registration_number": "68b6e6e1-0eae-4572-b6a1-3951afbffff3",
+      "address": "H.No. 997 College Road, Adajan, Surat - 395006",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": 395006,
+      "phone": "+913852597308",
+      "email": "tejas23@tara.com",
+      "latitude": 21.166653,
+      "longitude": 72.848219,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.803380",
+      "updated_at": "2025-12-01T21:47:14.803380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 118,
+    "fields": {
+      "name": "Gujarat Hospital",
+      "registration_number": "0a99b80d-c004-4d71-83fa-5838c767c41c",
+      "address": "H.No. 56 Station Road, Adajan, Surat - 395006",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": 395006,
+      "phone": "9837832937",
+      "email": "anyavala@sarna.com",
+      "latitude": 21.129398,
+      "longitude": 72.829593,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.803380",
+      "updated_at": "2025-12-01T21:47:14.803380"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 119,
+    "fields": {
+      "name": "Sardar Hospital",
+      "registration_number": "9a7b0660-1bd8-4260-9405-73e70d3a8e94",
+      "address": "H.No. 831 Main Road, Udhna, Surat - 395009",
+      "city": "Surat",
+      "state": "Gujarat",
+      "pincode": 395009,
+      "phone": "05155730706",
+      "email": "reyansh36@barad-sule.com",
+      "latitude": 21.182147,
+      "longitude": 72.708775,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.803380",
+      "updated_at": "2025-12-01T21:47:14.803380"
+    }
+  }
+]

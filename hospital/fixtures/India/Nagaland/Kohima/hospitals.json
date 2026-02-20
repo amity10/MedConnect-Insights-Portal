@@ -1,0 +1,78 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 248,
+        "fields": {
+            "name": "Global Health Institute",
+            "registration_number": "fdc951c2-8445-441d-956c-d3b3c2d1ee37",
+            "address": "52 Temple Road, Central, Kohima - 221417",
+            "city": "Kohima",
+            "state": "Nagaland",
+            "pincode": 221417,
+            "phone": "+913495821658",
+            "email": "raghav26@khare.biz",
+            "latitude": 20.40506,
+            "longitude": 73.878058,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.083776",
+            "updated_at": "2025-12-01T21:47:15.083776"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 249,
+        "fields": {
+            "name": "Prime Hospital",
+            "registration_number": "83357569-ca6a-4b6d-9a7b-39e4decf7340",
+            "address": "44 Main Road, Town, Kohima - 221417",
+            "city": "Kohima",
+            "state": "Nagaland",
+            "pincode": 221417,
+            "phone": "06334665156",
+            "email": "ladli18@bir.biz",
+            "latitude": 20.221162,
+            "longitude": 76.744277,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.084778",
+            "updated_at": "2025-12-01T21:47:15.084778"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 250,
+        "fields": {
+            "name": "Global Health Institute",
+            "registration_number": "46b5ec2e-d208-43b0-9128-1d7b41b5f2ca",
+            "address": "H.No. 77 College Road, Central, Kohima - 221417",
+            "city": "Kohima",
+            "state": "Nagaland",
+            "pincode": 221417,
+            "phone": "06195507340",
+            "email": "ebakshi@iyengar.biz",
+            "latitude": 20.91749,
+            "longitude": 77.987531,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.084778",
+            "updated_at": "2025-12-01T21:47:15.084778"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 251,
+        "fields": {
+            "name": "Unity Medical Center",
+            "registration_number": "4afea138-5883-4bf0-8977-bbc7f114a535",
+            "address": "36/86 Station Road, Central, Kohima - 221417",
+            "city": "Kohima",
+            "state": "Nagaland",
+            "pincode": 221417,
+            "phone": "+918604616812",
+            "email": "rajatasama@issac.biz",
+            "latitude": 20.441381,
+            "longitude": 74.836891,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.085778",
+            "updated_at": "2025-12-01T21:47:15.085778"
+        }
+    }
+]

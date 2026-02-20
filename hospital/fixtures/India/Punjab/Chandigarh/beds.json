@@ -1,0 +1,178 @@
+[
+  {
+    "model": "hospital.bedavailability",
+    "pk": 378,
+    "fields": {
+      "hospital": 145,
+      "ward_name": "General",
+      "total_beds": 130,
+      "available_beds": 50,
+      "last_updated": "2025-12-01T21:47:14.859386"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 379,
+    "fields": {
+      "hospital": 145,
+      "ward_name": "Surgical",
+      "total_beds": 108,
+      "available_beds": 34,
+      "last_updated": "2025-12-01T21:47:14.859386"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 380,
+    "fields": {
+      "hospital": 146,
+      "ward_name": "Pediatric",
+      "total_beds": 104,
+      "available_beds": 43,
+      "last_updated": "2025-12-01T21:47:14.860384"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 381,
+    "fields": {
+      "hospital": 146,
+      "ward_name": "General",
+      "total_beds": 43,
+      "available_beds": 8,
+      "last_updated": "2025-12-01T21:47:14.860384"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 382,
+    "fields": {
+      "hospital": 146,
+      "ward_name": "General",
+      "total_beds": 72,
+      "available_beds": 1,
+      "last_updated": "2025-12-01T21:47:14.860384"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 383,
+    "fields": {
+      "hospital": 146,
+      "ward_name": "Surgical",
+      "total_beds": 87,
+      "available_beds": 35,
+      "last_updated": "2025-12-01T21:47:14.860384"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 384,
+    "fields": {
+      "hospital": 147,
+      "ward_name": "General",
+      "total_beds": 63,
+      "available_beds": 7,
+      "last_updated": "2025-12-01T21:47:14.861382"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 385,
+    "fields": {
+      "hospital": 147,
+      "ward_name": "Surgical",
+      "total_beds": 54,
+      "available_beds": 14,
+      "last_updated": "2025-12-01T21:47:14.861382"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 386,
+    "fields": {
+      "hospital": 147,
+      "ward_name": "Private",
+      "total_beds": 76,
+      "available_beds": 62,
+      "last_updated": "2025-12-01T21:47:14.861382"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 387,
+    "fields": {
+      "hospital": 148,
+      "ward_name": "Surgical",
+      "total_beds": 108,
+      "available_beds": 50,
+      "last_updated": "2025-12-01T21:47:14.861382"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 388,
+    "fields": {
+      "hospital": 148,
+      "ward_name": "Surgical",
+      "total_beds": 82,
+      "available_beds": 32,
+      "last_updated": "2025-12-01T21:47:14.861382"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 389,
+    "fields": {
+      "hospital": 148,
+      "ward_name": "Pediatric",
+      "total_beds": 47,
+      "available_beds": 15,
+      "last_updated": "2025-12-01T21:47:14.861382"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 390,
+    "fields": {
+      "hospital": 149,
+      "ward_name": "Pediatric",
+      "total_beds": 147,
+      "available_beds": 127,
+      "last_updated": "2025-12-01T21:47:14.862380"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 391,
+    "fields": {
+      "hospital": 149,
+      "ward_name": "General",
+      "total_beds": 86,
+      "available_beds": 1,
+      "last_updated": "2025-12-01T21:47:14.862380"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 392,
+    "fields": {
+      "hospital": 149,
+      "ward_name": "Maternity",
+      "total_beds": 38,
+      "available_beds": 33,
+      "last_updated": "2025-12-01T21:47:14.862380"
+    }
+  },
+  {
+    "model": "hospital.bedavailability",
+    "pk": 393,
+    "fields": {
+      "hospital": 149,
+      "ward_name": "Surgical",
+      "total_beds": 77,
+      "available_beds": 71,
+      "last_updated": "2025-12-01T21:47:14.862380"
+    }
+  }
+]

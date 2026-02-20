@@ -1,0 +1,59 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 227,
+        "fields": {
+            "name": "Sunrise Health Institute",
+            "registration_number": "bebe1274-87a5-4537-ada3-8d64b439acbe",
+            "address": "860 Market Road, Town, Churachandpur - 426229",
+            "city": "Churachandpur",
+            "state": "Manipur",
+            "pincode": 426229,
+            "phone": "+914859056831",
+            "email": "zmammen@kunda-bhakta.com",
+            "latitude": 20.385917,
+            "longitude": 72.670009,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.035504",
+            "updated_at": "2025-12-01T21:47:15.035504"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 228,
+        "fields": {
+            "name": "Sunrise Medical Center",
+            "registration_number": "68e4a9c4-d749-4a32-b499-726aec7d9805",
+            "address": "H.No. 40 Main Road, Town, Churachandpur - 426229",
+            "city": "Churachandpur",
+            "state": "Manipur",
+            "pincode": 426229,
+            "phone": "7921667593",
+            "email": "ckhalsa@rajan.org",
+            "latitude": 20.888063,
+            "longitude": 73.442398,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.036539",
+            "updated_at": "2025-12-01T21:47:15.036539"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 229,
+        "fields": {
+            "name": "CityCare Hospital",
+            "registration_number": "6a96abb0-6c00-4e6a-a7cc-6f0f34215221",
+            "address": "H.No. 793 Station Road, Central, Churachandpur - 426229",
+            "city": "Churachandpur",
+            "state": "Manipur",
+            "pincode": 426229,
+            "phone": "+912426053953",
+            "email": "balayvasudha@warrior-lalla.com",
+            "latitude": 20.153541,
+            "longitude": 75.925162,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.037560",
+            "updated_at": "2025-12-01T21:47:15.037560"
+        }
+    }
+]

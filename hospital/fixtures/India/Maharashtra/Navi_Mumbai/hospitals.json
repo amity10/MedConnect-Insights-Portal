@@ -1,0 +1,116 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 56,
+    "fields": {
+      "name": "Apex Health Institute",
+      "registration_number": "23b51647-e1b3-4b34-912b-082eb225d75c",
+      "address": "75/61 Kharghar Hills Road, Nerul, Navi Mumbai - 400706",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400706,
+      "phone": "08846192472",
+      "email": "jeremiah05@choudhry.net",
+      "latitude": 19.089982,
+      "longitude": 73.094831,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.391643",
+      "updated_at": "2025-12-01T21:26:55.391643"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 57,
+    "fields": {
+      "name": "Noble Clinic",
+      "registration_number": "82192900-0a73-4504-b4e7-cf9553ee4c75",
+      "address": "06/060 Vashi Road, Kharghar, Navi Mumbai - 400706",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400706,
+      "phone": "+914539681227",
+      "email": "nayararya@manda.com",
+      "latitude": 19.038536,
+      "longitude": 73.047101,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.392644",
+      "updated_at": "2025-12-01T21:26:55.392644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 58,
+    "fields": {
+      "name": "Trinity Hospital",
+      "registration_number": "f941239c-d616-470a-b3bc-0ac01007a862",
+      "address": "H.No. 338 Palm Beach Road, Nerul, Navi Mumbai - 410210",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "pincode": 410210,
+      "phone": "06399516907",
+      "email": "prisha25@merchant.com",
+      "latitude": 19.092311,
+      "longitude": 73.074642,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.392644",
+      "updated_at": "2025-12-01T21:26:55.392644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 59,
+    "fields": {
+      "name": "Faith Health Institute",
+      "registration_number": "ca9a1d1c-27f0-40d9-9eb3-9aa13e07b07e",
+      "address": "339 Seawood Road, Vashi, Navi Mumbai - 400703",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400703,
+      "phone": "08546214930",
+      "email": "irathaker@oza.com",
+      "latitude": 19.044667,
+      "longitude": 73.01654,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.393646",
+      "updated_at": "2025-12-01T21:26:55.393646"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 60,
+    "fields": {
+      "name": "Lifeline Multispeciality Hospital",
+      "registration_number": "a551e0a4-3312-4651-8532-8b865ea56cee",
+      "address": "83/313 Kharghar Hills Road, Vashi, Navi Mumbai - 400703",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "pincode": 400703,
+      "phone": "08280665208",
+      "email": "arya79@bobal.com",
+      "latitude": 19.05129,
+      "longitude": 72.96602,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.394643",
+      "updated_at": "2025-12-01T21:26:55.394643"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 61,
+    "fields": {
+      "name": "Lifeline Hospital",
+      "registration_number": "366b3360-d9c8-4801-b324-ba2dfb450adf",
+      "address": "145 Seawood Road, Vashi, Navi Mumbai - 410210",
+      "city": "Navi Mumbai",
+      "state": "Maharashtra",
+      "pincode": 410210,
+      "phone": "9327299310",
+      "email": "frederick38@walia.com",
+      "latitude": 19.063644,
+      "longitude": 72.979132,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.394643",
+      "updated_at": "2025-12-01T21:26:55.394643"
+    }
+  }
+]

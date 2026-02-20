@@ -1,0 +1,78 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 234,
+        "fields": {
+            "name": "CityCare Hospital",
+            "registration_number": "0e19ac28-7dc7-4ccb-954d-4b42dfc9aaa4",
+            "address": "H.No. 516 Main Road, Central, Tura - 682240",
+            "city": "Tura",
+            "state": "Meghalaya",
+            "pincode": 682240,
+            "phone": "9970475426",
+            "email": "akshayshanker@tella.com",
+            "latitude": 20.148597,
+            "longitude": 75.990743,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.054061",
+            "updated_at": "2025-12-01T21:47:15.054061"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 235,
+        "fields": {
+            "name": "CityCare Medical Center",
+            "registration_number": "ec4b18ae-e9d4-40d6-9c5b-664339614153",
+            "address": "50 Hospital Road, Town, Tura - 682240",
+            "city": "Tura",
+            "state": "Meghalaya",
+            "pincode": 682240,
+            "phone": "7955082252",
+            "email": "aray@suresh-mahajan.com",
+            "latitude": 20.677428,
+            "longitude": 77.382406,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.055060",
+            "updated_at": "2025-12-01T21:47:15.055060"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 236,
+        "fields": {
+            "name": "Global Hospital",
+            "registration_number": "f989db98-feec-47be-a791-3b8287c69fcf",
+            "address": "H.No. 52 Temple Road, Town, Tura - 682240",
+            "city": "Tura",
+            "state": "Meghalaya",
+            "pincode": 682240,
+            "phone": "+911711515267",
+            "email": "gnanda@borra-morar.com",
+            "latitude": 20.251168,
+            "longitude": 77.374876,
+            "is_emergency_available": true,
+            "created_at": "2025-12-01T21:47:15.055060",
+            "updated_at": "2025-12-01T21:47:15.055060"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 237,
+        "fields": {
+            "name": "Prime Health Institute",
+            "registration_number": "ac8ef127-cd3c-44c0-bcb8-8ef4cdfdb8e0",
+            "address": "H.No. 743 Station Road, Central, Tura - 682240",
+            "city": "Tura",
+            "state": "Meghalaya",
+            "pincode": 682240,
+            "phone": "+918324659717",
+            "email": "onveerkala@sachdev.com",
+            "latitude": 20.176261,
+            "longitude": 77.309712,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.055060",
+            "updated_at": "2025-12-01T21:47:15.055060"
+        }
+    }
+]

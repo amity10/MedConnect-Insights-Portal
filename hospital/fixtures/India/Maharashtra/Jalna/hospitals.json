@@ -1,0 +1,21 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 100,
+    "fields": {
+      "name": "Global Clinic",
+      "registration_number": "4cfef1a2-e55a-437a-b73b-6d159663b23f",
+      "address": "048 Temple Road, Station Road, Jalna - 431203",
+      "city": "Jalna",
+      "state": "Maharashtra",
+      "pincode": 431203,
+      "phone": "4985975171",
+      "email": "omisha24@viswanathan.com",
+      "latitude": 19.847392,
+      "longitude": 75.930835,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.482563",
+      "updated_at": "2025-12-01T21:26:55.482563"
+    }
+  }
+]

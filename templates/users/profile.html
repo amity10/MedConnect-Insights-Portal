@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block title %}My Profile{% endblock %}
+
+{% block content %}
+<div class="container mt-4" style="max-width: 700px;">
+
+    <div class="card-ui">
+        <h4 class="mb-4">My Profile</h4>
+
+        <form method="post" action="/auth/profile/">
+            {% csrf_token %}
+
+            <!-- 🔒 USERNAME (READ-ONLY) -->
+            <div class="mb-3">
+                <label class="form-label">Username (cannot be changed)</label>
+                <input class="form-control"
+                       value="{{ request.user.username }}"
+                       disabled>
+                <small class="text-muted">
+                    Username is used for login and cannot be changed
+                </small>
+            </div>
+
+            <!-- ✅ FULL NAME -->
+            <div class="mb-3">
+                <label class="form-label">Full Name</label>
+                <input class="form-control"
+                       name="full_name"
+                       value="{{ profile.full_name }}">
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Age</label>
+                    <input type="number"
+                           class="form-control"
+                           name="age"
+                           value="{{ profile.age }}">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Gender</label>
+                    <select class="form-select" name="gender">
+                        <option value="">Select</option>
+                        <option value="M" {% if profile.gender == "M" %}selected{% endif %}>Male</option>
+                        <option value="F" {% if profile.gender == "F" %}selected{% endif %}>Female</option>
+                        <option value="O" {% if profile.gender == "O" %}selected{% endif %}>Other</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">City</label>
+                    <input class="form-control"
+                           name="city"
+                           value="{{ profile.city }}">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">State</label>
+                    <input class="form-control"
+                           name="state"
+                           value="{{ profile.state }}">
+                </div>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Address</label>
+                <textarea class="form-control"
+                          name="address"
+                          rows="3">{{ profile.address }}</textarea>
+            </div>
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Emergency Contact Name</label>
+                    <input class="form-control"
+                           name="emergency_contact_name"
+                           value="{{ profile.emergency_contact_name }}">
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Emergency Contact Phone</label>
+                    <input class="form-control"
+                           name="emergency_contact_phone"
+                           value="{{ profile.emergency_contact_phone }}">
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-success w-100">
+                Save Changes
+            </button>
+        </form>
+    </div>
+
+</div>
+{% endblock %}

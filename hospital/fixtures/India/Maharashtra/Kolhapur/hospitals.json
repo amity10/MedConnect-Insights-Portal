@@ -1,0 +1,78 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 71,
+    "fields": {
+      "name": "Horizon Medical Center",
+      "registration_number": "5f9557a5-8161-4ec0-99c6-b9329d4e03d3",
+      "address": "74/750 Station Road, Gokul, Kolhapur - 416001",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "pincode": 416001,
+      "phone": "08428749845",
+      "email": "waliaomkaar@bumb.com",
+      "latitude": 16.896061,
+      "longitude": 74.262185,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.419642",
+      "updated_at": "2025-12-01T21:26:55.419642"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 72,
+    "fields": {
+      "name": "Apex Multispeciality Hospital",
+      "registration_number": "1e77f985-b6dc-4811-a498-aafb53b2506d",
+      "address": "05/56 Temple Road, Gokul, Kolhapur - 416006",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "pincode": 416006,
+      "phone": "03751829974",
+      "email": "dev11@sampath.com",
+      "latitude": 16.714408,
+      "longitude": 74.423068,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.420647",
+      "updated_at": "2025-12-01T21:26:55.420647"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 73,
+    "fields": {
+      "name": "Trinity Medical Center",
+      "registration_number": "6a7c1da6-ad26-4105-9549-00577da5ddc2",
+      "address": "56/551 Temple Road, Udyamnagar, Kolhapur - 416006",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "pincode": 416006,
+      "phone": "+915628753670",
+      "email": "vyanjanatank@dugar.com",
+      "latitude": 16.897139,
+      "longitude": 74.254136,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.421644",
+      "updated_at": "2025-12-01T21:26:55.421644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 74,
+    "fields": {
+      "name": "Bloom Care Hospital",
+      "registration_number": "6c3ede27-f2ec-4c71-9955-2dbd40075c85",
+      "address": "H.No. 348 Main Road, Gokul, Kolhapur - 416006",
+      "city": "Kolhapur",
+      "state": "Maharashtra",
+      "pincode": 416006,
+      "phone": "+915406501836",
+      "email": "samar17@vaidya-suresh.org",
+      "latitude": 16.719857,
+      "longitude": 74.437634,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.421644",
+      "updated_at": "2025-12-01T21:26:55.421644"
+    }
+  }
+]

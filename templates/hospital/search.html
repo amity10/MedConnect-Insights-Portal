@@ -1,0 +1,195 @@
+{% extends "base.html" %}
+{% block title %}Hospital Search | MedConnect{% endblock %}
+
+{% block content %}
+
+<div class="container-fluid">
+
+    <!-- =========================
+    PAGE HEADER
+    ========================= -->
+    <div class="mb-4">
+        <h3 class="fw-bold mb-1">Find Hospitals</h3>
+        <p class="text-muted">
+            Search hospitals by city, department and emergency availability
+        </p>
+    </div>
+
+    <!-- =========================
+    SEARCH FILTERS
+    ========================= -->
+  <div class="card-ui mb-4">
+     <div class="mb-3">
+        <label class="form-label fw-semibold">Search Location</label>
+
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="locationMode"
+                   id="useRegistered" value="registered" checked>
+            <label class="form-check-label">
+                Use my registered address
+            </label>
+        </div>
+
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="locationMode"
+                   id="useOther" value="manual">
+            <label class="form-check-label">
+                Search another city/state
+            </label>
+        </div>
+      </div>
+
+     <div class="row g-3 align-items-end">
+        <div class="col-md-4">
+            <label class="form-label">City</label>
+            <input type="text" id="city" class="form-control" disabled>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">State</label>
+            <input type="text" id="state" class="form-control" disabled>
+       </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Department</label>
+            <input type="text" id="department" class="form-control"
+                   placeholder="e.g. Cardiology">
+        </div>
+
+        <div class="col-md-2">
+            <label class="form-label">Emergency</label>
+            <select id="emergency" class="form-select">
+                <option value="">Any</option>
+                <option value="true">Yes</option>
+                <option value="false">No</option>
+            </select>
+        </div>
+
+        <div class="col-md-2">
+            <button class="btn btn-success w-100" id="searchBtn">
+                Search
+            </button>
+        </div>
+     </div>
+  </div>
+
+    <!-- =========================
+    RESULTS
+    ========================= -->
+    <div class="row g-4" id="resultsBox"></div>
+
+</div>
+
+<script>
+const cityInput = document.getElementById("city");
+const stateInput = document.getElementById("state");
+const useRegistered = document.getElementById("useRegistered");
+const useOther = document.getElementById("useOther");
+
+useRegistered.addEventListener("change", () => {
+    cityInput.disabled = true;
+    stateInput.disabled = true;
+    cityInput.value = "";
+    stateInput.value = "";
+});
+
+useOther.addEventListener("change", () => {
+    cityInput.disabled = false;
+    stateInput.disabled = false;
+    cityInput.focus();
+});
+
+document.getElementById("searchBtn").addEventListener("click", async () => {
+
+    const useRegisteredLocation = useRegistered.checked;
+    const city = cityInput.value.trim();
+    const state = stateInput.value.trim();
+    const department = document.getElementById("department").value.trim();
+    const emergency = document.getElementById("emergency").value;
+
+    const resultsBox = document.getElementById("resultsBox");
+    resultsBox.innerHTML = `<div class="col-12 text-muted">Searching hospitals...</div>`;
+
+    try {
+        const resp = await fetch("/search/", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({
+                use_registered: useRegisteredLocation,
+                city: useRegisteredLocation ? null : city,
+                state: useRegisteredLocation ? null : state,
+                department: department || null,
+                emergency: emergency || null
+            })
+        });
+
+        const data = await resp.json();
+
+        if (!resp.ok || data.error) {
+            resultsBox.innerHTML = `
+                <div class="col-12 text-danger">
+                    ${data.error || "Unable to fetch hospitals"}
+                </div>`;
+            return;
+        }
+
+        if (!data.hospitals.length) {
+            resultsBox.innerHTML = `
+                <div class="col-12 text-muted">
+                    No hospitals found for the selected location.
+                </div>`;
+            return;
+        }
+
+        resultsBox.innerHTML = `
+            <div class="col-12 text-muted mb-2">
+                Showing ${data.hospitals.length} hospital(s)
+            </div>`;
+
+        data.hospitals.forEach(h => {
+            resultsBox.innerHTML += `
+                <div class="col-md-6">
+                    <div class="card-ui h-100">
+                        <div class="d-flex justify-content-between align-items-start mb-2">
+                            <div>
+                                <h6 class="fw-semibold mb-1">${h.name}</h6>
+                                <p class="text-muted mb-0">${h.city}, ${h.state}</p>
+                            </div>
+                            ${
+                                h.is_emergency_available
+                                ? `<span class="badge bg-danger">Emergency</span>`
+                                : `<span class="badge bg-secondary">No Emergency</span>`
+                            }
+                        </div>
+
+                        <p class="mb-1">
+                            <strong>Department:</strong> ${h.department || "-"}
+                        </p>
+
+                        ${
+                            h.available_beds !== null
+                            ? `<p class="text-muted mb-2">
+                                   Beds: ${h.available_beds} / ${h.total_beds}
+                               </p>`
+                            : ""
+                        }
+
+                        <a href="/${h.id}/?dept=${h.department || ''}"
+                           class="btn btn-outline-primary btn-sm">
+                            View Hospital
+                        </a>
+                    </div>
+                </div>`;
+        });
+
+    } catch (err) {
+        resultsBox.innerHTML = `
+            <div class="col-12 text-danger">
+                Something went wrong. Please try again.
+            </div>`;
+    }
+});
+</script>
+
+
+{% endblock %}

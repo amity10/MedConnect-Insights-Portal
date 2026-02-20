@@ -1,0 +1,192 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 165,
+    "fields": {
+      "name": "Kakatiya Hospital",
+      "registration_number": "e8de8692-aa14-489c-8201-7c202b3e0183",
+      "address": "H.No. 77 Hitech City Road, Secunderabad, Hyderabad - 500032",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500032,
+      "phone": "01821161772",
+      "email": "kdave@butala.biz",
+      "latitude": 17.31211,
+      "longitude": 78.46391,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.900178",
+      "updated_at": "2025-12-01T21:47:14.900178"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 166,
+    "fields": {
+      "name": "Deccan Institute",
+      "registration_number": "f98e6f5c-8bec-4139-ab71-166197cb4ade",
+      "address": "H.No. 732 Banjara Hills Road, Secunderabad, Hyderabad - 500003",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500003,
+      "phone": "+917727946912",
+      "email": "ryanchowdhury@sridhar.com",
+      "latitude": 17.416179,
+      "longitude": 78.543948,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.900178",
+      "updated_at": "2025-12-01T21:47:14.900178"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 167,
+    "fields": {
+      "name": "Deccan Hospital",
+      "registration_number": "b7a4c3d3-0c8f-4992-b285-ef3492f327c7",
+      "address": "46/582 Gachibowli Road, Banjara Hills, Hyderabad - 500032",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500032,
+      "phone": "04392321799",
+      "email": "purohitalka@parekh.com",
+      "latitude": 17.416377,
+      "longitude": 78.33152,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.901221",
+      "updated_at": "2025-12-01T21:47:14.901221"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 168,
+    "fields": {
+      "name": "Hyder Hospital",
+      "registration_number": "4ad56c40-cd84-477f-bd08-fa1ae8126b94",
+      "address": "73 Hitech City Road, Banjara Hills, Hyderabad - 500003",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500003,
+      "phone": "1978246672",
+      "email": "anay77@buch-shetty.com",
+      "latitude": 17.457147,
+      "longitude": 78.417537,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.901221",
+      "updated_at": "2025-12-01T21:47:14.901221"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 169,
+    "fields": {
+      "name": "Kakatiya Hospital",
+      "registration_number": "b061694c-82ff-46d7-826b-6df4719208aa",
+      "address": "H.No. 027 Banjara Hills Road, Gachibowli, Hyderabad - 500034",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500034,
+      "phone": "04760042694",
+      "email": "chandaekalinga@iyer-ratta.com",
+      "latitude": 17.486353,
+      "longitude": 78.34307,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.902205",
+      "updated_at": "2025-12-01T21:47:14.902205"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 170,
+    "fields": {
+      "name": "Hyder Institute",
+      "registration_number": "4cd9b69a-d34e-4755-9f3b-80cc94f41797",
+      "address": "04/66 Jubilee Hills Road, Gachibowli, Hyderabad - 500034",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500034,
+      "phone": "+911152374982",
+      "email": "osha89@kuruvilla.net",
+      "latitude": 17.320017,
+      "longitude": 78.465144,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.902205",
+      "updated_at": "2025-12-01T21:47:14.902205"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 171,
+    "fields": {
+      "name": "Kakatiya Hospital",
+      "registration_number": "4db8b845-1e76-40af-ba2f-ff4dc120ff9b",
+      "address": "60 Hitech City Road, Secunderabad, Hyderabad - 500034",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500034,
+      "phone": "03202855603",
+      "email": "crajan@puri-sama.org",
+      "latitude": 17.360945,
+      "longitude": 78.553929,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.902205",
+      "updated_at": "2025-12-01T21:47:14.902205"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 172,
+    "fields": {
+      "name": "Deccan Hospital",
+      "registration_number": "b1d17ed6-71a8-452b-8f81-ddb1357ce5e7",
+      "address": "96/750 Gachibowli Road, Gachibowli, Hyderabad - 500032",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500032,
+      "phone": "1468637018",
+      "email": "gaurav82@yadav-contractor.com",
+      "latitude": 17.379272,
+      "longitude": 78.493384,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.902205",
+      "updated_at": "2025-12-01T21:47:14.902205"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 173,
+    "fields": {
+      "name": "Charminar Institute",
+      "registration_number": "997571e7-dedc-4ed6-99e4-aaf8c8b22113",
+      "address": "H.No. 835 Gachibowli Road, Secunderabad, Hyderabad - 500034",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500034,
+      "phone": "5696993723",
+      "email": "vedhikakale@dewan-sule.com",
+      "latitude": 17.311737,
+      "longitude": 78.494374,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:47:14.903202",
+      "updated_at": "2025-12-01T21:47:14.903202"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 174,
+    "fields": {
+      "name": "Deccan Hospital",
+      "registration_number": "39c3b5a0-a61c-4aa9-bd9d-82e7bd5a87aa",
+      "address": "88/949 Hitech City Road, Secunderabad, Hyderabad - 500003",
+      "city": "Hyderabad",
+      "state": "Telangana",
+      "pincode": 500003,
+      "phone": "7087267401",
+      "email": "divya86@hayer.com",
+      "latitude": 17.439475,
+      "longitude": 78.534843,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:47:14.903202",
+      "updated_at": "2025-12-01T21:47:14.903202"
+    }
+  }
+]

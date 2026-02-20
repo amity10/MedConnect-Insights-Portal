@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+{% block title %}Medical History | MedConnect{% endblock %}
+
+{% block content %}
+
+<!-- =========================
+ PAGE HEADER
+========================= -->
+<div class="mb-4">
+    <h3 class="fw-bold mb-1">
+        Medical History
+    </h3>
+    <p class="text-muted mb-0">
+        Review your past health assessments and hospital visits
+    </p>
+</div>
+
+<!-- =========================
+  HEALTH ASSESSMENTS
+========================= -->
+<div class="card-ui mb-4">
+    <div class="d-flex align-items-center justify-content-between mb-3">
+        <h6 class="fw-semibold mb-0">
+            <i class="bi bi-clipboard2-pulse me-2 text-success"></i>
+            Health Assessments
+        </h6>
+    </div>
+
+    {% if assessments %}
+        <div class="table-responsive">
+            <table class="table table-sm align-middle">
+                <thead class="text-muted small">
+                    <tr>
+                        <th>Date</th>
+                        <th>Condition Level</th>
+                        <th>Suggested Department</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for a in assessments %}
+                        <tr>
+                            <td>{{ a.created_at|date:"d M Y" }}</td>
+                            <td>
+                                <span class="fw-semibold">
+                                    {{ a.condition_level }}
+                                </span>
+                            </td>
+                            <td>
+                                {{ a.suggested_department|default:"—" }}
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <div class="text-muted text-center py-3">
+            No health assessments recorded yet.
+        </div>
+    {% endif %}
+</div>
+
+<!-- =========================
+  HOSPITAL VISITS
+========================= -->
+<div class="card-ui">
+    <div class="d-flex align-items-center justify-content-between mb-3">
+        <h6 class="fw-semibold mb-0">
+            <i class="bi bi-hospital me-2 text-primary"></i>
+            Hospital Visits
+        </h6>
+    </div>
+
+    {% if visits %}
+        <div class="table-responsive">
+            <table class="table table-sm align-middle">
+                <thead class="text-muted small">
+                    <tr>
+                        <th>Date</th>
+                        <th>Hospital</th>
+                        <th>Doctor</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for v in visits %}
+                        <tr>
+                            <td>{{ v.visit_date|date:"d M Y" }}</td>
+                            <td>{{ v.hospital.name }}</td>
+                            <td>Dr. {{ v.doctor.name }}</td>
+                            <td>
+                                {% if v.status == "planned" %}
+                                    <span class="badge bg-warning text-dark">
+                                        Planned
+                                    </span>
+                                {% elif v.status == "completed" %}
+                                    <span class="badge bg-success">
+                                        Completed
+                                    </span>
+                                {% elif v.status == "missed" %}
+                                    <span class="badge bg-danger">
+                                        Missed
+                                    </span>
+                                {% elif v.status == "cancelled" %}
+                                    <span class="badge bg-secondary">
+                                        Cancelled
+                                    </span>
+                                {% endif %}
+                            </td>
+                        </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    {% else %}
+        <div class="text-muted text-center py-3">
+            No hospital visits found.
+        </div>
+    {% endif %}
+</div>
+
+{% endblock %}

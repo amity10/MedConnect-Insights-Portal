@@ -1,0 +1,59 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 105,
+    "fields": {
+      "name": "Pulse Care Hospital",
+      "registration_number": "a95a9cfc-9192-4601-97b8-72901e85dfbf",
+      "address": "79/368 College Road, Shirdi Road, Miraj - 416410",
+      "city": "Miraj",
+      "state": "Maharashtra",
+      "pincode": 416410,
+      "phone": "+914041259509",
+      "email": "dev19@ben.com",
+      "latitude": 16.802934,
+      "longitude": 74.893579,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.497581",
+      "updated_at": "2025-12-01T21:26:55.497581"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 106,
+    "fields": {
+      "name": "Lifeline Health Institute",
+      "registration_number": "938a9d75-9bed-4049-b78d-398a4ee3019c",
+      "address": "30 Station Road, Ring Road, Miraj - 416410",
+      "city": "Miraj",
+      "state": "Maharashtra",
+      "pincode": 416410,
+      "phone": "4791789798",
+      "email": "vbaral@zachariah-bir.com",
+      "latitude": 16.956178,
+      "longitude": 74.631656,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.498564",
+      "updated_at": "2025-12-01T21:26:55.498564"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 107,
+    "fields": {
+      "name": "Faith Care Hospital",
+      "registration_number": "f7eea123-0878-4321-9bfe-35de35d0b2cb",
+      "address": "15 College Road, Bajrang Chowk, Miraj - 416410",
+      "city": "Miraj",
+      "state": "Maharashtra",
+      "pincode": 416410,
+      "phone": "0412238143",
+      "email": "forum17@comar-kibe.biz",
+      "latitude": 16.840428,
+      "longitude": 74.623764,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.498564",
+      "updated_at": "2025-12-01T21:26:55.498564"
+    }
+  }
+]

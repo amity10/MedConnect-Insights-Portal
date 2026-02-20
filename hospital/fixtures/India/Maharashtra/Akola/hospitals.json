@@ -1,0 +1,78 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 88,
+    "fields": {
+      "name": "Royal Clinic",
+      "registration_number": "7b6acba6-a4d0-41bb-8a56-75dc7c1addf9",
+      "address": "H.No. 07 College Road, Shivaji Chowk, Akola - 444001",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "pincode": 444001,
+      "phone": "+919267916276",
+      "email": "rairobert@oak.org",
+      "latitude": 20.749513,
+      "longitude": 77.130051,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.452643",
+      "updated_at": "2025-12-01T21:26:55.452643"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 89,
+    "fields": {
+      "name": "Apex Multispeciality Hospital",
+      "registration_number": "3e2c4fed-3766-487f-94af-3fb04d685c25",
+      "address": "04/867 Station Road, Jalgaon Road, Akola - 444001",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "pincode": 444001,
+      "phone": "00113858340",
+      "email": "eiravatinagy@ramaswamy.com",
+      "latitude": 20.71899,
+      "longitude": 77.020264,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.452643",
+      "updated_at": "2025-12-01T21:26:55.452643"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 90,
+    "fields": {
+      "name": "Guardian Multispeciality Hospital",
+      "registration_number": "05844389-dfbb-4550-8824-e52073b4fc1f",
+      "address": "58 Hospital Road, Kotha Peth, Akola - 444002",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "pincode": 444002,
+      "phone": "2251751611",
+      "email": "swaminathanchakrika@dey-mahal.com",
+      "latitude": 20.727531,
+      "longitude": 76.962884,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.453644",
+      "updated_at": "2025-12-01T21:26:55.453644"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 91,
+    "fields": {
+      "name": "Galaxy Medical Center",
+      "registration_number": "d25797a3-aca6-444e-8122-7d5738c430af",
+      "address": "06/954 Temple Road, Kotha Peth, Akola - 444002",
+      "city": "Akola",
+      "state": "Maharashtra",
+      "pincode": 444002,
+      "phone": "4103359860",
+      "email": "jdash@ratta.com",
+      "latitude": 20.763993,
+      "longitude": 77.125602,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.453644",
+      "updated_at": "2025-12-01T21:26:55.453644"
+    }
+  }
+]

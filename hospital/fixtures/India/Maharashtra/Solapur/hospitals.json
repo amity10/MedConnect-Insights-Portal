@@ -1,0 +1,78 @@
+[
+  {
+    "model": "hospital.hospital",
+    "pk": 67,
+    "fields": {
+      "name": "Bloom Super Specialty Hospital",
+      "registration_number": "a76d61c7-218c-4798-a286-5f4dff7cf1dd",
+      "address": "81 Hospital Road, Umerkhadi, Solapur - 413003",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "pincode": 413003,
+      "phone": "1041751959",
+      "email": "ogrewal@patel-madan.net",
+      "latitude": 17.700973,
+      "longitude": 75.975382,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.411652",
+      "updated_at": "2025-12-01T21:26:55.411652"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 68,
+    "fields": {
+      "name": "Pulse Multispeciality Hospital",
+      "registration_number": "e2c4ad6f-fc83-45bb-8751-5a9a4d004c97",
+      "address": "913 College Road, Cantonment, Solapur - 413006",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "pincode": 413006,
+      "phone": "06619994177",
+      "email": "kritikakrishnan@saha.net",
+      "latitude": 17.630758,
+      "longitude": 75.882643,
+      "is_emergency_available": false,
+      "created_at": "2025-12-01T21:26:55.412645",
+      "updated_at": "2025-12-01T21:26:55.412645"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 69,
+    "fields": {
+      "name": "Global Clinic",
+      "registration_number": "0b5eb54a-694f-46f0-8362-bb8c7ec130e2",
+      "address": "03/859 Main Road, Sangola Road, Solapur - 413003",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "pincode": 413003,
+      "phone": "01567819597",
+      "email": "bahadurjit08@doctor.com",
+      "latitude": 17.768856,
+      "longitude": 75.887041,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.413643",
+      "updated_at": "2025-12-01T21:26:55.413643"
+    }
+  },
+  {
+    "model": "hospital.hospital",
+    "pk": 70,
+    "fields": {
+      "name": "Angel Super Specialty Hospital",
+      "registration_number": "bb5665ac-c447-4933-b447-d27b8a40544d",
+      "address": "109 Hospital Road, Sangola Road, Solapur - 413006",
+      "city": "Solapur",
+      "state": "Maharashtra",
+      "pincode": 413006,
+      "phone": "01610818766",
+      "email": "chaitanyakoshy@gara.com",
+      "latitude": 17.66218,
+      "longitude": 75.835038,
+      "is_emergency_available": true,
+      "created_at": "2025-12-01T21:26:55.413643",
+      "updated_at": "2025-12-01T21:26:55.413643"
+    }
+  }
+]

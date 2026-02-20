@@ -1,0 +1,40 @@
+[
+    {
+        "model": "hospital.hospital",
+        "pk": 283,
+        "fields": {
+            "name": "Prime Hospital",
+            "registration_number": "dd452070-a390-452a-8746-1dff50f386b4",
+            "address": "H.No. 70 Station Road, Town, Dwarka - 179932",
+            "city": "Dwarka",
+            "state": "UnionTerritory_Delhi",
+            "pincode": 179932,
+            "phone": "01237147622",
+            "email": "agastyaranganathan@korpal-murty.com",
+            "latitude": 20.521279,
+            "longitude": 75.904242,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.178598",
+            "updated_at": "2025-12-01T21:47:15.178598"
+        }
+    },
+    {
+        "model": "hospital.hospital",
+        "pk": 284,
+        "fields": {
+            "name": "CityCare Medical Center",
+            "registration_number": "2251fbcc-ffb1-4626-b4b9-212cfd3e1912",
+            "address": "97/593 Hospital Road, Town, Dwarka - 179932",
+            "city": "Dwarka",
+            "state": "UnionTerritory_Delhi",
+            "pincode": 179932,
+            "phone": "4039319756",
+            "email": "jdoshi@parikh.com",
+            "latitude": 20.255646,
+            "longitude": 77.343476,
+            "is_emergency_available": false,
+            "created_at": "2025-12-01T21:47:15.179593",
+            "updated_at": "2025-12-01T21:47:15.179593"
+        }
+    }
+]
